@@ -56,7 +56,11 @@ def offer_topics(st, fresh=False):
     if not ideas: return
     fmt = 'long' if want_long(st) else 'short'
     iid = now().strftime('%Y%m%d%H%M')
-    st['items'][iid] = {'stage': 'choose', 'ideas': ideas[:3], 'fmt': fmt, 'created': now().isoformat()}
+    # voices take turns: one video female, the next male, and so on
+    voices = CFG.get('voices', ['af_heart', 'am_michael'])
+    st['voice_turn'] = st.get('voice_turn', -1) + 1
+    st['items'][iid] = {'stage': 'choose', 'ideas': ideas[:3], 'fmt': fmt, 'created': now().isoformat(),
+                        'voice': voices[st['voice_turn'] % len(voices)]}
     st['current'] = iid
     rows = [[(f"{k + 1}. {i['topic'][:60]}", f'pick:{iid}:{k}')] for k, i in enumerate(ideas[:3])]
     rows.append([('🔄 New ideas', f'more:{iid}')])
@@ -86,7 +90,7 @@ def make_video(st, iid):
     ep = os.path.join(d, 'ep.json'); json.dump(sc, open(ep, 'w'), indent=1, ensure_ascii=False)
     vo, img, out = os.path.join(d, 'vo'), os.path.join(d, 'img'), os.path.join(d, 'video.mp4')
     if not (os.path.isdir(vo) and len(os.listdir(vo)) == len(sc['lines'])):
-        log('voice'); voice.synth(sc['lines'], vo)
+        log('voice', it.get('voice')); voice.synth(sc['lines'], vo, it.get('voice'))
     if not images.enabled(): log('no Cloudflare token yet'); return
     try:
         log('pictures'); images.make_all(sc['image_prompts'], img, fmt, seed_base=abs(hash(iid)) % 10000)
@@ -96,7 +100,8 @@ def make_video(st, iid):
     it.update(stage='preview', video=out, duration=round(total, 1))
     try: it['video_url'] = upload.public_url(out, f'bl_{iid}.mp4')  # runs don't share disks: keep the file on the release
     except Exception as e: log('could not store video:', str(e)[:200])
-    cap = f"🎬 {sc['title']}  ({int(total)}s)\nPost it?" + (f"\n{it['video_url']}" if it.get('video_url') else '')
+    who = '👨 male voice' if str(it.get('voice', '')).startswith(('am_', 'bm_')) else '👩 female voice'
+    cap = f"🎬 {sc['title']}  ({int(total)}s, {who})\nPost it?" + (f"\n{it['video_url']}" if it.get('video_url') else '')
     try:
         tg.send_video(st['tg_chat'], out, cap, [[('🚀 Post', f'post:{iid}'), ('✏️ Change', f'fix:{iid}')], [('🗑 Drop', f'drop:{iid}')]])
     except Exception as e:
