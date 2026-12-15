@@ -1,2 +1,1 @@
-{"min_hours_between_posts": 32, "prepare_ahead_hours": 12, "post_hours_utc": [13, 21],
- "tech_share": 0.22, "long_every_days": 7, "long_after_shorts": 4}
+{"min_hours_between_posts": 32, "prepare_ahead_hours": 12, "post_hours_utc": [13, 21], "tech_share": 0.22, "long_every_days": 7, "long_after_shorts": 4, "voices": ["af_heart", "am_michael"]}
