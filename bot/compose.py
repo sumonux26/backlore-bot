@@ -55,18 +55,25 @@ def scale_rgba(rgba, s):
 
 BRAND = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'assets', 'brand', 'mark.png')
 
-def watermark_rgba(k=1.0, handle='@backlorehistory'):
-    """small hourglass mark + channel handle, burned into every frame so re-uploads still credit Backlore"""
-    size = int(58 * k)
-    f = ImageFont.truetype(INTER, int(34 * k))
-    bb = f.getbbox(handle, stroke_width=3)
-    tw, th = bb[2] - bb[0], bb[3] - bb[1]
-    w, h = size + int(12 * k) + tw + 6, max(size, th) + 6
-    im = Image.new('RGBA', (w, h), (0, 0, 0, 0))
+CINZEL = _font('Cinzel.ttf', INTER)
+
+def watermark_rgba(k=1.0, name='BACKLORE'):
+    """small hourglass mark + channel name, burned into every frame so re-uploads still credit Backlore"""
+    size = int(60 * k)
+    f = ImageFont.truetype(CINZEL, int(40 * k))
+    try: f.set_variation_by_axes([800])
+    except Exception: pass
+    sp = int(6 * k)  # letter spacing
+    widths = [f.getbbox(ch, stroke_width=3)[2] for ch in name]
+    bb = f.getbbox(name, stroke_width=3); th = bb[3] - bb[1]
+    tw = sum(widths) + sp * (len(name) - 1)
+    w, h = size + int(14 * k) + tw + 8, max(size, th) + 8
+    im = Image.new('RGBA', (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     if os.path.exists(BRAND):
         im.alpha_composite(Image.open(BRAND).convert('RGBA').resize((size, size), Image.LANCZOS), (0, (h - size) // 2))
-    ImageDraw.Draw(im).text((size + int(12 * k) - bb[0], (h - th) // 2 - bb[1]), handle, font=f,
-                            fill=(255, 255, 255, 255), stroke_width=3, stroke_fill=(0, 0, 0, 200))
+    x = size + int(14 * k); y = (h - th) // 2 - bb[1]
+    for ch, cw in zip(name, widths):
+        d.text((x, y), ch, font=f, fill=(255, 226, 150, 255), stroke_width=3, stroke_fill=(0, 0, 0, 210)); x += cw + sp
     return np.array(im)
 
 SEPIA = np.float32([[0.131, 0.534, 0.272], [0.168, 0.686, 0.349], [0.189, 0.769, 0.393]])
