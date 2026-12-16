@@ -6,9 +6,11 @@ _uc.allowed_gai_family = lambda: socket.AF_INET  # force IPv4: big uploads to Fa
 # ------------------------------------------------------------------ YouTube
 def yt_token():
     r = requests.post('https://oauth2.googleapis.com/token', data={
-        'client_id': os.environ['YT_CLIENT_ID'], 'client_secret': os.environ['YT_CLIENT_SECRET'],
-        'refresh_token': os.environ['YT_REFRESH_TOKEN'], 'grant_type': 'refresh_token'}, timeout=60)
-    r.raise_for_status(); return r.json()['access_token']
+        'client_id': os.environ['YT_CLIENT_ID'].strip(), 'client_secret': os.environ['YT_CLIENT_SECRET'].strip(),
+        'refresh_token': os.environ['YT_REFRESH_TOKEN'].strip(), 'grant_type': 'refresh_token'}, timeout=60)
+    if r.status_code != 200:  # the error code (e.g. invalid_client / invalid_grant) never contains the secrets
+        raise RuntimeError(f"YouTube token {r.status_code}: {r.json().get('error')} - {r.json().get('error_description', '')}")
+    return r.json()['access_token']
 
 def yt_enabled():
     return all(os.environ.get(k) for k in ('YT_CLIENT_ID', 'YT_CLIENT_SECRET', 'YT_REFRESH_TOKEN'))

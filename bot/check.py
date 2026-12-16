@@ -3,6 +3,11 @@ import os, sys, requests
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import upload
 if upload.yt_enabled():
+    for k in ('YT_CLIENT_ID', 'YT_CLIENT_SECRET', 'YT_REFRESH_TOKEN'):  # shape only, never the value
+        v = os.environ.get(k, ''); print(k, 'length', len(v), '| spaces/newlines around:', v != v.strip(),
+                                        '| looks like client id:' if k == 'YT_CLIENT_ID' else '', v.strip().endswith('.apps.googleusercontent.com') if k == 'YT_CLIENT_ID' else '',
+                                        '| starts GOCSPX:' if k == 'YT_CLIENT_SECRET' else '', v.strip().startswith('GOCSPX-') if k == 'YT_CLIENT_SECRET' else '',
+                                        '| starts 1//:' if k == 'YT_REFRESH_TOKEN' else '', v.strip().startswith('1//') if k == 'YT_REFRESH_TOKEN' else '')
     try:
         tok = upload.yt_token()
         js = requests.get('https://www.googleapis.com/youtube/v3/channels', params={'part': 'snippet', 'mine': 'true'},
