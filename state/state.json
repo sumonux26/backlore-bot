@@ -246,7 +246,7 @@
    "approved_at": "2026-12-16T11:50:49.606163+00:00"
   },
   "20261216130153": {
-   "stage": "make",
+   "stage": "preview",
    "topic": "The secret country house where computers helped win a war",
    "kind": "tech",
    "fmt": "short",
@@ -354,7 +354,10 @@
     ],
     "fmt": "short"
    },
-   "script_model": "gemini-3.8-flash +wikipedia"
+   "script_model": "gemini-3.8-flash +wikipedia",
+   "video": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261216130153/video.mp4",
+   "duration": 71.8,
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261216130153.mp4"
   }
  },
  "used_topics": [
