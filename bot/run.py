@@ -187,7 +187,8 @@ def handle(st, ev):
         return
     if ev['chat'] != st['tg_chat']: return
     if ev['kind'] == 'button':
-        tg.answer(ev['cb'])
+        try: tg.answer(ev['cb'])   # fails if the tap is older than a few minutes; the tap still counts
+        except Exception as e: log('answer failed (old tap, fine):', str(e)[:120])
         parts = ev['data'].split(':'); act, iid = parts[0], parts[1] if len(parts) > 1 else None
         it = st['items'].get(iid)
         if not it or it['stage'] in ('done', 'dropped'): return
@@ -232,7 +233,9 @@ def main():
     if tg.enabled():
         try:
             evs, st['tg_offset'] = tg.updates(st.get('tg_offset', 0))
-            for ev in evs: handle(st, ev)
+            for ev in evs:
+                try: handle(st, ev)
+                except Exception as e: log('could not handle', ev.get('kind'), str(e)[:200])
             save(st)
         except Exception as e: log('telegram read failed:', str(e)[:200])
     if not st.get('tg_chat'):
