@@ -6,6 +6,10 @@ on:
         description: 'Run even if there is nothing due'
         type: boolean
         default: false
+      check:
+        description: 'Only check the connected accounts (no posting)'
+        type: boolean
+        default: false
   schedule:
     - cron: '17 * * * *'   # backup; the Apps Script trigger is the main clock
 concurrency:
@@ -32,8 +36,12 @@ jobs:
       FORCE: ${{ inputs.force }}
     steps:
       - uses: actions/checkout@v4
+      - name: Account check (read-only)
+        if: inputs.check
+        run: pip install -q requests && python bot/check.py
       - name: Is there work to do?
         id: due
+        if: ${{ !inputs.check }}
         run: pip install -q requests && python bot/due.py
       - uses: actions/setup-python@v5
         if: steps.due.outputs.work == 'yes'
