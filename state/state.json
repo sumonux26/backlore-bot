@@ -129,13 +129,122 @@
    "video": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/202612160721/video.mp4",
    "duration": 65.9,
    "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_202612160721.mp4"
+  },
+  "20261216113354": {
+   "stage": "preview",
+   "topic": "The Great Stink: how a smelly summer built London's sewers",
+   "kind": "place",
+   "fmt": "short",
+   "created": "2026-12-16T11:33:54.125333+00:00",
+   "voice": "am_michael",
+   "script": {
+    "title": "The Great Stink: How Filth Built London's Sewers #shorts",
+    "hook_banner": "LONDON'S SMELL SHUT DOWN PARLIAMEN",
+    "description": "In the blistering summer of 1858, the River Thames became so foul it shut down British Parliament. The resulting crisis forced leaders to build the greatest underground sewer network in history. #London #History #Engineering",
+    "tags": [
+     "The Great Stink",
+     "London history",
+     "Victorian London",
+     "Joseph Bazalgette",
+     "River Thames",
+     "sewer system",
+     "history shorts"
+    ],
+    "lines": [
+     {
+      "t": "This is the River Thames in London. But in 1858, its stench shut down parliament!",
+      "img": "s1",
+      "label": "LONDON, 1858",
+      "gap": 0.08
+     },
+     {
+      "t": "How did London fix the stink?",
+      "img": "s1",
+      "rewind": {
+       "from": 2026,
+       "to": 1858,
+       "place": "LONDON"
+      }
+     },
+     {
+      "t": "For centuries, millions of people dumped raw sewage straight into the river.",
+      "img": "s2"
+     },
+     {
+      "t": "Then, a blistering summer heatwave struck, baking the foul river under the sun.",
+      "img": "s3",
+      "label": "JUNE 1858"
+     },
+     {
+      "t": "The resulting stench was so unbearable that Londoners called it the Great Stink.",
+      "img": "s4"
+     },
+     {
+      "t": "Inside Parliament, politicians soaked their heavy window curtains in chemical lime to block the odor.",
+      "img": "s5"
+     },
+     {
+      "t": "In sheer desperation, the government finally funded a revolutionary new underground drainage system.",
+      "img": "s6"
+     },
+     {
+      "t": "Civil engineer Joseph Bazalgette designed a massive network of enclosed brick sewers beneath the streets.",
+      "img": "s7"
+     },
+     {
+      "t": "His team laid eighty-two miles of underground intercepting sewers using over three hundred million bricks.",
+      "img": "s8",
+      "label": "82 MILES"
+     },
+     {
+      "t": "This diverted the city's waste far eastward, away from the city centre.",
+      "img": "s9"
+     },
+     {
+      "t": "The gigantic engineering marvel officially opened in 1865 and eliminated deadly waterborne cholera outbreaks.",
+      "img": "s10",
+      "label": "1865"
+     },
+     {
+      "t": "Today, Bazalgette's Victorian tunnels still carry the waste of millions of Londoners every day.",
+      "img": "s11"
+     },
+     {
+      "t": "Follow for more strange stories behind famous places.",
+      "img": "s12"
+     }
+    ],
+    "image_prompts": {
+     "s1": "A wide cinematic view of the River Thames in London under a thick yellowish smoggy haze in Victorian times., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s2": "Dark dirty drainage pipes pouring murky waste water directly into a wide river., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s3": "A blazing hot sun beating down on exposed mudflats along a murky riverbank., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s4": "Victorian crowds on a bridge seen from behind covering their noses with white cloths., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s5": "Victorian politicians seen from behind looking at damp curtains draped over large gothic windows., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s6": "Large architectural blueprints and technical drawings of arched tunnels unrolled on a wooden table., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s7": "The silhouette of an engineer in Victorian coat holding measuring tools inside a cavernous brick tunnel., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s8": "Bricklayers seen from behind working inside a massive circular Victorian brick tunnel lit by lanterns., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s9": "A detailed Victorian cross-section diagram showing underground sewer pipes beneath busy London streets., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s10": "The ornate Victorian ironwork and gothic pumping engines inside a grand historic pumping station., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s11": "A glowing modern inspection torch illuminating the immaculate, preserved curved brick walls of an ancient sewer., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s12": "An atmospheric aerial silhouette of London at dusk with the River Thames winding into the distance., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark"
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/List_of_Viz_comic_strips",
+     "https://en.wikipedia.org/wiki/The_Great_Stink"
+    ],
+    "fmt": "short"
+   },
+   "script_model": "gemini-3.8-flash +wikipedia",
+   "video": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261216113354/video.mp4",
+   "duration": 78.6,
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261216113354.mp4"
   }
  },
- "current": "202612160721",
  "used_topics": [
-  "paris-catacombs"
+  "paris-catacombs",
+  "great-stink"
  ],
  "posted": [],
  "paused": false,
- "voice_turn": 0
+ "voice_turn": 1
 }
