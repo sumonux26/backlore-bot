@@ -88,6 +88,8 @@ class Composer:
         hb = ep.get('hook_banner') or ''
         self.hook = rotate_rgba(rgba_text_box(hb, ANTON, int(78 * self.k), (20, 20, 20, 255), (255, 214, 0, 255),
                                               pad=(int(40 * self.k), int(22 * self.k))), 2.0) if hb else None
+        if self.hook is not None and fmt == 'short' and self.hook.shape[1] > W - 70:  # long banners shrink to fit the screen
+            self.hook = scale_rgba(self.hook, (W - 70) / self.hook.shape[1])
         self.capf = ImageFont.truetype(ANTON, int(104 * self.k))
         self.imgs, self.capc, self.labc, self.yearc = {}, {}, {}, {}
         self.grain = [np.random.default_rng(j).normal(0, 14, (H // 2, W // 2)).astype(np.float32) for j in range(6)]
