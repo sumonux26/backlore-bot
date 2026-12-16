@@ -3,7 +3,7 @@
  "tg_offset": 107663640,
  "items": {
   "202612160721": {
-   "stage": "need_script",
+   "stage": "script",
    "ideas": [
     {
      "topic": "Why the Golden Gate Bridge is orange, not gold",
@@ -25,7 +25,107 @@
    "created": "2026-12-16T07:21:10.645046+00:00",
    "voice": "af_heart",
    "topic": "Why millions of skeletons are under the streets of Paris",
-   "kind": "place"
+   "kind": "place",
+   "script": {
+    "title": "Why Millions of Skeletons Lie Beneath Paris #shorts",
+    "hook_banner": "6 MILLION SKELETONS UNDER PARIS?!",
+    "description": "Beneath the romantic streets of Paris lies a dark labyrinth holding over six million skeletons. Discover the strange disaster that forced an entire city to move its dead underground. #paris #history #backlore",
+    "tags": [
+     "paris",
+     "catacombs",
+     "history",
+     "paris catacombs",
+     "backlore",
+     "french history",
+     "creepy history",
+     "shorts"
+    ],
+    "lines": [
+     {
+      "t": "This is Paris. But six million skeletons lie stacked beneath its streets!",
+      "img": "s1",
+      "label": "PARIS",
+      "gap": 0.08
+     },
+     {
+      "t": "So, how did they get there?",
+      "img": "s1",
+      "rewind": {
+       "from": 2026,
+       "to": 1780,
+       "place": "PARIS"
+      }
+     },
+     {
+      "t": "By 1780, the city was running out of space for the dead.",
+      "img": "s2",
+      "label": "1780"
+     },
+     {
+      "t": "Its biggest graveyard, the Holy Innocents Cemetery, was overflowing after centuries of use.",
+      "img": "s3"
+     },
+     {
+      "t": "In May of that year, heavy rains caused a cemetery wall to burst into a basement.",
+      "img": "s4",
+      "label": "MAY 1780"
+     },
+     {
+      "t": "The smell was unbearable, and the government declared it a dangerous health emergency.",
+      "img": "s5"
+     },
+     {
+      "t": "Paris needed a solution fast, and city officials looked beneath their own feet.",
+      "img": "s6"
+     },
+     {
+      "t": "Centuries of mining had left hundreds of miles of empty limestone quarries under the city.",
+      "img": "s7"
+     },
+     {
+      "t": "Starting in 1786, workers dug up millions of bones under the cover of night.",
+      "img": "s8",
+      "label": "1786"
+     },
+     {
+      "t": "Black-draped carts carried the remains through quiet streets while priests chanted funeral prayers.",
+      "img": "s9"
+     },
+     {
+      "t": "Inside the tunnels, workers neatly stacked the skulls and bones into endless underground walls.",
+      "img": "s10"
+     },
+     {
+      "t": "Today, over six million Parisians rest quietly beneath the cafes and bustling avenues above.",
+      "img": "s11",
+      "label": "6,000,000"
+     },
+     {
+      "t": "Follow for more strange stories behind famous places.",
+      "img": "s12"
+     }
+    ],
+    "image_prompts": {
+     "s1": "Cinematic vertical shot of Paris street level at twilight with a ghostly cutaway showing dark tunnels filled with stacked bones below., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s2": "Atmospheric 18th-century Parisian cemetery crowded with weathered tombstones in the center, shrouded in gloomy fog., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s3": "High-angle view of an overcrowded medieval cemetery in Paris, overflowing burial grounds surrounded by old apartment buildings., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s4": "Dramatic scene of an old stone cellar wall collapsed inward, stone rubble in a dark 18th-century Parisian basement., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s5": "Silhouette of an 18th-century Parisian official holding a cloth over his mouth and nose, looking into a dark ruined room., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s6": "A vintage 18th-century map of Paris laid out on a wooden table, hands pointing to subterranean markings., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s7": "Deep subterranean stone quarry with rough limestone pillars carved into darkness, illuminated by a single warm lantern in the center., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s8": "Silhouettes of workers at midnight loading covered carts under the faint glow of burning torches., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s9": "A dark wooden cart draped in black fabric moving down a cobblestone Paris alleyway at night, seen from behind., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s10": "A symmetrical view down a narrow limestone corridor lined neatly with stacked skulls and bones, lit by warm candlelight., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s11": "A striking split view showing a sunlit Parisian sidewalk cafe at top and the quiet bone-lined catacomb chamber directly below., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s12": "A lone lantern sitting on a stone pedestal in the Paris catacombs corridor, warm light fading into dark shadows., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark"
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Catacombs_of_Paris",
+     "https://en.wikipedia.org/wiki/Holy_Innocents%27_Cemetery"
+    ],
+    "fmt": "short"
+   },
+   "script_model": "gemini-3.8-flash +wikipedia"
   }
  },
  "current": "202612160721",
