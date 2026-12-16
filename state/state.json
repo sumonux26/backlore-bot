@@ -1,9 +1,9 @@
 {
  "tg_chat": 1627057008,
- "tg_offset": 107663639,
+ "tg_offset": 107663640,
  "items": {
   "202612160721": {
-   "stage": "choose",
+   "stage": "need_script",
    "ideas": [
     {
      "topic": "Why the Golden Gate Bridge is orange, not gold",
@@ -23,11 +23,15 @@
    ],
    "fmt": "short",
    "created": "2026-12-16T07:21:10.645046+00:00",
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "topic": "Why millions of skeletons are under the streets of Paris",
+   "kind": "place"
   }
  },
  "current": "202612160721",
- "used_topics": [],
+ "used_topics": [
+  "paris-catacombs"
+ ],
  "posted": [],
  "paused": false,
  "voice_turn": 0
