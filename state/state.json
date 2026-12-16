@@ -3,7 +3,7 @@
  "tg_offset": 107663641,
  "items": {
   "202612160721": {
-   "stage": "make",
+   "stage": "preview",
    "ideas": [
     {
      "topic": "Why the Golden Gate Bridge is orange, not gold",
@@ -125,7 +125,10 @@
     ],
     "fmt": "short"
    },
-   "script_model": "gemini-3.8-flash +wikipedia"
+   "script_model": "gemini-3.8-flash +wikipedia",
+   "video": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/202612160721/video.mp4",
+   "duration": 65.9,
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_202612160721.mp4"
   }
  },
  "current": "202612160721",
