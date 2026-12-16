@@ -14,8 +14,7 @@ def enabled():
 
 def generate(prompt, seed=None):
     url = f"https://api.cloudflare.com/client/v4/accounts/{os.environ['CF_ACCOUNT_ID']}/ai/run/{MODEL}"
-    body = {'prompt': prompt[:2000], 'steps': 8}
-    if seed is not None: body['seed'] = int(seed)
+    body = {'prompt': prompt[:2000], 'steps': 8}  # this model accepts only prompt + steps (no seed)
     for attempt in range(4):
         try:
             r = requests.post(url, headers={'Authorization': f"Bearer {os.environ['CF_API_TOKEN']}"}, json=body, timeout=120)

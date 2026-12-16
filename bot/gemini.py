@@ -61,7 +61,7 @@ def generate(prompt, search=False, json_out=False, temperature=0.9):
         if search: b['tools'] = [{'google_search': {}}]
         elif json_out: b['generationConfig']['responseMimeType'] = 'application/json'
         return b
-    if search: m, js = _try_models(TEXT_MODELS, body, dead=_dead_search, patient=False)
+    if search: m, js = _try_models(TEXT_MODELS[:2], body, dead=_dead_search, patient=False)  # quick try; fall back fast
     else: m, js = _try_models(TEXT_MODELS, body)
     txt = ''.join(p.get('text', '') for p in js['candidates'][0]['content']['parts'])
     return txt, m
