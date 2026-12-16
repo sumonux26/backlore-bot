@@ -1,7 +1,7 @@
 """Topic ideas and scripts for Backlore (English, UK/USA/Europe backstories + some AI/tech history).
 Facts are researched with Google Search grounding; every script carries its sources."""
 import json, re
-import gemini
+import gemini, wiki
 
 STYLE = ("cinematic painted illustration, rich warm documentary style, detailed digital painting, "
          "dramatic light, no text, no letters, no logos, no watermark")
@@ -47,7 +47,17 @@ def write(topic, fmt='short', notes=None, previous=None):
               + SHAPE + RULES + LENGTH[fmt] + SCHEMA)
     if previous and notes:
         prompt += f"\nHere is the previous draft:\n{json.dumps(previous, ensure_ascii=False)}\nRewrite it following these notes from the producer: {notes}\n"
-    txt, model = gemini.generate(prompt, search=True, temperature=0.8)
+    try:
+        txt, model = gemini.generate(prompt, search=True, temperature=0.8)
+    except gemini.QuotaExhausted:
+        # no Google Search quota: write from Wikipedia articles instead, and cite them
+        refs = wiki.research(topic)
+        if not refs: raise
+        ref_txt = '\n\n'.join(f"SOURCE {i + 1}: {t} ({u})\n{x}" for i, (t, u, x) in enumerate(refs))
+        prompt2 = prompt.replace('Only facts you verified with Google Search.', 'Only facts stated in the SOURCES below.')
+        prompt2 += f"\nSOURCES (use only these facts; put their URLs in \"sources\"):\n{ref_txt}\n"
+        txt, model = gemini.generate(prompt2, json_out=True, temperature=0.8)
+        model += ' +wikipedia'
     sc = gemini.parse_json(txt)
     return validate(sc, fmt), model
 
@@ -84,7 +94,8 @@ def topic_ideas(recent, kind_mix=True, n=3):
               + ". Each must have a clear twist that can be told in 60 seconds, be family-friendly and non-political, and be verifiable."
               f"\nDo NOT repeat these: {', '.join(recent[-40:]) or 'none'}\n"
               'Answer with ONLY JSON: [{"topic": "one line", "kind": "place" or "tech", "region": "UK/USA/Europe", "why": "the twist in 12 words"}]')
-    txt, _ = gemini.generate(prompt, search=True, temperature=1.0)
+    try: txt, _ = gemini.generate(prompt, search=True, temperature=1.0)
+    except gemini.QuotaExhausted: txt, _ = gemini.generate(prompt, json_out=True, temperature=1.0)
     ideas = gemini.parse_json(txt)
     return [i for i in ideas if isinstance(i, dict) and i.get('topic')][:n]
 
