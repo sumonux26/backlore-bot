@@ -29,19 +29,19 @@ def _say(text, speed, v=None):
     return s[max(0, idx[0] - 300):idx[-1] + 600] if len(idx) else s
 
 def synth(lines, out_dir, v=None):
-    """one wav per line. The hook is read in two beats: calm first sentence, then a quicker, punchier twist."""
+    """one wav per line. The hook is read fast and punchy from the very first word (viewers decide in 1-2 seconds)."""
     os.makedirs(out_dir, exist_ok=True)
     for i, l in enumerate(lines):
         t = l['t']
         if i == 0:
             parts = [p for p in re.split(r'(?<=[.!?])\s+', t) if p.strip()]
             if len(parts) >= 2:
-                a = _say(parts[0], 0.92, v); b = _say(' '.join(parts[1:]), 1.1, v)
-                s = np.concatenate([a, np.zeros(int(0.14 * SR), np.float32), b])
+                a = _say(parts[0], 1.08, v); b = _say(' '.join(parts[1:]), 1.12, v)
+                s = np.concatenate([a, np.zeros(int(0.08 * SR), np.float32), b])
             else:
-                s = _say(t, 0.98, v)
+                s = _say(t, 1.08, v)
         elif l.get('rewind'):
             s = _say(t, 1.15, v)
         else:
-            s = _say(t, 1.0, v)
+            s = _say(t, 1.04, v)
         sf.write(os.path.join(out_dir, f'{i:02d}.wav'), s.astype(np.float32), SR, subtype='PCM_16')

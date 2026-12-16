@@ -8,9 +8,12 @@ STYLE = ("cinematic painted illustration, rich warm documentary style, detailed 
 
 SHAPE = """
 SHAPE OF EVERY VIDEO (follow exactly):
-1. HOOK (line 1): the most surprising fact, in 2 short sentences, max 14 words total.
-   The first sentence sounds ordinary, the second one is the twist. Example:
-   "This is London Bridge. But it's in the middle of the Arizona desert!"
+1. HOOK (line 1): the very first words must already be the shock. Most viewers decide in 1-2 seconds.
+   One punchy sentence of max 10 words stating the most surprising concrete fact (a number, a place, a strange claim),
+   optionally followed by a 2-4 word twist. Max 14 words in total. NO setup, NO "This is...", "Did you know",
+   "Imagine", "Meet", "Have you ever". Examples:
+   "London Bridge is sitting in the middle of the Arizona desert."
+   "Six million skeletons are stacked under the streets of Paris. On purpose."
 2. BRIDGE (line 2): a short question that sends us back in time, max 7 words. Example: "So, how did it get here?"
    Mark it with "rewind": {"from": 2026, "to": <the year the story starts>, "place": "<one or two words, e.g. LONDON>"}.
 3. STORY: tell what happened in time order, one clear idea per line, plain spoken English, short sentences,
@@ -27,7 +30,7 @@ RULES:
 - Labels: give a short on-screen label (a year, place, or number like "$2,460,000" / "10,276 blocks") on 3–5 important lines.
 - "img": an English image prompt for that line (what we SEE, one scene, vertical-friendly composition with the subject in the
   centre). Reuse the previous image by writing "same" when the line continues the same scene (the bridge line always uses "same").
-- hook_banner: 3–6 words in capitals that tease the twist, e.g. "LONDON BRIDGE IS IN ARIZONA?!".
+- hook_banner: 3–6 words in capitals that say the shocking fact of the hook (readable with the sound off), e.g. "LONDON BRIDGE IS IN ARIZONA?!".
 - title: YouTube title, max 70 characters, curiosity + clarity, no clickbait lies. Add #shorts only for shorts.
 """
 
@@ -38,7 +41,7 @@ Answer with ONLY this JSON (no markdown):
  "sources": ["https://...", "https://..."]}
 """
 
-LENGTH = {'short': "LENGTH: 11 to 14 lines, about 150-175 words in total (60-70 seconds).",
+LENGTH = {'short': "LENGTH: 8 to 11 lines, about 105-130 words in total (40-50 seconds). Every line must earn its place: cut background, keep the surprises.",
           'long': "LENGTH: 70 to 95 lines, about 1300-1500 words (8-10 minutes). Use chapters of 8-12 lines, each starting with a mini-hook."}
 
 def write(topic, fmt='short', notes=None, previous=None):

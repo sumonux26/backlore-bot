@@ -164,6 +164,7 @@ class Composer:
         l = self.tl[k]; c0, c1, z0, z1 = l['shot']
         u = ease((tt - l['shot_start']) / max(0.1, l['shot_end'] - l['shot_start']))
         cx = c0[0] + (c1[0] - c0[0]) * u; cy = c0[1] + (c1[1] - c0[1]) * u; z = z0 + (z1 - z0) * u
+        if k == 0 and tt < 0.7: z *= 1 + 0.22 * (1 - ease(tt / 0.7))   # fast zoom on the first frame: motion from 0:00
         p = (tt - l['shot_start']) / 0.28
         if 0 <= p < 1 and k > 0 and self.tl[k - 1]['img'] != l['img']: z *= 1 + 0.07 * (1 - ease(p))
         src = self.img(l['img']); sh, sw = src.shape[:2]
@@ -270,9 +271,10 @@ class Composer:
             if rw and rw[1] <= tt < rw[1] + 1.6:
                 q = 1 - ease((tt - rw[1]) / 1.6); fr = self.film(self.sepia(fr, q), tt, q)
         fr = (fr.astype(np.float32) * self.shade).astype(np.uint8)
-        if self.hook is not None:
-            hp = ease(tt / 0.35)
-            hb = scale_rgba(self.hook, 0.6 + 0.4 * hp + 0.06 * math.sin(min(1, tt / 0.35) * math.pi))
+        if self.hook is not None:   # on screen from the very first frame, with a quick punch
+            hp = 1.0
+            room = max(0.0, min(0.14, (W - 24) / self.hook.shape[1] - 1))
+            hb = scale_rgba(self.hook, 1.0 + room * (1 - ease(tt / 0.3)))
             y = (190 if self.fmt == 'short' else 70) - hb.shape[0] / 2 + 40 * self.k
             x = (W - hb.shape[1]) / 2 if self.fmt == 'short' else 60
             paste(fr, hb, x, y, hp)
