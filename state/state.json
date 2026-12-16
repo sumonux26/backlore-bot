@@ -1,6 +1,6 @@
 {
  "tg_chat": 1627057008,
- "tg_offset": 107663641,
+ "tg_offset": 107663643,
  "items": {
   "202612160721": {
    "stage": "approved",
@@ -132,7 +132,7 @@
    "approved_at": "2026-12-16T11:45:01.296206+00:00"
   },
   "20261216113354": {
-   "stage": "preview",
+   "stage": "approved",
    "topic": "The Great Stink: how a smelly summer built London's sewers",
    "kind": "place",
    "fmt": "short",
@@ -238,7 +238,8 @@
    "script_model": "gemini-3.8-flash +wikipedia",
    "video": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261216113354/video.mp4",
    "duration": 78.6,
-   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261216113354.mp4"
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261216113354.mp4",
+   "approved_at": "2026-12-16T11:50:49.606163+00:00"
   }
  },
  "used_topics": [
