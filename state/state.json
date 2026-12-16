@@ -136,7 +136,7 @@
    }
   },
   "20261216113354": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "The Great Stink: how a smelly summer built London's sewers",
    "kind": "place",
    "fmt": "short",
@@ -243,7 +243,11 @@
    "video": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261216113354/video.mp4",
    "duration": 78.6,
    "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261216113354.mp4",
-   "approved_at": "2026-12-16T11:50:49.606163+00:00"
+   "approved_at": "2026-12-16T11:50:49.606163+00:00",
+   "posted": {
+    "youtube": "BorQKvVfBus",
+    "facebook": "2274982093116103"
+   }
   },
   "20261216130153": {
    "stage": "preview",
@@ -358,12 +362,115 @@
    "video": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261216130153/video.mp4",
    "duration": 71.8,
    "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261216130153.mp4"
+  },
+  "20261216170138": {
+   "stage": "make",
+   "topic": "ELIZA: the 1960s chatbot people told their secrets to",
+   "kind": "tech",
+   "fmt": "short",
+   "created": "2026-12-16T17:01:38.571916+00:00",
+   "voice": "am_michael",
+   "script": {
+    "title": "The 1956 Secret Failure That Started AI #shorts",
+    "hook_banner": "THE FIRST AI WAS A FAILURE?!",
+    "description": "In 1956, researchers gathered at Dartmouth College to launch the very first artificial intelligence program. While they predicted human-level machines within a generation, the workshop was branded an outright failure. Here is the untold origin of modern AI. #ArtificialIntelligence #TechHistory #Shorts",
+    "tags": [
+     "artificial intelligence",
+     "ai history",
+     "dartmouth workshop",
+     "logic theorist",
+     "tech history",
+     "backlore"
+    ],
+    "lines": [
+     {
+      "t": "The first AI program launched in 1956. But it was called a total failure!",
+      "img": "s1",
+      "gap": 0.08
+     },
+     {
+      "t": "So, how did artificial intelligence begin?",
+      "img": "s1",
+      "rewind": {
+       "from": 2026,
+       "to": 1956,
+       "place": "DARTMOUTH"
+      }
+     },
+     {
+      "t": "The idea actually started in antiquity, with ancient myths of artificial beings created by craftsmen.",
+      "img": "s2"
+     },
+     {
+      "t": "Thousands of years later, the modern field was founded at Dartmouth College in 1956.",
+      "img": "s3",
+      "label": "1956"
+     },
+     {
+      "t": "At a historic campus workshop, researchers unveiled the concept for the first AI program.",
+      "img": "s4"
+     },
+     {
+      "t": "It was called Logic Theorist, presented by Allen Newell, Herbert Simon, and J. C. Shaw.",
+      "img": "s5",
+      "label": "LOGIC THEORIST"
+     },
+     {
+      "t": "Unlike modern AI systems, its entire software architecture was just a hand-written fixed script.",
+      "img": "s6"
+     },
+     {
+      "t": "The ambitious workshop attendees boldly predicted human-level machines would exist within a generation.",
+      "img": "s7"
+     },
+     {
+      "t": "Those same attendees went on to lead artificial intelligence research for decades.",
+      "img": "s8"
+     },
+     {
+      "t": "Yet researchers quickly realized they had deeply underestimated the true complexity of their goal.",
+      "img": "s9"
+     },
+     {
+      "t": "When it failed to deliver, AI was dismissed as a pipe dream and research funding dried up.",
+      "img": "s10",
+      "label": "PIPE DREAM"
+     },
+     {
+      "t": "The very founders of artificial intelligence began with a project labeled an outright failure.",
+      "img": "s11"
+     },
+     {
+      "t": "Follow for more strange stories behind famous inventions.",
+      "img": "s11"
+     }
+    ],
+    "image_prompts": {
+     "s1": "Vintage computer punch cards and glowing vacuum tubes in a dimly lit laboratory, vertical composition., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s2": "Silhouette of an ancient craftsman sculpting a lifelike human figure from bronze, vertical composition., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s3": "Exterior of Dartmouth College brick campus building in the 1950s, centered, vertical composition., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s4": "Silhouette of researchers gathered around a chalkboard covered in mathematical formulas, vertical composition., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s5": "Close-up of hands typing a complex fixed logical script on an early mechanical typewriter, vertical composition., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s6": "Overhead view of hand-written algorithm notes and mathematical logic sheets on a wooden desk, vertical composition., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s7": "Silhouette from behind of a scientist looking at a massive retro mainframe computer with flashing lights, vertical composition., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s8": "Retro 1960s research laboratory with mainframe tape reels turning slowly, centered, vertical composition., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s9": "A researcher seen from behind, sitting alone at a desk buried in technical diagrams, vertical composition., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s10": "An abandoned retro computer terminal in a darkened, dusty research room, vertical composition., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s11": "A glowing vacuum tube resting on a stack of 1950s research papers, centered, vertical composition., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark"
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/History_of_artificial_intelligence"
+    ],
+    "fmt": "short"
+   },
+   "script_model": "gemini-3.8-flash +wikipedia"
   }
  },
  "used_topics": [
   "paris-catacombs",
   "great-stink",
-  "bletchley-enigma"
+  "bletchley-enigma",
+  "eliza-chatbot"
  ],
  "posted": [
   {
@@ -374,12 +481,22 @@
    "at": "2026-12-16T13:01:52.715914+00:00",
    "youtube": "00eKRrBb7fA",
    "facebook": "1073636349096627"
+  },
+  {
+   "id": "20261216113354",
+   "topic": "The Great Stink: how a smelly summer built London's sewers",
+   "kind": "place",
+   "title": "The Great Stink: How Filth Built London's Sewers #shorts",
+   "at": "2026-12-16T17:01:37.148953+00:00",
+   "youtube": "BorQKvVfBus",
+   "facebook": "2274982093116103"
   }
  ],
  "paused": false,
- "voice_turn": 2,
+ "voice_turn": 3,
  "slots_done": [
-  "2026-12-16T13"
+  "2026-12-16T13",
+  "2026-12-16T17"
  ],
- "last_post_at": "2026-12-16T13:01:52.715897+00:00"
+ "last_post_at": "2026-12-16T17:01:37.148934+00:00"
 }
