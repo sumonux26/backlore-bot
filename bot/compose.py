@@ -53,6 +53,22 @@ def scale_rgba(rgba, s):
     h, w = rgba.shape[:2]
     return cv2.resize(rgba, (max(1, int(w * s)), max(1, int(h * s))), interpolation=cv2.INTER_LINEAR)
 
+BRAND = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'assets', 'brand', 'mark.png')
+
+def watermark_rgba(k=1.0, handle='@backlorehistory'):
+    """small hourglass mark + channel handle, burned into every frame so re-uploads still credit Backlore"""
+    size = int(58 * k)
+    f = ImageFont.truetype(INTER, int(34 * k))
+    bb = f.getbbox(handle, stroke_width=3)
+    tw, th = bb[2] - bb[0], bb[3] - bb[1]
+    w, h = size + int(12 * k) + tw + 6, max(size, th) + 6
+    im = Image.new('RGBA', (w, h), (0, 0, 0, 0))
+    if os.path.exists(BRAND):
+        im.alpha_composite(Image.open(BRAND).convert('RGBA').resize((size, size), Image.LANCZOS), (0, (h - size) // 2))
+    ImageDraw.Draw(im).text((size + int(12 * k) - bb[0], (h - th) // 2 - bb[1]), handle, font=f,
+                            fill=(255, 255, 255, 255), stroke_width=3, stroke_fill=(0, 0, 0, 200))
+    return np.array(im)
+
 SEPIA = np.float32([[0.131, 0.534, 0.272], [0.168, 0.686, 0.349], [0.189, 0.769, 0.393]])
 
 # ------------------------------------------------------------------ composer
@@ -91,6 +107,7 @@ class Composer:
         if self.hook is not None and fmt == 'short' and self.hook.shape[1] > W - 70:  # long banners shrink to fit the screen
             self.hook = scale_rgba(self.hook, (W - 70) / self.hook.shape[1])
         self.capf = ImageFont.truetype(ANTON, int(104 * self.k))
+        self.wm = watermark_rgba(1.0 if fmt == 'short' else 0.8)
         self.imgs, self.capc, self.labc, self.yearc = {}, {}, {}, {}
         self.grain = [np.random.default_rng(j).normal(0, 14, (H // 2, W // 2)).astype(np.float32) for j in range(6)]
         if self.rw:
@@ -274,6 +291,10 @@ class Composer:
                 cy = 1180 if self.fmt == 'short' else 880
                 paste(fr, cimg, (W - cimg.shape[1]) / 2, cy - cimg.shape[0] / 2)
                 break
+        # watermark: short = centred between the captions and the platform's title area (hard to crop); long = bottom right
+        wm = self.wm
+        if self.fmt == 'short': paste(fr, wm, (W - wm.shape[1]) / 2, 1390, 0.62)
+        else: paste(fr, wm, W - wm.shape[1] - 40, H - wm.shape[0] - 36, 0.62)
         if tt > self.total - 0.6:
             fr = (fr.astype(np.float32) * max(0, (self.total - tt) / 0.6)).astype(np.uint8)
         return fr
