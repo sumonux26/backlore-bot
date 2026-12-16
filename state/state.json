@@ -3,7 +3,7 @@
  "tg_offset": 107663643,
  "items": {
   "202612160721": {
-   "stage": "approved",
+   "stage": "done",
    "ideas": [
     {
      "topic": "Why the Golden Gate Bridge is orange, not gold",
@@ -129,7 +129,11 @@
    "video": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/202612160721/video.mp4",
    "duration": 65.9,
    "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_202612160721.mp4",
-   "approved_at": "2026-12-16T11:45:01.296206+00:00"
+   "approved_at": "2026-12-16T11:45:01.296206+00:00",
+   "posted": {
+    "youtube": "00eKRrBb7fA",
+    "facebook": "1073636349096627"
+   }
   },
   "20261216113354": {
    "stage": "approved",
@@ -240,13 +244,139 @@
    "duration": 78.6,
    "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261216113354.mp4",
    "approved_at": "2026-12-16T11:50:49.606163+00:00"
+  },
+  "20261216130153": {
+   "stage": "make",
+   "topic": "The secret country house where computers helped win a war",
+   "kind": "tech",
+   "fmt": "short",
+   "created": "2026-12-16T13:01:53.537830+00:00",
+   "voice": "af_heart",
+   "script": {
+    "title": "The Secret Comic Book Monarch of Latveria #shorts",
+    "hook_banner": "THIS EUROPEAN MONARCH IS FAKE?!",
+    "description": "Doctor Doom rules the Eastern European nation of Latveria with high-tech armor and dark sorcery. Discover how Stan Lee and Jack Kirby built one of Marvel's greatest supervillains in the 1960s. #DoctorDoom #Marvel #Latveria",
+    "tags": [
+     "doctor doom",
+     "marvel comics",
+     "latveria",
+     "fantastic four",
+     "stan lee",
+     "jack kirby",
+     "comic history",
+     "supervillains"
+    ],
+    "lines": [
+     {
+      "t": "This monarch rules an Eastern European country. But his nation is completely fictional!",
+      "img": "s1",
+      "gap": 0.08
+     },
+     {
+      "t": "So, when was this ruler created?",
+      "img": "s1",
+      "rewind": {
+       "from": 2026,
+       "to": 1962,
+       "place": "LATVERIA"
+      }
+     },
+     {
+      "t": "In July 1962, writer Stan Lee and artist Jack Kirby created Doctor Doom.",
+      "img": "s2",
+      "label": "JULY 1962"
+     },
+     {
+      "t": "He made his debut in The Fantastic Four issue five as their archenemy.",
+      "img": "s3"
+     },
+     {
+      "t": "Two years later, in 1964, Marvel revealed his full origin story in an annual.",
+      "img": "s4",
+      "label": "1964"
+     },
+     {
+      "t": "His real name was Victor Werner von Doom, born to a healer and a Romani witch.",
+      "img": "s5",
+      "label": "LATVERIA"
+     },
+     {
+      "t": "During college, a terrible laboratory accident left his face permanently scarred.",
+      "img": "s6"
+     },
+     {
+      "t": "He blamed his rival, Mister Fantastic, the leader of the Fantastic Four, for the disaster.",
+      "img": "s7"
+     },
+     {
+      "t": "Doom forged a metal mask to conceal his scars, along with magical armor.",
+      "img": "s8"
+     },
+     {
+      "t": "The suit granted him superhuman strength, flight, and advanced high-tech weaponry.",
+      "img": "s9"
+     },
+     {
+      "t": "He mastered science and sorcery, trying to bring world order by ruling humanity.",
+      "img": "s10"
+     },
+     {
+      "t": "He became monarch of Latveria, fighting heroes like The Avengers, Spider-Man, and Iron Man.",
+      "img": "s11",
+      "label": "LATVERIA"
+     },
+     {
+      "t": "Today, this armored ruler of Latveria remains one of Marvel's most iconic villains.",
+      "img": "s12"
+     },
+     {
+      "t": "Follow for more strange stories behind famous places.",
+      "img": "s12"
+     }
+    ],
+    "image_prompts": {
+     "s1": "A cinematic vertical view of a shadowy castle perched on an Eastern European mountain, centered silhouette of a hooded figure looking over the misty valley, cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s2": "A vintage 1960s comic artist drafting table seen from above, hands sketching comic panels with ink bottles and pencils around, cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s3": "A close-up vertical shot of vintage comic book pages showing colorful retro superhero artwork under warm studio light, cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s4": "A collector holding an aged 1960s annual comic book, hands visible from behind the cover, cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s5": "A mysterious old cottage interior in the woods, glowing potions and mystical herbs on wooden tables in soft lighting, cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s6": "A dramatic shot from behind a college scientist recoiling as glass equipment shatters with bright chemical sparks in a dark lab, cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s7": "Two college silhouettes standing in a shadowy laboratory doorway facing away from each other with cold tension, cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s8": "Glowing iron tongs holding a polished cold metal mask over a blazing blacksmith forge, sparks flying upward, cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s9": "Centered vertical shot of metallic armored gauntlets glowing with futuristic green energy at the fingertips, cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s10": "A dark throne room with ancient spellbooks resting next to glowing futuristic holographic computer consoles, cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s11": "A dramatic silhouette of an armored monarch standing on a stone balcony overlooking a cobblestone European capital, cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s12": "A museum display case showcasing a gleaming steel mask and green hooded cloak under a dramatic spotlight, cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark"
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Doctor_Doom",
+     "https://en.wikipedia.org/wiki/Secret_Invasion_(miniseries)"
+    ],
+    "fmt": "short"
+   },
+   "script_model": "gemini-3.8-flash +wikipedia"
   }
  },
  "used_topics": [
   "paris-catacombs",
-  "great-stink"
+  "great-stink",
+  "bletchley-enigma"
  ],
- "posted": [],
+ "posted": [
+  {
+   "id": "202612160721",
+   "topic": "Why millions of skeletons are under the streets of Paris",
+   "kind": "place",
+   "title": "Why Millions of Skeletons Lie Beneath Paris #shorts",
+   "at": "2026-12-16T13:01:52.715914+00:00",
+   "youtube": "00eKRrBb7fA",
+   "facebook": "1073636349096627"
+  }
+ ],
  "paused": false,
- "voice_turn": 1
+ "voice_turn": 2,
+ "slots_done": [
+  "2026-12-16T13"
+ ],
+ "last_post_at": "2026-12-16T13:01:52.715897+00:00"
 }
