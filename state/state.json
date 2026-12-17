@@ -673,6 +673,435 @@
    "created": "2026-12-17T17:08:44.964643+00:00",
    "voice": "af_heart",
    "script_fail": 3
+  },
+  "20261217181657": {
+   "stage": "make",
+   "topic": "Why the Golden Gate Bridge is orange, not gold",
+   "kind": "place",
+   "fmt": "long",
+   "created": "2026-12-17T18:16:57.975364+00:00",
+   "voice": "am_michael",
+   "script": {
+    "title": "Why the Golden Gate Was Never Made of Gold",
+    "hook_banner": "THE GOLDEN GATE ISN'T GOLD!",
+    "description": "Long before California's frantic gold rush transformed the West Coast, the Golden Gate had already received its world-famous name. Discover how a quiet Spanish garrison founded in 1776 survived catastrophic disasters to become a global metropolis surrounded by 80,000 acres of protected nature. #SanFrancisco #GoldenGate #History",
+    "tags": [
+     "Golden Gate",
+     "San Francisco history",
+     "Presidio of San Francisco",
+     "California Gold Rush",
+     "1906 San Francisco earthquake",
+     "Muir Woods",
+     "Alcatraz",
+     "Golden Gate National Parks Conservancy"
+    ],
+    "lines": [
+     {
+      "t": "The Golden Gate was named decades before finding any gold. Decades earlier.",
+      "img": "s1",
+      "gap": 0.08
+     },
+     {
+      "t": "So, when did this story start?",
+      "img": "s1",
+      "rewind": {
+       "from": 2026,
+       "to": 1776,
+       "place": "SAN FRANCISCO"
+      }
+     },
+     {
+      "t": "Long before any modern buildings lined this foggy California coast, an ancient people called these shores their permanent home.",
+      "img": "s2"
+     },
+     {
+      "t": "Prior to European settlement, this entire coastal peninsula was inhabited by the Yelamu Ohlone people.",
+      "img": "s2"
+     },
+     {
+      "t": "The Yelamu Ohlone lived in balance with the rolling windswept hills, tidal waters, and cool Pacific ocean climate.",
+      "img": "s3"
+     },
+     {
+      "t": "They fished the rich bay waters and gathered along the beaches long before European empires drew maps here.",
+      "img": "s4"
+     },
+     {
+      "t": "For countless generations, the natural ocean entrance connecting the Pacific to the inland bay remained quiet and untouched.",
+      "img": "s5"
+     },
+     {
+      "t": "There were no massive towers, no crowded merchant docks, and no thoughts of glittering precious metals anywhere.",
+      "img": "s5"
+     },
+     {
+      "t": "The wild coastal cliffs simply waited under cool coastal breezes as sailing ships explored the world's oceans.",
+      "img": "s6"
+     },
+     {
+      "t": "Then, in the late eighteenth century, a Spanish colonial expedition arrived to claim this vital shoreline forever.",
+      "img": "s7"
+     },
+     {
+      "t": "In the historic summer of 1776, Spanish settlers officially reached the northern tip of the fog-covered peninsula.",
+      "img": "s8"
+     },
+     {
+      "t": "On June 29, 1776, settlers from New Spain established their new military outpost beside the water.",
+      "img": "s9",
+      "label": "JUNE 29, 1776"
+     },
+     {
+      "t": "They positioned this fortified garrison, the Presidio of San Francisco, directly guarding the entrance at the Golden Gate.",
+      "img": "s10"
+     },
+     {
+      "t": "Just a few miles away from the military fort, the settlers established the Mission San Francisco de Asís.",
+      "img": "s11"
+     },
+     {
+      "t": "Both the new Presidio garrison and the religious mission were named in direct honor of Francis of Assisi.",
+      "img": "s12"
+     },
+     {
+      "t": "This means the name Golden Gate was officially documented and established right at the very birth of the settlement.",
+      "img": "s13"
+     },
+     {
+      "t": "The famous name had nothing to do with gold mines, yellow paint, or glittering treasures pulled from mountain streams.",
+      "img": "s13"
+     },
+     {
+      "t": "The Spanish settlers simply recognized the rocky strait as a magnificent natural gateway into the sheltered bay.",
+      "img": "s14"
+     },
+     {
+      "t": "For decades, the windswept frontier post remained a remote and quiet territory under Spanish colonial administration.",
+      "img": "s15"
+     },
+     {
+      "t": "Then came 1849, and a sudden discovery inland sent shockwaves across the entire civilized world.",
+      "img": "s16"
+     },
+     {
+      "t": "The California gold rush of 1849 suddenly erupted, drawing hundreds of thousands of fortune hunters toward the harbor.",
+      "img": "s17",
+      "label": "1849"
+     },
+     {
+      "t": "Because of this massive rush, countless newcomers mistakenly assumed the Golden Gate was named after the gold fever itself.",
+      "img": "s18"
+     },
+     {
+      "t": "In truth, the Golden Gate had already carried its title for seventy-three years before anyone discovered gold here.",
+      "img": "s18"
+     },
+     {
+      "t": "The sudden gold rush brought unprecedented and extraordinarily rapid growth to what had been a quiet coastal village.",
+      "img": "s19"
+     },
+     {
+      "t": "Eager prospectors, merchants, and sailors poured through the strait on thousands of heavily laden wooden sailing vessels.",
+      "img": "s20"
+     },
+     {
+      "t": "Vast tent settlements and bustling commercial warehouses quickly spread across the steep sand hills overlooking the harbor.",
+      "img": "s21"
+     },
+     {
+      "t": "Almost overnight, that explosive population surge turned San Francisco into the largest city on the entire West Coast.",
+      "img": "s22"
+     },
+     {
+      "t": "Enormous wealth began circulating through the harbor streets, transforming the frontier outpost into a commercial powerhouse.",
+      "img": "s23"
+     },
+     {
+      "t": "The once-lonely ocean waters of the Golden Gate had become the central entry point for American westward expansion.",
+      "img": "s24"
+     },
+     {
+      "t": "Such explosive expansion meant the booming city desperately needed a completely reorganized system of civic government.",
+      "img": "s25"
+     },
+     {
+      "t": "In 1856, local leaders officially transformed San Francisco into a consolidated city and county.",
+      "img": "s26"
+     },
+     {
+      "t": "Grand commercial banks, ornate civic halls, and distinct neighborhoods rapidly expanded across the peninsula during the decades that followed.",
+      "img": "s27"
+     },
+     {
+      "t": "San Francisco became celebrated across the world for its eclectic architecture, growing financial affluence, and mild coastal climate.",
+      "img": "s27"
+     },
+     {
+      "t": "Yet beneath all that newfound wealth and architectural splendor, an immense geological disaster was quietly waiting underground.",
+      "img": "s28"
+     },
+     {
+      "t": "In the early morning hours of 1906, a violent earthquake suddenly tore through the heart of the sleeping city.",
+      "img": "s29"
+     },
+     {
+      "t": "Unstoppable fires quickly erupted from broken gas lines, spreading uncontrollably and destroying three-quarters of the entire city.",
+      "img": "s30",
+      "label": "3/4 DESTROYED"
+     },
+     {
+      "t": "Hundreds of city blocks lay in smoking ruins, leaving vast stretches of the once-proud metropolis completely leveled.",
+      "img": "s31"
+     },
+     {
+      "t": "Thousands of stunned residents fled toward the beaches and coastal parks as dark smoke filled the sky.",
+      "img": "s32"
+     },
+     {
+      "t": "The terrible destruction of 1906 seemed like it would permanently end San Francisco's standing as a great world city.",
+      "img": "s33"
+     },
+     {
+      "t": "Instead of abandoning their shattered home, the determined survivors began rebuilding with astonishing, record-breaking speed.",
+      "img": "s34"
+     },
+     {
+      "t": "Construction crews worked continuously, clearing millions of tons of charred debris and erecting sturdy new buildings.",
+      "img": "s35"
+     },
+     {
+      "t": "Fresh neighborhoods quickly rose from the ash, restoring the city's celebrated eclectic architecture with renewed civic pride.",
+      "img": "s36"
+     },
+     {
+      "t": "To prove to the globe that it had fully recovered, San Francisco hosted the Panama-Pacific International Exposition.",
+      "img": "s37"
+     },
+     {
+      "t": "This magnificent international exposition welcomed millions of travelers from every continent to celebrate global trade and progress.",
+      "img": "s37"
+     },
+     {
+      "t": "Grand exhibition halls, monumental sculptures, and illuminated towers showcased the city's complete and triumphant rebirth.",
+      "img": "s38"
+     },
+     {
+      "t": "The historic event showed the world that San Francisco could survive and overcome the worst disaster imaginable.",
+      "img": "s39"
+     },
+     {
+      "t": "Prosperity returned rapidly, reaffirming the Golden Gate strait as an essential international crossroads of maritime trade.",
+      "img": "s40"
+     },
+     {
+      "t": "The rebuilt metropolis pushed boldly forward, driven by financial strength and an ambitious spirit of innovation.",
+      "img": "s41"
+     },
+     {
+      "t": "Its strategic position beside the natural entrance of the bay ensured its international prominence would never fade.",
+      "img": "s42"
+     },
+     {
+      "t": "Today, that rebuilt frontier outpost has grown into one of the most influential economic centers on Earth.",
+      "img": "s43"
+     },
+     {
+      "t": "San Francisco officially stands today as the seventeenth-largest major city in the entire United States.",
+      "img": "s44"
+     },
+     {
+      "t": "It also holds the unique distinction of being the second-densest major city in the whole country.",
+      "img": "s45"
+     },
+     {
+      "t": "By 2025, the official population of the City and County of San Francisco reached 826,079 residents.",
+      "img": "s46",
+      "label": "826,079"
+     },
+     {
+      "t": "It ranks as the fourth-most populous city in California, and the second most-populous city in the Bay Area.",
+      "img": "s46"
+     },
+     {
+      "t": "Expanding outward into the surrounding communities, some 4.6 million residents live within the metropolitan statistical area.",
+      "img": "s47"
+     },
+     {
+      "t": "The wider San Jose-San Francisco-Oakland combined statistical area is home to around 9.2 million people.",
+      "img": "s47"
+     },
+     {
+      "t": "That massive regional population makes it the fifth-largest combined statistical area anywhere in the United States.",
+      "img": "s48"
+     },
+     {
+      "t": "The city is globally renowned as a hub for technology and finance, famed for its affluence and mild climate.",
+      "img": "s49"
+     },
+     {
+      "t": "Yet alongside this bustling modern wealth sits a remarkable commitment to protecting the wild landscapes around it.",
+      "img": "s50"
+     },
+     {
+      "t": "Surrounding this dense urban capital lies an astonishing public parkland that attracts more visitors than any other.",
+      "img": "s51"
+     },
+     {
+      "t": "The Golden Gate National Recreation Area has earned the title of the most visited national park in the country.",
+      "img": "s52"
+     },
+     {
+      "t": "To protect this extraordinary coastal sanctuary, dedicated citizens created the Golden Gate National Parks Association in 1981.",
+      "img": "s53"
+     },
+     {
+      "t": "In 2003, the thriving nonprofit cooperating association officially changed its name to the Golden Gate National Parks Conservancy.",
+      "img": "s54"
+     },
+     {
+      "t": "Today, the organization is widely recognized as one of the largest and most effective park partners nationwide.",
+      "img": "s55"
+     },
+     {
+      "t": "Charity Navigator has awarded the organization a Three-Star Charity rating for its strong stewardship and financial health.",
+      "img": "s56"
+     },
+     {
+      "t": "Its work is made possible through generous support from members, individual donors, foundations, and public agencies.",
+      "img": "s57"
+     },
+     {
+      "t": "Additional support comes from earned income generated by the ongoing operation of park stores, cafes, and guided tours.",
+      "img": "s58"
+     },
+     {
+      "t": "Urban planners across the globe now consider the Conservancy's work a model for urban park management worldwide.",
+      "img": "s59"
+     },
+     {
+      "t": "Their devoted teams ensure that historic landmarks and delicate ecosystems remain protected for future generations to enjoy.",
+      "img": "s60"
+     },
+     {
+      "t": "Over the past several decades, this dedicated association has directed an astonishing fortune into these public lands.",
+      "img": "s61"
+     },
+     {
+      "t": "The Parks Conservancy has provided nearly $300 million in aid to support San Francisco Bay Area parks.",
+      "img": "s62",
+      "label": "$300,000,000"
+     },
+     {
+      "t": "Their conservation and research projects are visible across a staggering eighty thousand acres of protected open space.",
+      "img": "s63"
+     },
+     {
+      "t": "These funds drive continuous habitat restoration, scientific research, historic site transformations, and extensive trail improvements.",
+      "img": "s64"
+     },
+     {
+      "t": "Their direct stewardship protects legendary locations including Crissy Field, Lands End, and ancient redwoods at Muir Woods.",
+      "img": "s65"
+     },
+     {
+      "t": "They also support the historic island of Alcatraz and the landmark Presidio of San Francisco itself.",
+      "img": "s66"
+     },
+     {
+      "t": "Right at the historic Presidio, where Spanish settlers founded their garrison in 1776, the Golden Gate name still endures.",
+      "img": "s67"
+     },
+     {
+      "t": "The Golden Gate was never named for glittering gold metal, but for the majestic strait guarding these shores.",
+      "img": "s68"
+     },
+     {
+      "t": "Today, eighty thousand acres of conserved natural beauty remain the real, enduring treasure of the Golden Gate.",
+      "img": "s69"
+     },
+     {
+      "t": "Follow for more strange stories behind famous places.",
+      "img": "s69"
+     }
+    ],
+    "image_prompts": {
+     "s1": "A misty ocean strait flanked by dramatic cliffs with golden sunlight breaking through fog, vertical framing with the open water in the centre., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s2": "Lush coastal hills of northern California overlooking the ocean under morning fog, vertical composition with wildflower slopes centered., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s3": "Silhouette of indigenous hunter seen from behind looking out across tranquil coastal wetlands and tidal waters at dawn., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s4": "A close-up of woven reeds and traditional shell tools resting beside calm bay water on a sandy shore., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s5": "Expansive view of the narrow ocean entrance surrounded by headlands under low-hanging coastal fog, vertical orientation., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s6": "A lone seabird gliding above dramatic rocky sea bluffs overlooking crashing Pacific waves in central vertical frame., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s7": "A historical Spanish sailing vessel anchored far in the misty bay waters, viewed through coastal grasses from behind., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s8": "Silhouette of Spanish colonial explorers seen from behind standing on a high windswept coastal ridge overlooking the strait., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s9": "Historical adobe brick walls and wooden timbers of a frontier Spanish garrison under construction on a grassy bluff., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s10": "The stone and adobe walls of the historic Presidio fortification centered on the headland overlooking the bay entrance., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s11": "The white whitewashed facade and red-tiled roof of a Spanish colonial mission building centered in frame., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s12": "Carved stone religious statue of Francis of Assisi on the rustic colonial church wall, dramatic side lighting., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s13": "An antique hand-drawn Spanish nautical map from 1776 showing the coastline and bay entrance, illuminated by candlelight., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s14": "Dramatic view of steep coastal bluffs plunging into the deep ocean channel under soft afternoon sunlight., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s15": "A quiet grassy hill with a rustic wooden flagpole overlooking the empty, shimmering bay waters at sunset., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s16": "Hands holding a shallow metal prospector pan revealing a few sparkling yellow flakes in murky river water., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s17": "A chaotic harbor filled with wooden sailing ship masts crowded against wooden piers under a pale morning sky., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s18": "Silhouette of a bearded prospector carrying a heavy pack seen from behind, looking out across the bustling harbor., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s19": "Crowded hillside wooden shanties and brick warehouses quickly erected along a bustling unpaved frontier street., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s20": "Dozens of tall wooden sailing ships anchored tightly together in the calm blue bay water in vertical perspective., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s21": "Canvas tents and smoking chimneys dotting the steep grassy hillsides above the growing port city., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s22": "Panorama of the booming frontier city filled with multi-story brick buildings and crowded docks centered in frame., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s23": "A heavy iron bank vault door standing slightly open inside a historic nineteenth-century financial building., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s24": "A large sailing vessel cutting through ocean waves as it passes through the narrow headlands of the Golden Gate., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s25": "Historic neoclassical government hall with tall stone pillars and arched windows centered under clear daylight., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s26": "An ornate nineteenth-century legal document with official wax seal and flourishing calligraphy on wooden desk., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s27": "Victorian houses with intricate wooden trim and bay windows lining a steep hillside street, vertical composition., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s28": "A cracked cobblestone street in shadow, emphasizing tension beneath the historic urban landscape., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s29": "Brick buildings collapsed into rubble on a historic street with dust rising into the early dawn air., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s30": "Massive towering walls of smoke and orange flames consuming city blocks seen from across the bay water., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s31": "A lone silhouette of a person standing amidst charred brick chimneys and smoking rubble looking across the ruins., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s32": "Refugees gathered in temporary canvas tents pitched on open coastal grass overlooking the cold blue bay., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s33": "Ruined stone arches standing solitary against a gray overcast sky surrounded by fields of broken masonry., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s34": "Close-up of workers' hands fitting new red bricks into a rising wall with trowel and fresh wet mortar., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s35": "Wooden scaffolding wrapped around a grand rising neoclassical building under bright California sunshine., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s36": "Ornate restored historic building facades with bay windows and decorative carvings gleaming under sunlight., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s37": "The majestic grand dome of the Palace of Fine Arts reflected in a calm lagoon, vertical composition., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s38": "Detailed neoclassical stone colonnade with classical statues and archways under clear blue sky., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s39": "Silhouette of exhibition visitors viewed from behind admiring an illuminated grand rotunda at dusk., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s40": "A commercial steamship gliding smoothly through the Golden Gate strait between green headlands under midday light., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s41": "Historic financial district street with tall stone buildings framing a view toward the sparkling bay water., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s42": "Wide vertical view of the bay entrance with gentle waves lapping against rugged shoreline rocks., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s43": "Modern glass and steel skyscrapers rising dramatically behind historic brick architecture in downtown San Francisco., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s44": "A high-angle view looking down a steep paved street with iconic cable car tracks leading toward the dense city center., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s45": "Dense rows of colorful eclectic townhouses closely packed along rolling city hillsides, vertical frame., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s46": "Pedestrians walking briskly through a sunny metropolitan plaza surrounded by modern architecture., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s47": "Vast aerial view of sprawling urban and suburban shorelines encircling the blue waters of the San Francisco Bay., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s48": "Dramatic coastal ridge overlooking the extensive glowing urban landscape around the bay at twilight., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s49": "Gleaming glass office towers reflecting the golden rays of sunset above bustling urban streets., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s50": "A lush coastal trail winding through native green shrubs toward the ocean bluffs in vertical perspective., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s51": "A scenic overlook of pristine headlands and rocky beaches meeting crashing Pacific surf under clear skies., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s52": "A wooden National Park sign standing neatly along a scenic coastal trail overlooking the bay mouth., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s53": "Hands planting native green seedlings into rich coastal soil on a restored hillside slope., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s54": "An elegant park conservancy information plaque mounted on a rustic wooden post near a scenic trailhead., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s55": "A park ranger silhouette seen from behind looking out over a restored coastal wetland preserve., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s56": "A clean modern park visitor center built from natural cedar wood surrounded by native coastal gardens., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s57": "Visitors enjoying an outdoor cafe terrace overlooking green lawns and the sparkling coastal waters., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s58": "A neatly organized national park gift shop displaying natural history books and trail maps on wooden shelves., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s59": "A well-maintained wooden boardwalk curving gracefully through a protected coastal valley filled with tall grasses., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s60": "Close-up of native flowering coastal plants blooming along the rocky ocean cliffs in vertical orientation., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s61": "A restored historic brick battery structure integrated into green coastal bluffs overlooking the water., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s62": "Sunlight illuminating a wide, beautifully maintained gravel walking trail through coastal parklands., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s63": "A breathtaking high-angle view of sweeping green headlands stretching along the ocean coast for miles., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s64": "Field researchers in silhouettes seen from behind examining native plant growth on a coastal bluff., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s65": "Towering ancient redwood trees reaching high into the morning mist with sunbeams filtering through branches., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s66": "The rocky silhouette of Alcatraz Island centered in the blue bay waters under a crisp afternoon sky., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s67": "The historic stone entrance markers and tall eucalyptus trees of the Presidio overlooking the bay., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s68": "The dramatic natural ocean entrance between steep rocky headlands illuminated by warm sunset light., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s69": "A peaceful panoramic vista of protected coastal cliffs, green hills, and open blue ocean stretching to the horizon., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark"
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Golden_Gate_National_Parks_Conservancy",
+     "https://en.wikipedia.org/wiki/San_Francisco"
+    ],
+    "fmt": "long"
+   },
+   "script_model": "gemini-3.8-flash +wikipedia"
   }
  },
  "used_topics": [
@@ -682,7 +1111,8 @@
   "eliza-chatbot",
   "driverless-1980s",
   "stonehenge-auction",
-  "tower-ravens"
+  "tower-ravens",
+  "golden-gate-color"
  ],
  "posted": [
   {
@@ -723,7 +1153,7 @@
   }
  ],
  "paused": false,
- "voice_turn": 6,
+ "voice_turn": 7,
  "slots_done": [
   "2026-12-16T13",
   "2026-12-16T17",
