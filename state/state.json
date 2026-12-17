@@ -1,6 +1,6 @@
 {
  "tg_chat": 1627057008,
- "tg_offset": 107663654,
+ "tg_offset": 107663655,
  "items": {
   "202612160721": {
    "stage": "done",
@@ -570,7 +570,7 @@
    "post_tries": 2
   },
   "20261217155249": {
-   "stage": "preview",
+   "stage": "approved",
    "topic": "The man who bought Stonehenge at an auction",
    "kind": "place",
    "fmt": "short",
@@ -661,7 +661,8 @@
    "script_model": "gemini-3.8-flash +wikipedia",
    "video": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261217155249/video.mp4",
    "duration": 51.4,
-   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261217155249.mp4"
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261217155249.mp4",
+   "approved_at": "2026-12-17T16:27:32.479021+00:00"
   }
  },
  "used_topics": [
