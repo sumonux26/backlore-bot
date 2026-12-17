@@ -364,7 +364,7 @@
    "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261216130153.mp4"
   },
   "20261216170138": {
-   "stage": "make",
+   "stage": "preview",
    "topic": "ELIZA: the 1960s chatbot people told their secrets to",
    "kind": "tech",
    "fmt": "short",
@@ -463,7 +463,10 @@
     ],
     "fmt": "short"
    },
-   "script_model": "gemini-3.8-flash +wikipedia"
+   "script_model": "gemini-3.8-flash +wikipedia",
+   "video": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261216170138/video.mp4",
+   "duration": 78.5,
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261216170138.mp4"
   },
   "20261217045120": {
    "stage": "need_script",
