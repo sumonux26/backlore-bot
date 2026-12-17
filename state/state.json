@@ -1,6 +1,6 @@
 {
  "tg_chat": 1627057008,
- "tg_offset": 107663643,
+ "tg_offset": 107663645,
  "items": {
   "202612160721": {
    "stage": "done",
@@ -464,13 +464,22 @@
     "fmt": "short"
    },
    "script_model": "gemini-3.8-flash +wikipedia"
+  },
+  "20261217045120": {
+   "stage": "need_script",
+   "topic": "A self-driving van on German highways in the 1980s",
+   "kind": "tech",
+   "fmt": "short",
+   "created": "2026-12-17T04:51:20.359303+00:00",
+   "voice": "af_heart"
   }
  },
  "used_topics": [
   "paris-catacombs",
   "great-stink",
   "bletchley-enigma",
-  "eliza-chatbot"
+  "eliza-chatbot",
+  "driverless-1980s"
  ],
  "posted": [
   {
@@ -493,7 +502,7 @@
   }
  ],
  "paused": false,
- "voice_turn": 3,
+ "voice_turn": 4,
  "slots_done": [
   "2026-12-16T13",
   "2026-12-16T17"
