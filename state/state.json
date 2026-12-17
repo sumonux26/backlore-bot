@@ -474,7 +474,7 @@
    }
   },
   "20261217045120": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "A self-driving van on German highways in the 1980s",
    "kind": "tech",
    "fmt": "short",
@@ -565,7 +565,8 @@
    "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261217045120.mp4",
    "approved_at": "2026-12-17T15:29:37.286892+00:00",
    "posted": {
-    "youtube": "C1RRLqF0MGs"
+    "youtube": "C1RRLqF0MGs",
+    "facebook": "1696155125232864"
    },
    "post_tries": 2
   },
@@ -663,6 +664,15 @@
    "duration": 51.4,
    "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261217155249.mp4",
    "approved_at": "2026-12-17T16:27:32.479021+00:00"
+  },
+  "20261217170844": {
+   "stage": "need_script",
+   "topic": "Why the Tower of London is never allowed to lose its ravens",
+   "kind": "place",
+   "fmt": "long",
+   "created": "2026-12-17T17:08:44.964643+00:00",
+   "voice": "af_heart",
+   "script_fail": 1
   }
  },
  "used_topics": [
@@ -671,7 +681,8 @@
   "bletchley-enigma",
   "eliza-chatbot",
   "driverless-1980s",
-  "stonehenge-auction"
+  "stonehenge-auction",
+  "tower-ravens"
  ],
  "posted": [
   {
@@ -700,14 +711,24 @@
    "at": "2026-12-17T15:52:49.071430+00:00",
    "youtube": "O52tfZHvae8",
    "facebook": "1931366518030201"
+  },
+  {
+   "id": "20261217045120",
+   "topic": "A self-driving van on German highways in the 1980s",
+   "kind": "tech",
+   "title": "The Secret 1980s Origins of Self-Driving Cars #shorts",
+   "at": "2026-12-17T17:08:36.243053+00:00",
+   "youtube": "C1RRLqF0MGs",
+   "facebook": "1696155125232864"
   }
  ],
  "paused": false,
- "voice_turn": 5,
+ "voice_turn": 6,
  "slots_done": [
   "2026-12-16T13",
   "2026-12-16T17",
-  "2026-12-17T13"
+  "2026-12-17T13",
+  "2026-12-17T17"
  ],
- "last_post_at": "2026-12-17T15:52:49.071407+00:00"
+ "last_post_at": "2026-12-17T17:08:36.243037+00:00"
 }
