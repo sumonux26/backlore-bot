@@ -469,12 +469,92 @@
    "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261216170138.mp4"
   },
   "20261217045120": {
-   "stage": "need_script",
+   "stage": "make",
    "topic": "A self-driving van on German highways in the 1980s",
    "kind": "tech",
    "fmt": "short",
    "created": "2026-12-17T04:51:20.359303+00:00",
-   "voice": "af_heart"
+   "voice": "af_heart",
+   "script": {
+    "title": "The Secret 1980s Origins of Self-Driving Cars #shorts",
+    "hook_banner": "SELF-DRIVING CARS IN 1987?!",
+    "description": "Decades before modern autonomous vehicles took over tech headlines, researchers in Europe and across the world were already building driverless cars. Discover the strange origins of autonomous driving from the 1920s to the Prometheus project. #techhistory #autonomousvehicles #inventions",
+    "tags": [
+     "self driving cars",
+     "autonomous vehicles",
+     "history of technology",
+     "mercedes benz",
+     "inventions",
+     "backlore"
+    ],
+    "lines": [
+     {
+      "t": "Mercedes-Benz launched self-driving vehicle projects in 1987. Decades early.",
+      "img": "s1",
+      "gap": 0.08
+     },
+     {
+      "t": "So, how did this tech start?",
+      "img": "s1",
+      "rewind": {
+       "from": 2026,
+       "to": 1920,
+       "place": "GERMANY"
+      }
+     },
+     {
+      "t": "The concept was anticipated by radio control tests back in the 1920s.",
+      "img": "s2",
+      "label": "1920s"
+     },
+     {
+      "t": "After World War Two, engineers developed driver assistance systems, launching vehicle trials in the 1950s.",
+      "img": "s3",
+      "label": "1950s"
+     },
+     {
+      "t": "In 1977, Japan's Tsukuba Mechanical Engineering Laboratory built the very first semi-autonomous car.",
+      "img": "s4",
+      "label": "1977"
+     },
+     {
+      "t": "The United States joined the race in 1984 with Carnegie Mellon University's DARPA-funded Navlab.",
+      "img": "s5"
+     },
+     {
+      "t": "Then in Europe, engineering reached a whole new level in 1987.",
+      "img": "s6"
+     },
+     {
+      "t": "Mercedes-Benz partnered with the University of the Bundeswehr Munich on the EUREKA Prometheus Project.",
+      "img": "s7",
+      "label": "PROMETHEUS"
+     },
+     {
+      "t": "Long before modern autonomous cars hit the market, these 1987 pioneers proved self-driving vehicles were possible.",
+      "img": "s8"
+     },
+     {
+      "t": "Follow for more strange stories behind famous inventions.",
+      "img": "s8"
+     }
+    ],
+    "image_prompts": {
+     "s1": "A vintage Mercedes van outfitted with early computer sensors, seen from behind driving down an asphalt road under an overcast sky., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s2": "A sepia-toned vintage 1920s automobile with a large radio antenna on the roof, parked in an old workshop, silhouette of a mechanic., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s3": "Black and white archival style scene of a 1950s sedan on an empty test track, bulky electronic equipment visible through the rear window., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s4": "A retro Japanese passenger car from 1977 fitted with early analog cameras and wiring, viewed from a low rear three-quarter angle., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s5": "A boxy blue American research van covered with early roof sensors, viewed from behind in a leafy university campus setting., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s6": "A European research laboratory workshop with engineering schematics and computer terminals glowing in the background, hands adjusting hardware., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s7": "An experimental German Mercedes vehicle fitted with bulky roof racks, cables, and optical sensors, seen from behind on an open test ground., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s8": "A retro computer monitor displaying wireframe driving paths and digitized road lines from an experimental 1980s onboard computer system., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark"
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/History_of_self-driving_cars"
+    ],
+    "fmt": "short"
+   },
+   "script_model": "gemini-3.8-flash +wikipedia"
   }
  },
  "used_topics": [
