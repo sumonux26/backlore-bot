@@ -1,6 +1,6 @@
 {
  "tg_chat": 1627057008,
- "tg_offset": 107663652,
+ "tg_offset": 107663654,
  "items": {
   "202612160721": {
    "stage": "done",
@@ -250,7 +250,7 @@
    }
   },
   "20261216130153": {
-   "stage": "preview",
+   "stage": "dropped",
    "topic": "The secret country house where computers helped win a war",
    "kind": "tech",
    "fmt": "short",
@@ -364,7 +364,7 @@
    "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261216130153.mp4"
   },
   "20261216170138": {
-   "stage": "preview",
+   "stage": "done",
    "topic": "ELIZA: the 1960s chatbot people told their secrets to",
    "kind": "tech",
    "fmt": "short",
@@ -466,7 +466,12 @@
    "script_model": "gemini-3.8-flash +wikipedia",
    "video": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261216170138/video.mp4",
    "duration": 78.5,
-   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261216170138.mp4"
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261216170138.mp4",
+   "approved_at": "2026-12-17T15:52:30.714117+00:00",
+   "posted": {
+    "youtube": "O52tfZHvae8",
+    "facebook": "1931366518030201"
+   }
   },
   "20261217045120": {
    "stage": "approved",
@@ -563,6 +568,100 @@
     "youtube": "C1RRLqF0MGs"
    },
    "post_tries": 2
+  },
+  "20261217155249": {
+   "stage": "preview",
+   "topic": "The man who bought Stonehenge at an auction",
+   "kind": "place",
+   "fmt": "short",
+   "created": "2026-12-17T15:52:49.708840+00:00",
+   "voice": "am_michael",
+   "script": {
+    "title": "The Man Who Bought Stonehenge at an Auction #shorts",
+    "hook_banner": "MAN BUYS STONEHENGE AT AUCTION",
+    "description": "In 1915, Cecil Chubb went to an auction to buy chairs and walked away owning Stonehenge. Here is the unbelievable true story of how the ancient monument was sold. #stonehenge #history #shorts",
+    "tags": [
+     "stonehenge",
+     "cecil chubb",
+     "history",
+     "salisbury",
+     "ancient history",
+     "uk history",
+     "archaeology",
+     "shorts"
+    ],
+    "lines": [
+     {
+      "t": "A man once bought Stonehenge at a local auction. On a whim.",
+      "img": "s1",
+      "gap": 0.08
+     },
+     {
+      "t": "So, how did this happen?",
+      "img": "s1",
+      "rewind": {
+       "from": 2026,
+       "to": 1915,
+       "place": "SALISBURY"
+      }
+     },
+     {
+      "t": "In 1915, the prehistoric monument on Salisbury Plain was put up for public sale.",
+      "img": "s2",
+      "label": "1915"
+     },
+     {
+      "t": "Its massive sarsen stones had stood for thousands of years, weighing twenty-five tons each.",
+      "img": "s3",
+      "label": "25 TONS"
+     },
+     {
+      "t": "A local lawyer named Cecil Chubb went to the auction just to buy dining chairs.",
+      "img": "s4"
+     },
+     {
+      "t": "But when Lot 15 was announced, Chubb placed an impulsive bid of 6,600 pounds.",
+      "img": "s5",
+      "label": "£6,600"
+     },
+     {
+      "t": "No one else challenged him, making him the sole private owner of Stonehenge.",
+      "img": "s6"
+     },
+     {
+      "t": "He gave the ancient circle to his wife, but she reportedly hated the gift.",
+      "img": "s7"
+     },
+     {
+      "t": "Just three years later, in 1918, Chubb donated the entire monument to the British nation.",
+      "img": "s8",
+      "label": "1918"
+     },
+     {
+      "t": "Follow for more strange stories behind famous places.",
+      "img": "s9"
+     }
+    ],
+    "image_prompts": {
+     "s1": "Cinematic vertical composition of Stonehenge on Salisbury Plain at dusk, dramatic moody sky with sun rays cutting through the giant stone trilithons, photorealistic., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s2": "Atmospheric 1915 English auction hall, wooden podium and catalog, silhouettes of bidders seen from behind in vintage overcoats., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s3": "Low angle vertical view looking up at a towering 25-ton sarsen standing stone and horizontal lintel, dramatic clouds, central framing., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s4": "Silhouette of an Edwardian gentleman in a tweed suit seen from behind, holding an auction catalog in a busy hall., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s5": "Close-up of a vintage wooden auctioneer gavel slamming down onto a sounding block on a mahogany desk., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s6": "Silhouette of a lone man standing in the centre of the vast stone circle on an empty grassy plain under wide skies., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s7": "Vintage interior of an Edwardian parlour, official property deed documents resting on a polished wooden table., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s8": "Hands holding an official vintage legal deed of gift, with Stonehenge visible in the background under morning light., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s9": "Wide vertical view of Stonehenge at sunrise, morning golden mist rolling over Salisbury Plain., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark"
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Stonehenge"
+    ],
+    "fmt": "short"
+   },
+   "script_model": "gemini-3.8-flash +wikipedia",
+   "video": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261217155249/video.mp4",
+   "duration": 51.4,
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261217155249.mp4"
   }
  },
  "used_topics": [
@@ -570,7 +669,8 @@
   "great-stink",
   "bletchley-enigma",
   "eliza-chatbot",
-  "driverless-1980s"
+  "driverless-1980s",
+  "stonehenge-auction"
  ],
  "posted": [
   {
@@ -590,13 +690,23 @@
    "at": "2026-12-16T17:01:37.148953+00:00",
    "youtube": "BorQKvVfBus",
    "facebook": "2274982093116103"
+  },
+  {
+   "id": "20261216170138",
+   "topic": "ELIZA: the 1960s chatbot people told their secrets to",
+   "kind": "tech",
+   "title": "The 1956 Secret Failure That Started AI #shorts",
+   "at": "2026-12-17T15:52:49.071430+00:00",
+   "youtube": "O52tfZHvae8",
+   "facebook": "1931366518030201"
   }
  ],
  "paused": false,
- "voice_turn": 4,
+ "voice_turn": 5,
  "slots_done": [
   "2026-12-16T13",
-  "2026-12-16T17"
+  "2026-12-16T17",
+  "2026-12-17T13"
  ],
- "last_post_at": "2026-12-16T17:01:37.148934+00:00"
+ "last_post_at": "2026-12-17T15:52:49.071407+00:00"
 }
