@@ -666,13 +666,13 @@
    "approved_at": "2026-12-17T16:27:32.479021+00:00"
   },
   "20261217170844": {
-   "stage": "need_script",
+   "stage": "dropped",
    "topic": "Why the Tower of London is never allowed to lose its ravens",
    "kind": "place",
    "fmt": "long",
    "created": "2026-12-17T17:08:44.964643+00:00",
    "voice": "af_heart",
-   "script_fail": 2
+   "script_fail": 3
   }
  },
  "used_topics": [
