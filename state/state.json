@@ -469,7 +469,7 @@
    "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261216170138.mp4"
   },
   "20261217045120": {
-   "stage": "make",
+   "stage": "preview",
    "topic": "A self-driving van on German highways in the 1980s",
    "kind": "tech",
    "fmt": "short",
@@ -554,7 +554,10 @@
     ],
     "fmt": "short"
    },
-   "script_model": "gemini-3.8-flash +wikipedia"
+   "script_model": "gemini-3.8-flash +wikipedia",
+   "video": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261217045120/video.mp4",
+   "duration": 60.8,
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261217045120.mp4"
   }
  },
  "used_topics": [
