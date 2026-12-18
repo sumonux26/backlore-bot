@@ -1,6 +1,6 @@
 {
  "tg_chat": 1627057008,
- "tg_offset": 107663655,
+ "tg_offset": 107663656,
  "items": {
   "202612160721": {
    "stage": "done",
@@ -679,7 +679,7 @@
    "script_fail": 3
   },
   "20261217181657": {
-   "stage": "preview",
+   "stage": "done",
    "topic": "Why the Golden Gate Bridge is orange, not gold",
    "kind": "place",
    "fmt": "long",
@@ -1108,7 +1108,13 @@
    "script_model": "gemini-3.8-flash +wikipedia",
    "video": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261217181657/video.mp4",
    "duration": 626.5,
-   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261217181657.mp4"
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261217181657.mp4",
+   "approved_at": "2026-12-18T17:11:00.010738+00:00",
+   "tg_msg": 47,
+   "posted": {
+    "youtube": "vXwCjs-AWtE",
+    "facebook": "1513695207362361"
+   }
   },
   "20261218165823": {
    "stage": "make",
@@ -1566,6 +1572,15 @@
    "at": "2026-12-18T13:08:14.527500+00:00",
    "youtube": "Cxs0wQ28RSw",
    "facebook": "1477360737906216"
+  },
+  {
+   "id": "20261217181657",
+   "topic": "Why the Golden Gate Bridge is orange, not gold",
+   "kind": "place",
+   "title": "Why the Golden Gate Was Never Made of Gold",
+   "at": "2026-12-18T17:11:23.404541+00:00",
+   "youtube": "vXwCjs-AWtE",
+   "facebook": "1513695207362361"
   }
  ],
  "paused": false,
@@ -1575,7 +1590,9 @@
   "2026-12-16T17",
   "2026-12-17T13",
   "2026-12-17T17",
-  "2026-12-18T13"
+  "2026-12-18T13",
+  "2026-12-18T17"
  ],
- "last_post_at": "2026-12-18T13:08:14.527479+00:00"
+ "last_post_at": "2026-12-18T17:11:22.821875+00:00",
+ "last_long_at": "2026-12-18T17:11:23.404518+00:00"
 }
