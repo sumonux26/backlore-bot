@@ -178,7 +178,7 @@ def publish(st, iid):
 
 # ------------------------------------------------------------------ Telegram events
 HELP = ("Commands:\n/status - what is in the queue\n/next - make a new video now\n/topic <idea> - make a video about your own idea\n"
-        "/pause, /resume\nTo change a video: press ✏️ Change under it, then write what to change.")
+        "/postnow - post the next approved video right now\n/pause, /resume\nTo change a video: press ✏️ Change under it, then write what to change.")
 
 def handle(st, ev):
     if st.get('tg_chat') is None:
@@ -214,6 +214,7 @@ def handle(st, ev):
         if txt.startswith('/status'):
             rows = [f"• {v.get('topic', '?')[:60]} - {v['stage']}" for k, v in sorted(st['items'].items()) if v['stage'] in OPEN]
             say(st, f"Paused: {st['paused']}\nPosted so far: {len(st['posted'])}\nNext slot: {next_slot_text()}\nQueue:\n" + ('\n'.join(rows) or '(empty)'))
+        elif txt.startswith('/postnow'): st['post_now'] = True; say(st, '🚀 Posting the next approved video now…')
         elif txt.startswith('/pause'): st['paused'] = True; say(st, '⏸ Paused. Nothing new will be made or posted.')
         elif txt.startswith('/resume'): st['paused'] = False; say(st, '▶️ Resumed.')
         elif txt.startswith('/next'):
@@ -260,6 +261,10 @@ def main():
                     st['slots_done'] = (st['slots_done'] + [slot])[-20:]
                 save(st)
             # 2) produce: finish the video in progress, or start a new one if the queue is short
+            if st.pop('post_now', False):
+                ready = open_items(st, ('approved',))
+                if ready: publish(st, ready[0]); save(st)
+                else: say(st, 'Nothing approved yet. Press 🚀 Post under a video first.')
             if due_new_item(st): pick_topic(st); save(st)
             for iid in open_items(st, ACTIVE)[:1]:
                 it = st['items'][iid]
