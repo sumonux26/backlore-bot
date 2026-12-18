@@ -679,7 +679,7 @@
    "script_fail": 3
   },
   "20261217181657": {
-   "stage": "make",
+   "stage": "preview",
    "topic": "Why the Golden Gate Bridge is orange, not gold",
    "kind": "place",
    "fmt": "long",
@@ -1105,7 +1105,10 @@
     ],
     "fmt": "long"
    },
-   "script_model": "gemini-3.8-flash +wikipedia"
+   "script_model": "gemini-3.8-flash +wikipedia",
+   "video": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261217181657/video.mp4",
+   "duration": 626.5,
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261217181657.mp4"
   }
  },
  "used_topics": [
