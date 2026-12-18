@@ -1109,6 +1109,405 @@
    "video": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261217181657/video.mp4",
    "duration": 626.5,
    "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261217181657.mp4"
+  },
+  "20261218165823": {
+   "stage": "make",
+   "topic": "Big Ben is not the name of the tower",
+   "kind": "place",
+   "fmt": "long",
+   "created": "2026-12-18T16:58:23.948287+00:00",
+   "voice": "af_heart",
+   "script": {
+    "title": "Big Ben Is Not the Tower You Think It Is",
+    "hook_banner": "BIG BEN IS NOT A TOWER",
+    "description": "Millions of visitors look up at London's most famous landmark and get its name completely wrong. Discover the true story behind the Great Bell, the architects, and the Elizabeth Tower. #history #london #bigben",
+    "tags": [
+     "Big Ben",
+     "Elizabeth Tower",
+     "London History",
+     "Palace of Westminster",
+     "Architecture",
+     "British History"
+    ],
+    "lines": [
+     {
+      "t": "London's famous Big Ben is not a tower. Not even close.",
+      "img": "s1",
+      "gap": 0.08
+     },
+     {
+      "t": "So, where did the name come from?",
+      "img": "s1",
+      "rewind": {
+       "from": 2026,
+       "to": 1859,
+       "place": "LONDON"
+      }
+     },
+     {
+      "t": "Millions of travellers gather along the River Thames every year.",
+      "img": "s2"
+     },
+     {
+      "t": "They point their cameras directly toward the sky.",
+      "img": "s3"
+     },
+     {
+      "t": "They believe they are looking right at Big Ben.",
+      "img": "s4"
+     },
+     {
+      "t": "Yet the massive stone building is not Big Ben.",
+      "img": "s5"
+     },
+     {
+      "t": "The structure stands at the north end of the Palace of Westminster.",
+      "img": "s6"
+     },
+     {
+      "t": "For generations, the building carried a far simpler official title.",
+      "img": "s7"
+     },
+     {
+      "t": "It was known purely as the Clock Tower.",
+      "img": "s8"
+     },
+     {
+      "t": "Big Ben was never the official name of the stone monument.",
+      "img": "s9"
+     },
+     {
+      "t": "Building this world-famous landmark required two extraordinary Victorian minds.",
+      "img": "s10"
+     },
+     {
+      "t": "The tower was designed by Augustus Pugin and Sir Charles Barry.",
+      "img": "s11"
+     },
+     {
+      "t": "They envisioned a structure in the Perpendicular Gothic style.",
+      "img": "s12"
+     },
+     {
+      "t": "Every surface of the exterior was adorned with detailed stone carvings.",
+      "img": "s13"
+     },
+     {
+      "t": "The masonry celebrated the heritage of the entire nation.",
+      "img": "s14"
+     },
+     {
+      "t": "It featured national symbols for the four countries of the United Kingdom.",
+      "img": "s15"
+     },
+     {
+      "t": "Carvers also chiselled sacred emblems of the historic Tudor dynasty.",
+      "img": "s16"
+     },
+     {
+      "t": "After years of ambitious construction, workers finally completed the tower in 1859.",
+      "img": "s17",
+      "label": "1859"
+     },
+     {
+      "t": "The sheer physical scale of the tower astonished the Victorian public.",
+      "img": "s18"
+     },
+     {
+      "t": "The building stands at an imposing height of 316 feet.",
+      "img": "s19",
+      "label": "316 FEET"
+     },
+     {
+      "t": "In metric measurements, that reaches ninety-six metres into the sky.",
+      "img": "s20"
+     },
+     {
+      "t": "The foundation rests upon a massive square footprint.",
+      "img": "s21"
+     },
+     {
+      "t": "Its square base measures exactly forty feet on each side.",
+      "img": "s22"
+     },
+     {
+      "t": "That equals twelve metres along every single wall.",
+      "img": "s23"
+     },
+     {
+      "t": "Getting to the very top requires a gruelling physical journey.",
+      "img": "s24"
+     },
+     {
+      "t": "Visitors must conquer a narrow climb of 334 steps.",
+      "img": "s25",
+      "label": "334 STEPS"
+     },
+     {
+      "t": "Those steps lead all the way from ground level up to the belfry.",
+      "img": "s26"
+     },
+     {
+      "t": "The clock faces perched below the belfry are equally gargantuan.",
+      "img": "s27"
+     },
+     {
+      "t": "There are four distinct dials facing the four points of the compass.",
+      "img": "s28"
+     },
+     {
+      "t": "Each individual dial spans an incredible 22.5 feet in diameter.",
+      "img": "s29"
+     },
+     {
+      "t": "Across each face, that measures 6.9 metres across.",
+      "img": "s30"
+     },
+     {
+      "t": "Beneath each giant dial, an ancient tribute was carved into the stone.",
+      "img": "s31"
+     },
+     {
+      "t": "A Latin inscription honours the ruling monarch of the Victorian era.",
+      "img": "s32"
+     },
+     {
+      "t": "It celebrates Queen Victoria herself.",
+      "img": "s33"
+     },
+     {
+      "t": "It was during her long reign that the new palace was built.",
+      "img": "s34"
+     },
+     {
+      "t": "Inside this limestone shell beats one of history's greatest mechanisms.",
+      "img": "s35"
+     },
+     {
+      "t": "The clock was engineered to achieve unprecedented scientific precision.",
+      "img": "s36"
+     },
+     {
+      "t": "It was designed by Edmund Beckett Denison alongside George Airy.",
+      "img": "s37"
+     },
+     {
+      "t": "George Airy was no ordinary designer; he was the Astronomer Royal.",
+      "img": "s38"
+     },
+     {
+      "t": "The physical construction was entrusted to clockmaker Edward John Dent.",
+      "img": "s39"
+     },
+     {
+      "t": "When finished, it was the largest four-faced striking and chiming clock in the world.",
+      "img": "s40"
+     },
+     {
+      "t": "It was also the most accurate clock of its kind on earth.",
+      "img": "s41"
+     },
+     {
+      "t": "Remarkably, the clock still operates on that exact original mechanism today.",
+      "img": "s42"
+     },
+     {
+      "t": "Above the mechanical gear trains hangs the tower's musical heart.",
+      "img": "s43"
+     },
+     {
+      "t": "This is a striking clock equipped with five separate bells.",
+      "img": "s44"
+     },
+     {
+      "t": "Four smaller bells ring out the melodic chimes.",
+      "img": "s45"
+     },
+     {
+      "t": "And hanging in the centre sits the largest of them all.",
+      "img": "s46"
+     },
+     {
+      "t": "Its official title is the Great Bell of the Great Clock of Westminster.",
+      "img": "s47"
+     },
+     {
+      "t": "That solitary bell is the one and only true Big Ben.",
+      "img": "s48"
+     },
+     {
+      "t": "The nickname belonged to the giant metal bell from the start.",
+      "img": "s49"
+     },
+     {
+      "t": "Popular lore often linked the name to bare-knuckle champion Ben Caunt.",
+      "img": "s50"
+     },
+     {
+      "t": "Caunt was a heavyweight boxing champion known as Big Ben.",
+      "img": "s51"
+     },
+     {
+      "t": "Over decades, the bell's nickname began to spread outward.",
+      "img": "s52"
+     },
+     {
+      "t": "The public casually extended the nickname to the entire clock tower.",
+      "img": "s53"
+     },
+     {
+      "t": "Tourists, newspapers, and guidebooks repeated the mistake until everyone believed it.",
+      "img": "s54"
+     },
+     {
+      "t": "Meanwhile, Parliament still officially called the building the Clock Tower.",
+      "img": "s55"
+     },
+     {
+      "t": "That official title remained unchanged for more than a century.",
+      "img": "s56"
+     },
+     {
+      "t": "Then came a historic royal milestone in the twenty-first century.",
+      "img": "s57"
+     },
+     {
+      "t": "In 2012, Queen Elizabeth II celebrated her Diamond Jubilee.",
+      "img": "s58",
+      "label": "2012"
+     },
+     {
+      "t": "To honour the monarch, officials gave the tower a permanent new name.",
+      "img": "s59"
+     },
+     {
+      "t": "The historic structure was formally rechristened the Elizabeth Tower.",
+      "img": "s60"
+     },
+     {
+      "t": "Today, millions still point at the Elizabeth Tower and call it Big Ben.",
+      "img": "s61"
+     },
+     {
+      "t": "Yet Big Ben remains invisible to anyone standing on the street.",
+      "img": "s62"
+     },
+     {
+      "t": "It stays hidden 334 steps above the London pavement.",
+      "img": "s63"
+     },
+     {
+      "t": "Suspended behind thick stone walls and ornate gothic carvings.",
+      "img": "s64"
+     },
+     {
+      "t": "The tower is Elizabeth Tower.",
+      "img": "s65"
+     },
+     {
+      "t": "The clock is the Great Clock of Westminster.",
+      "img": "s66"
+     },
+     {
+      "t": "And Big Ben is simply the colossal bell that rings inside.",
+      "img": "s67"
+     },
+     {
+      "t": "So the next time you visit London, look up with the truth.",
+      "img": "s68"
+     },
+     {
+      "t": "You are admiring Elizabeth Tower.",
+      "img": "s68"
+     },
+     {
+      "t": "And waiting to hear Big Ben strike the hour.",
+      "img": "s69"
+     },
+     {
+      "t": "Follow for more strange stories behind famous places.",
+      "img": "s70"
+     }
+    ],
+    "image_prompts": {
+     "s1": "A striking low-angle vertical shot looking up at the majestic Westminster clock tower against dramatic stormy clouds, cinematic lighting., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s2": "Silhouette of tourists standing along the Westminster riverside bridge, looking up toward the tall clock tower across the water., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s3": "Hands holding a vintage brass telescope pointed upward toward a towering stone gothic structure., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s4": "A detailed close-up of the gothic stone spire of the clock tower piercing through misty London air., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s5": "A wide vertical view of the entire four-sided clock tower standing prominently beside the Palace of Westminster., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s6": "An architectural view showing the north corner of the grand Palace of Westminster where the tower rises., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s7": "Sepia-toned architectural sketch of the north end of the parliamentary palace., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s8": "Historical Victorian engraving of the tall Clock Tower towering over the city of London., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s9": "Atmospheric vertical view of the tall gothic clock tower enveloped in golden morning mist., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s10": "Silhouette of an architect from behind, leaning over drafting tables covered in blueprints., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s11": "Close-up of hands holding drafting compasses over elaborate nineteenth-century gothic architectural plans., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s12": "Intricate stone tracery and vertical gothic spires carved into limestone walls., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s13": "Detailed vertical view of ornate Victorian stone carvings etched across the tower facade., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s14": "Carved stone heraldic badges representing England, Scotland, Wales, and Ireland on the tower wall., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s15": "Macro shot of stone carved heraldic emblems integrated into the gothic masonry., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s16": "Close-up of a carved Tudor rose emblem in weathered English limestone., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s17": "Vintage Victorian atmosphere showing the newly completed limestone clock tower rising over London rooftops., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s18": "A dramatic vertical perspective looking straight up from the square base along the sheer stone wall., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s19": "Full vertical composition showing the entire 316-foot height of the majestic stone tower., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s20": "A high-angle bird's-eye view looking down from the upper heights toward the London streets., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s21": "Ground-level view of the thick square limestone foundation blocks meeting the stone pavement., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s22": "Architectural floor plan showing the forty-foot square outline of the tower base., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s23": "A wide angle highlighting the broad twelve-metre base anchored beside the Westminster palace., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s24": "View looking up a narrow, dimly lit spiral stone staircase winding endlessly upward., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s25": "Close-up of worn stone spiral steps rising inside the narrow core of the tower., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s26": "The heavy wooden door at the summit opening into the dimly lit, cavernous belfry chamber., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s27": "A dramatic vertical view of one of the colossal illuminated clock faces on the tower., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s28": "An angled view capturing two of the giant clock dials simultaneously against the evening sky., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s29": "Silhouetted human hands working behind the giant glass dial for scale, inspecting the numerals., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s30": "Close-up of the colossal black iron clock hands resting on the frosted glass dial., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s31": "Carved Latin text chiselled across the stone band directly under the giant clock face., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s32": "Macro shot of the ornate Latin characters carved into the golden limestone., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s33": "A royal Victorian emblem carved in relief surrounded by gothic scrollwork., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s34": "A wide architectural panorama of the Palace of Westminster as constructed during the Victorian period., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s35": "A dramatic view of massive bronze and steel gear wheels meshing inside the clock room., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s36": "Close-up of precision escapement components ticking inside the historical mechanism., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s37": "Silhouette of two nineteenth-century engineers from behind, examining a technical clockwork diagram., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s38": "Astronomical instruments and brass dials sitting on a wooden Victorian study desk., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s39": "Close-up of craftsman hands assembling heavy brass gears with vintage metal tools., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s40": "A dramatic wide view of the enormous clockwork frame holding interlocking iron gear trains., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s41": "The heavy pendulum swinging steadily in the dim shadows of the tower shaft., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s42": "Modern-day view of the pristine, oil-lubricated original nineteenth-century clockwork turning smoothly., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s43": "Looking up into the cavernous wooden and iron rafters of the high belfry chamber., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s44": "Several large bronze bells hanging suspended from massive iron beams in the belfry., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s45": "Close-up of the smaller bronze quarter bells resting inside the open timber frame., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s46": "A monumental bronze bell dominating the dark belfry, dwarfing everything around it., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s47": "Detailed shot of the heavy bronze surface and rim of the enormous Great Bell., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s48": "The colossal clapper resting against the thick curved flank of the Great Bell., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s49": "A dramatic low-angle shot focusing on the silhouette of the Great Bell inside the tower belfry., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s50": "Vintage nineteenth-century boxing gloves resting on an old wooden table in soft light., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s51": "A vintage sepia silhouette of a broad-shouldered nineteenth-century prize fighter., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s52": "Sound waves metaphor: mist drifting outward from the belfry louvered windows over London., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s53": "Vintage Victorian crowds walking on Westminster Bridge looking up toward the tall tower., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s54": "An old travel guidebook open to an illustration of the Westminster clock tower., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s55": "The British Houses of Parliament stretching out beside the River Thames at dusk., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s56": "Black and white historical view of London traffic passing beneath the Clock Tower., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s57": "Golden royal jubilee banners floating gently in the breeze near Westminster Palace., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s58": "Royal ceremonial emblems and jubilee decorations shining in London sunlight., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s59": "Official bronze parliamentary plaque marking the royal dedication of the tower., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s60": "The full Elizabeth Tower standing tall and proud against a vivid blue English sky., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s61": "A sea of visitors standing on Westminster Bridge, pointing their phones upward at the clock., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s62": "A dramatic shot from the street pavement looking up past the stone battlements to the hidden belfry., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s63": "Looking up the dark spiral stairs toward the bright light of the bell chamber., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s64": "The massive Great Bell hanging quiet inside the shadowy rafters behind the gothic stone louvers., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s65": "Wide vertical shot of the entire golden limestone tower glowing under the afternoon sun., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s66": "Direct close-up view of the 22.5-foot clock face ticking with precision., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s67": "Dramatic close-up of the massive bronze rim of the Great Bell vibrating as it strikes., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s68": "A breathtaking cinematic vertical shot of the Westminster Elizabeth Tower illuminated at twilight., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s69": "Atmospheric shot of the illuminated belfry at night as the Westminster bells toll across the city., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s70": "A clean, graphic end-screen frame featuring a silhouetted skyline of iconic London landmarks., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark"
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Big_Ben",
+     "https://en.wikipedia.org/wiki/Big_Ben_(disambiguation)"
+    ],
+    "fmt": "long"
+   },
+   "script_model": "gemini-3.8-flash +wikipedia"
   }
  },
  "used_topics": [
@@ -1119,7 +1518,8 @@
   "driverless-1980s",
   "stonehenge-auction",
   "tower-ravens",
-  "golden-gate-color"
+  "golden-gate-color",
+  "big-ben-name"
  ],
  "posted": [
   {
@@ -1169,7 +1569,7 @@
   }
  ],
  "paused": false,
- "voice_turn": 7,
+ "voice_turn": 8,
  "slots_done": [
   "2026-12-16T13",
   "2026-12-16T17",
