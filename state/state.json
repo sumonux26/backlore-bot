@@ -571,7 +571,7 @@
    "post_tries": 2
   },
   "20261217155249": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "The man who bought Stonehenge at an auction",
    "kind": "place",
    "fmt": "short",
@@ -663,7 +663,11 @@
    "video": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261217155249/video.mp4",
    "duration": 51.4,
    "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261217155249.mp4",
-   "approved_at": "2026-12-17T16:27:32.479021+00:00"
+   "approved_at": "2026-12-17T16:27:32.479021+00:00",
+   "posted": {
+    "youtube": "Cxs0wQ28RSw",
+    "facebook": "1477360737906216"
+   }
   },
   "20261217170844": {
    "stage": "dropped",
@@ -1150,6 +1154,15 @@
    "at": "2026-12-17T17:08:36.243053+00:00",
    "youtube": "C1RRLqF0MGs",
    "facebook": "1696155125232864"
+  },
+  {
+   "id": "20261217155249",
+   "topic": "The man who bought Stonehenge at an auction",
+   "kind": "place",
+   "title": "The Man Who Bought Stonehenge at an Auction #shorts",
+   "at": "2026-12-18T13:08:14.527500+00:00",
+   "youtube": "Cxs0wQ28RSw",
+   "facebook": "1477360737906216"
   }
  ],
  "paused": false,
@@ -1158,7 +1171,8 @@
   "2026-12-16T13",
   "2026-12-16T17",
   "2026-12-17T13",
-  "2026-12-17T17"
+  "2026-12-17T17",
+  "2026-12-18T13"
  ],
- "last_post_at": "2026-12-17T17:08:36.243037+00:00"
+ "last_post_at": "2026-12-18T13:08:14.527479+00:00"
 }
