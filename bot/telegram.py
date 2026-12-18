@@ -50,6 +50,12 @@ def answer(callback_id, text=''):
     try: _api('answerCallbackQuery', callback_query_id=callback_id, text=text[:180])
     except Exception: pass
 
+def mark(chat, msg, label):
+    """swap a message's buttons for one status label, so the owner can see the tap was taken"""
+    if not (chat and msg): return
+    try: _api('editMessageReplyMarkup', chat_id=chat, message_id=msg, reply_markup=buttons([[(label[:60], 'noop')]]))
+    except Exception: pass
+
 def updates(offset):
     """new updates after `offset` -> (list of events, new offset). Events: {'chat', 'kind': 'button'|'text', 'data'|'text', 'cb'}"""
     res = _api('getUpdates', offset=offset, timeout=0, allowed_updates=['message', 'callback_query'])
@@ -58,7 +64,7 @@ def updates(offset):
         offset = max(offset, u['update_id'] + 1)
         if 'callback_query' in u:
             q = u['callback_query']
-            ev.append({'chat': q['message']['chat']['id'], 'kind': 'button', 'data': q.get('data', ''), 'cb': q['id']})
+            ev.append({'chat': q['message']['chat']['id'], 'kind': 'button', 'data': q.get('data', ''), 'cb': q['id'], 'msg': q['message'].get('message_id')})
         elif 'message' in u and u['message'].get('text'):
             m = u['message']
             ev.append({'chat': m['chat']['id'], 'kind': 'text', 'text': m['text']})

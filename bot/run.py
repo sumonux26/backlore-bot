@@ -131,7 +131,7 @@ def make_video(st, iid):
     cap = f"🎬 {sc['title']}  ({int(total)}s, {who})\nPost it? It goes out at the next free slot." + (f"\n{it['video_url']}" if it.get('video_url') else '')
     say(st, '📝 Script (check the facts):\n\n' + script.as_text(sc))
     try:
-        tg.send_video(st['tg_chat'], out, cap, [[('🚀 Post', f'post:{iid}'), ('✏️ Change', f'fix:{iid}')], [('🗑 Drop', f'drop:{iid}')]])
+        it['tg_msg'] = (tg.send_video(st['tg_chat'], out, cap, [[('🚀 Post', f'post:{iid}'), ('✏️ Change', f'fix:{iid}')], [('🗑 Drop', f'drop:{iid}')]]) or {}).get('message_id')
     except Exception as e:
         log('preview send failed:', str(e)[:200]); say(st, cap + '\n(video too big for Telegram; it is ready)', [[('🚀 Post', f'post:{iid}'), ('🗑 Drop', f'drop:{iid}')]])
 
@@ -163,6 +163,7 @@ def publish(st, iid):
     wanted = [k for k, ok in (('youtube', upload.yt_enabled()), ('facebook', upload.fb_enabled()), ('instagram', upload.ig_enabled() and it['fmt'] == 'short')) if ok]
     if all(k in res for k in wanted) or it.get('post_tries', 0) >= 2:
         it['stage'] = 'done'; st['last_post_at'] = now().isoformat()
+        tg.mark(st['tg_chat'], it.get('tg_msg'), '✅ Posted')
         if it['fmt'] == 'long': st['last_long_at'] = now().isoformat()
         st['posted'].append({'id': iid, 'topic': it['topic'], 'kind': it.get('kind', 'place'), 'title': sc['title'], 'at': now().isoformat(), **res})
         links = []
@@ -192,14 +193,19 @@ def handle(st, ev):
         parts = ev['data'].split(':'); act, iid = parts[0], parts[1] if len(parts) > 1 else None
         it = st['items'].get(iid)
         if not it or it['stage'] in ('done', 'dropped'): return
+        if act == 'post' and it['stage'] in ('approved', 'publish'):
+            tg.mark(st['tg_chat'], ev.get('msg'), f'✅ Approved · goes out {next_slot_text()}'); return
         if act == 'post' and it['stage'] == 'preview':
             it['stage'] = 'approved'; it['approved_at'] = now().isoformat()
+            it['tg_msg'] = ev.get('msg') or it.get('tg_msg'); tg.mark(st['tg_chat'], ev.get('msg'), f'✅ Approved · goes out {next_slot_text()}')
             ahead = len(open_items(st, ('approved', 'publish'))) - 1
             say(st, f"👍 Approved: {it['script']['title']}\n⏰ Goes out at {next_slot_text()}" + (f" (after {ahead} other video{'s' if ahead > 1 else ''})" if ahead > 0 else '') + '.')
         elif act == 'fix':
             for v in st['items'].values(): v.pop('await_notes', None)
+            tg.mark(st['tg_chat'], ev.get('msg'), '✏️ Waiting for your changes…')
             it['await_notes'] = True; say(st, f"✏️ What should change in \"{it.get('topic')}\"? Reply with a message.")
         elif act == 'drop':
+            tg.mark(st['tg_chat'], ev.get('msg'), '🗑 Dropped')
             it['stage'] = 'dropped'; say(st, '🗑 Dropped. I will make another one.')
         elif act in ('pick', 'more', 'ok', 'redo'):   # buttons from the old flow
             it['stage'] = 'dropped'
