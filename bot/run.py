@@ -194,10 +194,10 @@ def handle(st, ev):
         it = st['items'].get(iid)
         if not it or it['stage'] in ('done', 'dropped'): return
         if act == 'post' and it['stage'] in ('approved', 'publish'):
-            tg.mark(st['tg_chat'], ev.get('msg'), f'✅ Approved · goes out {next_slot_text()}'); return
+            tg.mark(st['tg_chat'], ev.get('msg'), '✅ Approved'); return
         if act == 'post' and it['stage'] == 'preview':
             it['stage'] = 'approved'; it['approved_at'] = now().isoformat()
-            it['tg_msg'] = ev.get('msg') or it.get('tg_msg'); tg.mark(st['tg_chat'], ev.get('msg'), f'✅ Approved · goes out {next_slot_text()}')
+            it['tg_msg'] = ev.get('msg') or it.get('tg_msg'); tg.mark(st['tg_chat'], ev.get('msg'), '✅ Approved')
             ahead = len(open_items(st, ('approved', 'publish'))) - 1
             say(st, f"👍 Approved: {it['script']['title']}\n⏰ Goes out at {next_slot_text()}" + (f" (after {ahead} other video{'s' if ahead > 1 else ''})" if ahead > 0 else '') + '.')
         elif act == 'fix':
