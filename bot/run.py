@@ -58,12 +58,16 @@ def next_slot_text():
 def open_items(st, stages=OPEN):
     return sorted([k for k, v in st['items'].items() if v['stage'] in stages])
 
+def is_long(st, k): return st['items'][k].get('fmt') == 'long'
+
 def want_long(st):
+    if any(v.get('fmt') == 'long' and v['stage'] in OPEN for v in st['items'].values()): return False   # one long video at a time
     return CFG.get('long_every_days') and hours_since(st.get('last_long_at')) > CFG['long_every_days'] * 24 and len(st['posted']) >= CFG.get('long_after_shorts', 4)
 
 def due_new_item(st):
-    if st['paused'] or open_items(st, ACTIVE + ('script', 'choose')): return False
-    return len(open_items(st)) < CFG.get('queue', 2)
+    """a long video is made in the background (its pictures can take days of free quota); it never blocks the Shorts"""
+    if st['paused'] or [k for k in open_items(st, ACTIVE + ('script', 'choose')) if not is_long(st, k)]: return False
+    return len([k for k in open_items(st) if not is_long(st, k)]) < CFG.get('queue', 2)
 
 def pick_topic(st, user_topic=None):
     """choose the next topic automatically (mix of places and tech) and start writing it"""
@@ -266,7 +270,8 @@ def main():
                 if ready: publish(st, ready[0]); save(st)
                 else: say(st, 'Nothing approved yet. Press 🚀 Post under a video first.')
             if due_new_item(st): pick_topic(st); save(st)
-            for iid in open_items(st, ACTIVE)[:1]:
+            act = open_items(st, ACTIVE)
+            for iid in [k for k in act if not is_long(st, k)][:1] + [k for k in act if is_long(st, k)][:1]:   # Shorts first, they share the picture quota
                 it = st['items'][iid]
                 if it['stage'] == 'need_script': make_script(st, iid, it.pop('notes', None)); save(st)
                 if it['stage'] == 'make': make_video(st, iid); save(st)
