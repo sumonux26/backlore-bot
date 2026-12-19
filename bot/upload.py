@@ -4,6 +4,9 @@ import urllib3.util.connection as _uc
 _uc.allowed_gai_family = lambda: socket.AF_INET  # force IPv4: big uploads to Facebook stall over the runner's IPv6 path
 
 # ------------------------------------------------------------------ YouTube
+FB_HOLD_DAYS = int(os.environ.get('FB_HOLD_DAYS', '10'))   # draft mode: Facebook posts are scheduled this many days ahead
+def fb_hold_ts(): return int(time.time()) + FB_HOLD_DAYS * 86400
+
 def yt_token():
     r = requests.post('https://oauth2.googleapis.com/token', data={
         'client_id': os.environ['YT_CLIENT_ID'].strip(), 'client_secret': os.environ['YT_CLIENT_SECRET'].strip(),
@@ -83,7 +86,7 @@ def public_url(path, name=None):
 def fb_video(path, title, description, url=None, draft=False):
     """Facebook fetches the file from our public GitHub release (direct upload from the runner is far too slow)"""
     pid, tok = os.environ['FB_PAGE_ID'], os.environ['FB_PAGE_TOKEN']
-    meta = {'access_token': tok, 'title': title[:250], 'description': description[:5000], 'published': 'false' if draft else 'true'}
+    meta = {'access_token': tok, 'title': title[:250], 'description': description[:5000], 'published': 'false' if draft else 'true', **({'scheduled_publish_time': fb_hold_ts()} if draft else {})}
     url = url or public_url(path); last = ''
     for k in range(3):
         for u_ in (url, requests.head(url, allow_redirects=False, timeout=30).headers.get('Location')):
@@ -119,9 +122,22 @@ def fb_reel(path, description, draft=False):
                               headers={'Authorization': f'OAuth {tok}', 'offset': '0', 'file_size': str(size)}, data=f, timeout=(30, 900))
     if u.status_code != 200: raise RuntimeError(f'FB reel upload {u.status_code}: ' + u.text[:400])
     fin = requests.post(f'{GRAPH}/{pid}/video_reels', data={'access_token': tok, 'video_id': vid, 'upload_phase': 'finish',
-                                                         'video_state': 'DRAFT' if draft else 'PUBLISHED', 'description': description[:2000]}, timeout=120)
+                                                         **({'video_state': 'SCHEDULED', 'scheduled_publish_time': fb_hold_ts()} if draft else {'video_state': 'PUBLISHED'}), 'description': description[:2000]}, timeout=120)
     if fin.status_code != 200: raise RuntimeError(f'FB reel finish {fin.status_code}: ' + fin.text[:400])
     return vid
+
+def fb_schedule(vid, ts):
+    """move an existing Facebook draft reel/video to 'scheduled' at unix time ts; returns '' on success, else the error"""
+    pid, tok = os.environ['FB_PAGE_ID'], os.environ['FB_PAGE_TOKEN']; errs = []
+    tries = ((f'{GRAPH}/{pid}/video_reels', {'upload_phase': 'finish', 'video_id': vid, 'video_state': 'SCHEDULED', 'scheduled_publish_time': ts}),
+             (f'{GRAPH}/{vid}', {'published': 'false', 'scheduled_publish_time': ts}))
+    for url, data in tries:
+        try:
+            r = requests.post(url, data={'access_token': tok, **data}, timeout=60)
+            if r.status_code == 200 and 'error' not in r.text: return ''
+            errs.append(f'{r.status_code} {r.text[:160]}')
+        except Exception as e: errs.append(str(e)[:160])
+    return ' | '.join(errs)
 
 # ------------------------------------------------------------------ Instagram (Reels via the Page token; IG account must be a
 # Professional account linked to the Facebook Page, token needs instagram_basic + instagram_content_publish)
