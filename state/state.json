@@ -1514,6 +1514,97 @@
     "fmt": "long"
    },
    "script_model": "gemini-3.8-flash +wikipedia"
+  },
+  "20261219055053": {
+   "stage": "make",
+   "topic": "The Empire State Building's top was built for airships",
+   "kind": "place",
+   "fmt": "short",
+   "created": "2026-12-19T05:50:53.606050+00:00",
+   "voice": "am_michael",
+   "script": {
+    "title": "Why the Empire State Building Was Built for Airships #shorts",
+    "hook_banner": "BUILT FOR GIANT AIRSHIPS?!",
+    "description": "The Empire State Building was designed with a towering spire, but its original purpose was far wilder than decoration. In 1929, planners envisioned mooring massive dirigibles high above Manhattan. Here is the forgotten story behind New York's most famous Art Deco peak. #EmpireStateBuilding #History #Shorts",
+    "tags": [
+     "Empire State Building",
+     "airships",
+     "history",
+     "New York City",
+     "Manhattan",
+     "architecture",
+     "Art Deco",
+     "shorts"
+    ],
+    "lines": [
+     {
+      "t": "The Empire State Building was built to dock giant airships.",
+      "img": "s1",
+      "gap": 0.08
+     },
+     {
+      "t": "How did this skyscraper plan happen?",
+      "img": "s1",
+      "rewind": {
+       "from": 2026,
+       "to": 1929,
+       "place": "MANHATTAN"
+      }
+     },
+     {
+      "t": "In 1929, Empire State Inc. took over the Waldorf-Astoria site in Manhattan.",
+      "img": "s2",
+      "label": "1929"
+     },
+     {
+      "t": "Architects Shreve, Lamb and Harmon designed a record-breaking 102-story tower.",
+      "img": "s3",
+      "label": "102 STORIES"
+     },
+     {
+      "t": "Back then, giant airships navigated the skies using buoyant lighter-than-air gas.",
+      "img": "s4"
+     },
+     {
+      "t": "Designers planned to moor arriving dirigibles right at the 1,250-foot roof.",
+      "img": "s5",
+      "label": "1,250 FEET"
+     },
+     {
+      "t": "Between 1930 and 1931, crews raised the Art Deco skyscraper in New York City.",
+      "img": "s6",
+      "label": "1930–1931"
+     },
+     {
+      "t": "But highly flammable hydrogen made passenger airships obsolete before docking ever worked.",
+      "img": "s7"
+     },
+     {
+      "t": "The world's tallest building kept its towering spire, but without any airships.",
+      "img": "s8"
+     },
+     {
+      "t": "Follow for more strange stories behind famous places.",
+      "img": "s8"
+     }
+    ],
+    "image_prompts": {
+     "s1": "A towering Art Deco skyscraper spire surrounded by clouds with a silhouette of a massive rigid airship hovering nearby, vertical dramatic framing, cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s2": "Vintage sepia photograph of the old Waldorf Astoria hotel in Manhattan during demolition in 1929, centered street view, cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s3": "Architectural blueprints of an Art Deco skyscraper viewed from above with architect hands holding drafting tools, 1930, cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s4": "A massive rigid dirigible airship floating majestically through sunny skies above distant clouds, side profile, cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s5": "The towering steel spire at the top of the Empire State Building reaching into clouds, low angle vertical perspective, cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s6": "Silhouettes of construction workers on steel girders high above Manhattan skyline during skyscraper construction, 1930, cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s7": "Vintage historical airship drifting away over a misty city skyline into dark dramatic clouds, cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s8": "Dramatic vertical view looking straight up at the Art Deco pinnacle of the Empire State Building in modern Manhattan, cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark"
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Empire_State_Building",
+     "https://en.wikipedia.org/wiki/Airship"
+    ],
+    "fmt": "short"
+   },
+   "script_model": "gemini-3.8-flash +wikipedia"
   }
  },
  "used_topics": [
@@ -1525,7 +1616,8 @@
   "stonehenge-auction",
   "tower-ravens",
   "golden-gate-color",
-  "big-ben-name"
+  "big-ben-name",
+  "empire-state-airships"
  ],
  "posted": [
   {
@@ -1584,7 +1676,7 @@
   }
  ],
  "paused": false,
- "voice_turn": 8,
+ "voice_turn": 9,
  "slots_done": [
   "2026-12-16T13",
   "2026-12-16T17",
