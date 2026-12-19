@@ -1117,7 +1117,7 @@
    }
   },
   "20261218165823": {
-   "stage": "make",
+   "stage": "approved",
    "topic": "Big Ben is not the name of the tower",
    "kind": "place",
    "fmt": "long",
@@ -1513,10 +1513,13 @@
     ],
     "fmt": "long"
    },
-   "script_model": "gemini-3.8-flash +wikipedia"
+   "script_model": "gemini-3.8-flash +wikipedia",
+   "video": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261218165823/video.mp4",
+   "duration": 270.9,
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261218165823.mp4"
   },
   "20261219055053": {
-   "stage": "make",
+   "stage": "approved",
    "topic": "The Empire State Building's top was built for airships",
    "kind": "place",
    "fmt": "short",
@@ -1604,7 +1607,10 @@
     ],
     "fmt": "short"
    },
-   "script_model": "gemini-3.8-flash +wikipedia"
+   "script_model": "gemini-3.8-flash +wikipedia",
+   "video": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261219055053/video.mp4",
+   "duration": 55.1,
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261219055053.mp4"
   }
  },
  "used_topics": [
