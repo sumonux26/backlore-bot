@@ -1117,7 +1117,7 @@
    }
   },
   "20261218165823": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "Big Ben is not the name of the tower",
    "kind": "place",
    "fmt": "long",
@@ -1516,7 +1516,11 @@
    "script_model": "gemini-3.8-flash +wikipedia",
    "video": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261218165823/video.mp4",
    "duration": 270.9,
-   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261218165823.mp4"
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261218165823.mp4",
+   "posted": {
+    "youtube": "oQVT9jLu3MY",
+    "facebook": "1478506560495954"
+   }
   },
   "20261219055053": {
    "stage": "approved",
@@ -1679,6 +1683,15 @@
    "at": "2026-12-18T17:11:23.404541+00:00",
    "youtube": "vXwCjs-AWtE",
    "facebook": "1513695207362361"
+  },
+  {
+   "id": "20261218165823",
+   "topic": "Big Ben is not the name of the tower",
+   "kind": "place",
+   "title": "Big Ben Is Not the Tower You Think It Is",
+   "at": "2026-12-19T17:13:20.680450+00:00",
+   "youtube": "oQVT9jLu3MY",
+   "facebook": "1478506560495954"
   }
  ],
  "paused": false,
@@ -1691,7 +1704,7 @@
   "2026-12-18T13",
   "2026-12-18T17"
  ],
- "last_post_at": "2026-12-18T17:11:22.821875+00:00",
- "last_long_at": "2026-12-18T17:11:23.404518+00:00",
+ "last_post_at": "2026-12-19T17:13:20.680431+00:00",
+ "last_long_at": "2026-12-19T17:13:20.680446+00:00",
  "fb_resched_done": true
 }
