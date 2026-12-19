@@ -1523,7 +1523,7 @@
    }
   },
   "20261219055053": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "The Empire State Building's top was built for airships",
    "kind": "place",
    "fmt": "short",
@@ -1614,7 +1614,106 @@
    "script_model": "gemini-3.8-flash +wikipedia",
    "video": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261219055053/video.mp4",
    "duration": 55.1,
-   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261219055053.mp4"
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261219055053.mp4",
+   "posted": {
+    "youtube": "My8x3ADmUzQ",
+    "facebook": "1720088689648221"
+   }
+  },
+  "20261219172115": {
+   "stage": "make",
+   "topic": "The Berlin Wall opened because of one mistake at a press conference",
+   "kind": "place",
+   "fmt": "short",
+   "created": "2026-12-19T17:21:15.627942+00:00",
+   "voice": "af_heart",
+   "script": {
+    "title": "How One Spoken Mistake Opened the Berlin Wall",
+    "hook_banner": "A MISTAKE BROKE THE WALL",
+    "description": "On November 9, 1989, an East German spokesman gave an accidental answer during a press conference. Within hours, the Berlin Wall fell after twenty-eight years of division. #BerlinWall #History #ColdWar",
+    "tags": [
+     "berlin wall",
+     "cold war",
+     "history",
+     "east germany",
+     "gunter schabowski",
+     "1989",
+     "backlore"
+    ],
+    "lines": [
+     {
+      "t": "The Berlin Wall collapsed because of a single spoken mistake. Live on television.",
+      "img": "s1",
+      "gap": 0.08
+     },
+     {
+      "t": "How did one sentence do that?",
+      "img": "s1",
+      "rewind": {
+       "from": 2026,
+       "to": 1989,
+       "place": "EAST BERLIN"
+      }
+     },
+     {
+      "t": "East Germany had kept the wall locked down for twenty-eight years.",
+      "img": "s2",
+      "label": "28 YEARS"
+     },
+     {
+      "t": "Over those decades, guards killed hundreds who tried to escape.",
+      "img": "s3"
+     },
+     {
+      "t": "Then on November 9, 1989, spokesman Günter Schabowski held a press conference.",
+      "img": "s4",
+      "label": "NOV 9, 1989"
+     },
+     {
+      "t": "Handed draft travel regulations, he improvised an accidental answer to a reporter.",
+      "img": "s5"
+     },
+     {
+      "t": "He prematurely announced citizens could travel without restrictions right away.",
+      "img": "s6"
+     },
+     {
+      "t": "Broadcast worldwide, massive crowds swarmed Berlin border crossings that very night.",
+      "img": "s7"
+     },
+     {
+      "t": "Puzzled guards had no orders, gave up, and opened the gates.",
+      "img": "s8",
+      "label": "GATES OPEN"
+     },
+     {
+      "t": "A single misspoken answer had brought down the Wall after twenty-eight years.",
+      "img": "s9"
+     },
+     {
+      "t": "Follow for more strange stories behind famous places.",
+      "img": "s10"
+     }
+    ],
+    "image_prompts": {
+     "s1": "Dramatic cinematic view from behind of people standing before the towering concrete Berlin Wall at night, harsh spotlights glaring overhead., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s2": "Historical view of the tall concrete Berlin Wall with watchtowers and barbed wire, silhouette of a patrol guard in the distance., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s3": "Ground-level shot of the barbed-wire death strip along the concrete barrier, cold and stark atmosphere., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s4": "View from behind a seated official at a wooden press conference table covered in vintage microphones, papers in hand under flashing lights., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s5": "Close-up of hands holding typed paper documents and notes over a podium, vintage radio microphones surrounding them., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s6": "Silhouette of a spokesperson speaking in front of a cluster of broadcast microphones, bright studio lights in the background., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s7": "Massive crowd seen from behind, gathering at a brightly lit Berlin checkpoint gate at night, hands raised in the air., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s8": "Border gate swinging open at night, crowds flooding past an empty guard booth, seen from behind the checkpoint barrier., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s9": "Wide shot of people climbing atop the concrete Berlin Wall at night, silhouettes against bright floodlights., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark",
+     "s10": "Cinematic low-angle shot of an original graffiti-covered L-shaped segment of the Berlin Wall standing under daylight., cinematic painted illustration, rich warm documentary style, detailed digital painting, dramatic light, no text, no letters, no logos, no watermark"
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Fall_of_the_Berlin_Wall",
+     "https://en.wikipedia.org/wiki/G%C3%BCnter_Schabowski"
+    ],
+    "fmt": "short"
+   },
+   "script_model": "gemini-3.8-flash +wikipedia"
   }
  },
  "used_topics": [
@@ -1627,7 +1726,8 @@
   "tower-ravens",
   "golden-gate-color",
   "big-ben-name",
-  "empire-state-airships"
+  "empire-state-airships",
+  "berlin-wall-mistake"
  ],
  "posted": [
   {
@@ -1692,10 +1792,19 @@
    "at": "2026-12-19T17:13:20.680450+00:00",
    "youtube": "oQVT9jLu3MY",
    "facebook": "1478506560495954"
+  },
+  {
+   "id": "20261219055053",
+   "topic": "The Empire State Building's top was built for airships",
+   "kind": "place",
+   "title": "Why the Empire State Building Was Built for Airships #shorts",
+   "at": "2026-12-19T17:21:15.087231+00:00",
+   "youtube": "My8x3ADmUzQ",
+   "facebook": "1720088689648221"
   }
  ],
  "paused": false,
- "voice_turn": 9,
+ "voice_turn": 10,
  "slots_done": [
   "2026-12-16T13",
   "2026-12-16T17",
@@ -1704,7 +1813,7 @@
   "2026-12-18T13",
   "2026-12-18T17"
  ],
- "last_post_at": "2026-12-19T17:13:20.680431+00:00",
+ "last_post_at": "2026-12-19T17:21:15.087214+00:00",
  "last_long_at": "2026-12-19T17:13:20.680446+00:00",
  "fb_resched_done": true
 }
