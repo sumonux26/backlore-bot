@@ -80,10 +80,10 @@ def public_url(path, name=None):
     if u.status_code not in (200, 201): raise RuntimeError(f'release upload {u.status_code}: ' + u.text[:200])
     return u.json()['browser_download_url']
 
-def fb_video(path, title, description, url=None):
+def fb_video(path, title, description, url=None, draft=False):
     """Facebook fetches the file from our public GitHub release (direct upload from the runner is far too slow)"""
     pid, tok = os.environ['FB_PAGE_ID'], os.environ['FB_PAGE_TOKEN']
-    meta = {'access_token': tok, 'title': title[:250], 'description': description[:5000], 'published': 'true'}
+    meta = {'access_token': tok, 'title': title[:250], 'description': description[:5000], 'published': 'false' if draft else 'true'}
     url = url or public_url(path); last = ''
     for k in range(3):
         for u_ in (url, requests.head(url, allow_redirects=False, timeout=30).headers.get('Location')):
@@ -101,7 +101,7 @@ def fb_link(message, link):
     if r.status_code != 200: raise RuntimeError(f'FB link post {r.status_code}: ' + r.text[:300])
     return 'link:' + r.json().get('id', '')
 
-def fb_reel(path, description):
+def fb_reel(path, description, draft=False):
     pid, tok = os.environ['FB_PAGE_ID'], os.environ['FB_PAGE_TOKEN']
     r = requests.post(f'{GRAPH}/{pid}/video_reels', data={'upload_phase': 'start', 'access_token': tok}, timeout=60)
     if r.status_code != 200: raise RuntimeError(f'FB reel start {r.status_code}: ' + r.text[:400])
@@ -119,7 +119,7 @@ def fb_reel(path, description):
                               headers={'Authorization': f'OAuth {tok}', 'offset': '0', 'file_size': str(size)}, data=f, timeout=(30, 900))
     if u.status_code != 200: raise RuntimeError(f'FB reel upload {u.status_code}: ' + u.text[:400])
     fin = requests.post(f'{GRAPH}/{pid}/video_reels', data={'access_token': tok, 'video_id': vid, 'upload_phase': 'finish',
-                                                         'video_state': 'PUBLISHED', 'description': description[:2000]}, timeout=120)
+                                                         'video_state': 'DRAFT' if draft else 'PUBLISHED', 'description': description[:2000]}, timeout=120)
     if fin.status_code != 200: raise RuntimeError(f'FB reel finish {fin.status_code}: ' + fin.text[:400])
     return vid
 

@@ -12,6 +12,9 @@ CFG = json.load(open(os.path.join(ROOT, 'config.json')))
 TOPICS = json.load(open(os.path.join(ROOT, 'topics.json')))
 
 def now(): return dt.datetime.now(dt.timezone.utc)
+DRAFT = CFG.get('post_mode', 'draft') == 'draft'   # draft: every finished video goes straight to YouTube (private) and Facebook (draft); the owner publishes by hand
+def bd_day(iso): return (dt.datetime.fromisoformat(iso) + dt.timedelta(hours=6)).date()
+def shorts_today(st): return sum(1 for v in st['items'].values() if v.get('created') and v.get('fmt') != 'long' and v['stage'] != 'dropped' and bd_day(v['created']) == (now() + dt.timedelta(hours=6)).date())
 def log(*a): print(now().strftime('%H:%M:%S'), *a, flush=True)
 
 def load():
@@ -67,6 +70,7 @@ def want_long(st):
 def due_new_item(st):
     """a long video is made in the background (its pictures can take days of free quota); it never blocks the Shorts"""
     if st['paused'] or [k for k in open_items(st, ACTIVE + ('script', 'choose')) if not is_long(st, k)]: return False
+    if DRAFT: return not [k for k in open_items(st) if not is_long(st, k)] and shorts_today(st) < CFG.get('per_day', len(CFG.get('slots_utc', [13, 17])))
     return len([k for k in open_items(st) if not is_long(st, k)]) < CFG.get('queue', 2)
 
 def pick_topic(st, user_topic=None):
@@ -133,6 +137,7 @@ def make_video(st, iid):
     except Exception as e: log('could not store video:', str(e)[:200])
     who = '👨 male voice' if str(it.get('voice', '')).startswith(('am_', 'bm_')) else '👩 female voice'
     cap = f"🎬 {sc['title']}  ({int(total)}s, {who})\nPost it? It goes out at the next free slot." + (f"\n{it['video_url']}" if it.get('video_url') else '')
+    if DRAFT: it['stage'] = 'approved'; return
     say(st, '📝 Script (check the facts):\n\n' + script.as_text(sc))
     try:
         it['tg_msg'] = (tg.send_video(st['tg_chat'], out, cap, [[('🚀 Post', f'post:{iid}'), ('✏️ Change', f'fix:{iid}')], [('🗑 Drop', f'drop:{iid}')]]) or {}).get('message_id')
@@ -151,31 +156,31 @@ def publish(st, iid):
     title = sc['title'] if it['fmt'] == 'long' or '#shorts' in sc['title'].lower() else (sc['title'][:88] + ' #shorts')
     desc = sc['description'] + ('\n\nSources:\n' + '\n'.join(sc['sources'][:5]) if sc.get('sources') else '')
     if upload.yt_enabled() and 'youtube' not in res:
-        try: res['youtube'] = upload.yt_upload(path, title, desc, sc['tags']); log('youtube', res['youtube'])
+        try: res['youtube'] = upload.yt_upload(path, title, desc, sc['tags'], privacy='private' if DRAFT else 'public'); log('youtube', res['youtube'])
         except Exception as e: log('youtube failed:', str(e)[:300])
     if not url:
         try: url = upload.public_url(path, f'bl_{iid}.mp4')
         except Exception as e: log('public url failed:', str(e)[:200])
     if upload.fb_enabled() and 'facebook' not in res:
         try:
-            res['facebook'] = upload.fb_reel(path, sc['title'] + '\n\n' + desc) if it['fmt'] == 'short' else upload.fb_video(path, sc['title'], desc, url)
+            res['facebook'] = upload.fb_reel(path, sc['title'] + '\n\n' + desc, draft=DRAFT) if it['fmt'] == 'short' else upload.fb_video(path, sc['title'], desc, url, draft=DRAFT)
             log('facebook', res['facebook'])
         except Exception as e: log('facebook failed:', str(e)[:300])
-    if upload.ig_enabled() and it['fmt'] == 'short' and 'instagram' not in res and url:
+    if not DRAFT and upload.ig_enabled() and it['fmt'] == 'short' and 'instagram' not in res and url:
         try: res['instagram'] = upload.ig_reel(path, sc['title'] + '\n\n' + sc['description'], url); log('instagram', res['instagram'])
         except Exception as e: log('instagram failed:', str(e)[:300])
-    wanted = [k for k, ok in (('youtube', upload.yt_enabled()), ('facebook', upload.fb_enabled()), ('instagram', upload.ig_enabled() and it['fmt'] == 'short')) if ok]
+    wanted = [k for k, ok in (('youtube', upload.yt_enabled()), ('facebook', upload.fb_enabled()), ('instagram', not DRAFT and upload.ig_enabled() and it['fmt'] == 'short')) if ok]
     if all(k in res for k in wanted) or it.get('post_tries', 0) >= 2:
         it['stage'] = 'done'; st['last_post_at'] = now().isoformat()
-        tg.mark(st['tg_chat'], it.get('tg_msg'), '✅ Posted')
+        if it.get('tg_msg'): tg.mark(st['tg_chat'], it.get('tg_msg'), '📥 In drafts' if DRAFT else '✅ Posted')
         if it['fmt'] == 'long': st['last_long_at'] = now().isoformat()
         st['posted'].append({'id': iid, 'topic': it['topic'], 'kind': it.get('kind', 'place'), 'title': sc['title'], 'at': now().isoformat(), **res})
         links = []
-        if 'youtube' in res: links.append(f"YouTube: https://youtu.be/{res['youtube']}")
-        if 'facebook' in res: links.append('Facebook ✅')
+        if 'youtube' in res: links.append(f"YouTube (private): https://studio.youtube.com/video/{res['youtube']}/edit" if DRAFT else f"YouTube: https://youtu.be/{res['youtube']}")
+        if 'facebook' in res: links.append('Facebook: draft in Meta Business Suite (Content → Drafts)' if DRAFT else 'Facebook ✅')
         if 'instagram' in res: links.append('Instagram ✅')
         miss = [k for k in wanted if k not in res]
-        say(st, f"✅ Posted: {sc['title']}\n" + '\n'.join(links) + (f"\n⚠️ Not posted on: {', '.join(miss)}" if miss else ''))
+        say(st, (f"📥 Draft ready ({it['fmt']}): {sc['title']}\n" if DRAFT else f"✅ Posted: {sc['title']}\n") + '\n'.join(links) + (f"\n⚠️ Not posted on: {', '.join(miss)}" if miss else ''))
         shutil.rmtree(os.path.join(WORK, iid), ignore_errors=True)
     else:
         it['post_tries'] = it.get('post_tries', 0) + 1
@@ -256,10 +261,12 @@ def main():
             if v['stage'] == 'publish': v['stage'] = 'approved'
             if v['stage'] in ('choose', 'script'): v['stage'] = 'dropped' if v['stage'] == 'choose' else 'make'
         st.pop('current', None)
+        if not st['paused'] and DRAFT:
+            for iid in open_items(st, ('preview', 'approved'))[:1]: publish(st, iid); save(st)
         if not st['paused']:
             # 1) post: one approved video per slot
             slot = current_slot(); ready = open_items(st, ('approved',))
-            if slot and ready and slot not in st.setdefault('slots_done', []):
+            if not DRAFT and slot and ready and slot not in st.setdefault('slots_done', []):
                 iid = ready[0]; publish(st, iid)
                 if st['items'][iid]['stage'] == 'done':
                     st['slots_done'] = (st['slots_done'] + [slot])[-20:]
