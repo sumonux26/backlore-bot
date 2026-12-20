@@ -95,6 +95,21 @@ def pick_topic(st, user_topic=None):
                         'created': now().isoformat(), 'voice': iqshow.VOICE}
     log('new IQ test', n); return iid
 
+def want_long_iq(st):
+    """the weekly long IQ test: one on the configured Bangladesh weekday (6 = Sunday)"""
+    wd = CFG.get('long_weekday')
+    if wd is None or st['paused']: return False
+    if any(v.get('fmt') == 'long' and v['stage'] in OPEN for v in st['items'].values()): return False
+    bd = (now() + dt.timedelta(hours=6)).date()
+    return bd.weekday() == wd and st.get('last_long_day') != bd.isoformat()
+
+def pick_long(st):
+    n = st.get('iq_long_n', 0) + 1; st['iq_long_n'] = n; st['last_long_day'] = (now() + dt.timedelta(hours=6)).date().isoformat()
+    iid = now().strftime('%Y%m%d%H%M%S') + 'L'
+    st['items'][iid] = {'stage': 'make', 'iq': True, 'long': True, 'n': n, 'seed': random.randrange(10 ** 9), 'topic': f'Big IQ Test #{n}', 'kind': 'iq',
+                        'fmt': 'long', 'created': now().isoformat(), 'voice': iqshow.VOICE}
+    log('new long IQ test', n); return iid
+
 def pick_story_topic(st, user_topic=None):
     """(old Backlore flow) choose the next topic automatically (mix of places and tech) and start writing it"""
     if user_topic: idea = {'topic': user_topic, 'kind': 'place', 'id': 'u-' + re.sub(r'\W+', '-', user_topic.lower())[:40]}
@@ -141,7 +156,22 @@ def make_script(st, iid, notes=None):
     for d in ('vo', 'img'):  # a new script means new voice and pictures
         shutil.rmtree(os.path.join(WORK, iid, d), ignore_errors=True)
 
+def make_iq_long(st, iid):
+    import iqlong
+    it = st['items'][iid]; d = os.path.join(WORK, iid)
+    log('long IQ test', it['n']); ep = iqlong.make(d, it['n'], it['seed'])
+    out = os.path.join(d, 'video.mp4')
+    it.update(script={'title': ep['title'], 'description': ep['description'], 'tags': ep['tags'], 'sources': [], 'lines': ep['lines']},
+              stage='approved' if DRAFT else 'preview', video=out, thumb=os.path.join(d, 'thumb.jpg'), duration=round(ep['seconds'], 1),
+              games=[g['type'] for lv in ep['levels'] for g in lv])
+    try: it['video_url'] = upload.public_url(out, f'bl_{iid}.mp4')
+    except Exception as e: log('could not store video:', str(e)[:200])
+    if not DRAFT:
+        say(st, f"🦉 Long video ready: {ep['title']} ({int(ep['seconds'] // 60)} min)" + (f"\n{it['video_url']}" if it.get('video_url') else ''),
+            [[('🚀 Post', f'post:{iid}'), ('🗑 Drop', f'drop:{iid}')]])
+
 def make_iq(st, iid):
+    if st['items'][iid].get('long'): return make_iq_long(st, iid)
     it = st['items'][iid]; d = os.path.join(WORK, iid)
     recent = {tuple(m) for m in st.get('iq_recent', [])[-8:]}
     log('IQ test', it['n']); ep = iqshow.make(d, it['n'], it['seed'], recent)
@@ -193,7 +223,7 @@ def publish(st, iid):
     title = sc['title'] if it['fmt'] == 'long' or '#shorts' in sc['title'].lower() else (sc['title'][:88] + ' #shorts')
     desc = sc['description'] + ('\n\nSources:\n' + '\n'.join(sc['sources'][:5]) if sc.get('sources') else '')
     if upload.yt_enabled() and 'youtube' not in res:
-        try: res['youtube'] = upload.yt_upload(path, title, desc, sc['tags'], privacy='private' if DRAFT else 'public'); log('youtube', res['youtube'])
+        try: res['youtube'] = upload.yt_upload(path, title, desc, sc['tags'], thumb=it.get('thumb'), privacy='private' if DRAFT else 'public'); log('youtube', res['youtube'])
         except Exception as e: log('youtube failed:', str(e)[:300])
     if not url:
         try: url = upload.public_url(path, f'bl_{iid}.mp4')
@@ -317,6 +347,7 @@ def main():
                 if ready: publish(st, ready[0]); save(st)
                 else: say(st, 'Nothing approved yet. Press 🚀 Post under a video first.')
             if due_new_item(st): pick_topic(st); save(st)
+            if want_long_iq(st): pick_long(st); save(st)
             act = open_items(st, ACTIVE)
             for iid in [k for k in act if not is_long(st, k)][:1] + [k for k in act if is_long(st, k)][:1]:   # Shorts first, they share the picture quota
                 it = st['items'][iid]

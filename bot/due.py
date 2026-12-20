@@ -29,6 +29,8 @@ if not st.get('paused') and st.get('tg_chat'):
         made = sum(1 for v in items if v.get('created') and v.get('fmt') != 'long' and v.get('stage') != 'dropped'
                    and (dt.datetime.fromisoformat(v['created']) + dt.timedelta(hours=6)).date() == bd)
         busy = any(v.get('stage') in ('need_script', 'make', 'script', 'choose', 'preview', 'approved', 'publish') and v.get('fmt') != 'long' for v in items)
+        wd = cfg.get('long_weekday')
+        if wd is not None and bd.weekday() == wd and st.get('last_long_day') != bd.isoformat(): work, why = True, 'weekly long video'
         if not busy and made < cfg.get('per_day', len(cfg.get('slots_utc', [13, 17]))): work, why = True, 'next video'
     else:
         slot = current_slot()
