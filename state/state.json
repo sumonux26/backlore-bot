@@ -1976,7 +1976,7 @@
    }
   },
   "20261220181203": {
-   "stage": "approved",
+   "stage": "done",
    "iq": true,
    "n": 4,
    "seed": 171404932,
@@ -2019,7 +2019,11 @@
     "matrix",
     "rotation"
    ],
-   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261220181203.mp4"
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261220181203.mp4",
+   "posted": {
+    "youtube": "svckcGimp3s",
+    "facebook": "1477303654580052"
+   }
   }
  },
  "used_topics": [
@@ -2143,6 +2147,15 @@
    "at": "2026-12-20T18:11:55.066846+00:00",
    "youtube": "SI3SnN41DMI",
    "facebook": "1858669118729650"
+  },
+  {
+   "id": "20261220181203",
+   "topic": "IQ Test #4",
+   "kind": "iq",
+   "title": "Only Geniuses Get All 3 🦉 IQ Test #4",
+   "at": "2026-12-20T18:21:49.608504+00:00",
+   "youtube": "svckcGimp3s",
+   "facebook": "1477303654580052"
   }
  ],
  "paused": false,
@@ -2155,7 +2168,7 @@
   "2026-12-18T13",
   "2026-12-18T17"
  ],
- "last_post_at": "2026-12-20T18:11:55.066829+00:00",
+ "last_post_at": "2026-12-20T18:21:49.608488+00:00",
  "last_long_at": "2026-12-20T16:21:02.445728+00:00",
  "fb_resched_done": true,
  "iq_n": 4,
@@ -2190,6 +2203,13 @@
    "at": "2026-12-20T18:11:43.126450+00:00",
    "tries": 0,
    "title": "Your Eyes Will Lie on #2 🦉 IQ Test #3"
+  },
+  {
+   "vid": "svckcGimp3s",
+   "url": "https://github.com/sumonux26/backlore-bot/releases/download/media/th_20261220181203.jpg",
+   "at": "2026-12-20T18:21:35.979192+00:00",
+   "tries": 0,
+   "title": "Only Geniuses Get All 3 🦉 IQ Test #4"
   }
  ]
 }
