@@ -1,9 +1,10 @@
-"""Backlore bot: auto topic -> script -> voice + pictures + video -> (owner approves in Telegram) -> posted at the next daily slot on YouTube/Facebook.
+"""Professor Owl bot (the old Backlore bot): a new IQ test every run of the day (bot/iqshow.py: 3 famous brain tests, male voice) -> YouTube (private) + Facebook (scheduled).
+The old Backlore story pipeline (Gemini script + Cloudflare pictures) is still here but no longer used for new videos.
 Runs on GitHub Actions; every run reads new Telegram messages/buttons, moves the current video one or more steps forward,
 saves progress in state/ and exits. Quotas running out (Gemini, Cloudflare) just pause the work until a later run."""
 import datetime as dt, json, os, random, re, shutil, sys, traceback
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import gemini, script, voice, images, compose, telegram as tg, upload
+import gemini, script, voice, images, compose, telegram as tg, upload, iqshow
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 STATE = os.path.join(ROOT, 'state', 'state.json')
@@ -87,7 +88,15 @@ def due_new_item(st):
     return len([k for k in open_items(st) if not is_long(st, k)]) < CFG.get('queue', 2)
 
 def pick_topic(st, user_topic=None):
-    """choose the next topic automatically (mix of places and tech) and start writing it"""
+    """the next Professor Owl IQ test (the old story topics are no longer used)"""
+    n = st.get('iq_n', 0) + 1; st['iq_n'] = n
+    iid = now().strftime('%Y%m%d%H%M%S')
+    st['items'][iid] = {'stage': 'make', 'iq': True, 'n': n, 'seed': random.randrange(10 ** 9), 'topic': f'IQ Test #{n}', 'kind': 'iq', 'fmt': 'short',
+                        'created': now().isoformat(), 'voice': iqshow.VOICE}
+    log('new IQ test', n); return iid
+
+def pick_story_topic(st, user_topic=None):
+    """(old Backlore flow) choose the next topic automatically (mix of places and tech) and start writing it"""
     if user_topic: idea = {'topic': user_topic, 'kind': 'place', 'id': 'u-' + re.sub(r'\W+', '-', user_topic.lower())[:40]}
     else:
         used = set(st['used_topics'])
@@ -132,7 +141,22 @@ def make_script(st, iid, notes=None):
     for d in ('vo', 'img'):  # a new script means new voice and pictures
         shutil.rmtree(os.path.join(WORK, iid, d), ignore_errors=True)
 
+def make_iq(st, iid):
+    it = st['items'][iid]; d = os.path.join(WORK, iid)
+    recent = {tuple(m) for m in st.get('iq_recent', [])[-8:]}
+    log('IQ test', it['n']); ep = iqshow.make(d, it['n'], it['seed'], recent)
+    st['iq_recent'] = (st.get('iq_recent', []) + [ep['mix']])[-12:]
+    out = os.path.join(d, 'video.mp4')
+    it.update(script={'title': ep['title'], 'description': ep['description'], 'tags': ep['tags'], 'sources': [], 'lines': ep['lines']},
+              stage='approved' if DRAFT else 'preview', video=out, duration=round(ep['seconds'], 1), games=[g['type'] for g in ep['games']])
+    try: it['video_url'] = upload.public_url(out, f'bl_{iid}.mp4')
+    except Exception as e: log('could not store video:', str(e)[:200])
+    if not DRAFT:
+        try: it['tg_msg'] = (tg.send_video(st['tg_chat'], out, f"🦉 {ep['title']} ({int(ep['seconds'])}s)", [[('🚀 Post', f'post:{iid}'), ('🗑 Drop', f'drop:{iid}')]]) or {}).get('message_id')
+        except Exception as e: log('preview send failed:', str(e)[:200])
+
 def make_video(st, iid):
+    if st['items'][iid].get('iq'): return make_iq(st, iid)
     it = st['items'][iid]; sc = it['script']; fmt = it['fmt']
     d = os.path.join(WORK, iid); os.makedirs(d, exist_ok=True)
     ep = os.path.join(d, 'ep.json'); json.dump(sc, open(ep, 'w'), indent=1, ensure_ascii=False)
@@ -206,7 +230,7 @@ def handle(st, ev):
     if st.get('tg_chat') is None:
         if ev['kind'] == 'text' and ev['text'].strip().startswith('/start'):
             st['tg_chat'] = ev['chat']; save(st)
-            say(st, "👋 Backlore bot connected. I'll send you each finished video here to approve.\n" + HELP)
+            say(st, "👋 Professor Owl bot connected.\n" + HELP)
         return
     if ev['chat'] != st['tg_chat']: return
     if ev['kind'] == 'button':
@@ -270,6 +294,8 @@ def main():
     if not st.get('tg_chat'):
         log('waiting for the owner to send /start to the Telegram bot'); save(st); return
     try:
+        for k, v in st['items'].items():          # the channel is Professor Owl now: unfinished old Backlore stories are dropped
+            if not v.get('iq') and v['stage'] in OPEN: v['stage'] = 'dropped'
         for k, v in st['items'].items():          # items from the old one-at-a-time flow
             if v['stage'] == 'publish': v['stage'] = 'approved'
             if v['stage'] in ('choose', 'script'): v['stage'] = 'dropped' if v['stage'] == 'choose' else 'make'
