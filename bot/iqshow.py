@@ -223,22 +223,63 @@ def render(ep_path, vo_dir, out, parts=None):
         except OSError: pass
     return show.TOTAL
 
-def make(work_dir, n, seed, recent=()):
+def make(work_dir, n, seed, recent=(), recent_covers=()):
     """one finished episode in work_dir: ep.json, vo/, video.mp4 -> the episode data (title, description, tags, ...)"""
     os.makedirs(work_dir, exist_ok=True); ep_path = os.path.join(work_dir, 'ep.json')
     if os.path.exists(ep_path): ep = json.load(open(ep_path))
     else: ep = new_episode(n, seed, recent); json.dump(ep, open(ep_path, 'w'), indent=1, ensure_ascii=False)
     vo = os.path.join(work_dir, 'vo'); synth(ep, vo)
     ep['seconds'] = render(ep_path, vo, os.path.join(work_dir, 'video.mp4'))
-    try: thumbnail(ep_path, vo, os.path.join(work_dir, 'thumb.png'))
+    try: ep['thumb_look'] = thumbnail(ep_path, vo, os.path.join(work_dir, 'thumb.png'), recent_covers)
     except Exception as e: print('thumbnail failed:', str(e)[:200], flush=True)
     return ep
 
-def thumbnail(ep_path, vo_dir, out):
-    """the Short's cover: the hook screen (STOP! + the hook line + the shocked owl), without captions"""
-    show = Show(json.load(open(ep_path)), vo_dir); tt = 2.7
-    surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); c = cairo.Context(surf)
+def _game_shot(show, gi):
+    """the game screen while its timer runs (puzzle + answers, no captions, answer not shown)"""
+    tl = show.TL[gi]; f = int((tl['tm'][0] + 1.2) * FPS)
+    surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); c = cairo.Context(surf); c.save(); show.frame(c, f); c.restore(); return surf
+
+def cover_hook(show, out, side):
+    tt = 2.7; surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); c = cairo.Context(surf)
     background(c, tt, show.pal[0], rays=True); show.hook(c, tt); surf.write_to_png(out)
+
+def cover_peek(show, out, side):
+    """the hardest game itself, as a framed card, with the hook line above: 'can you solve this?'"""
+    ep = show.ep; gi = (ep['hook_k'] - 1) if ep.get('hook_k') else 1; shot = _game_shot(show, gi)
+    surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); c = cairo.Context(surf)
+    background(c, 0.5, show.pal[0], rays=True)
+    l1, l2 = ep.get('hook_l1') or 'CAN YOU', ep.get('hook_l2') or 'SOLVE IT?'
+    txt(c, l1, W / 2, 150, fit(c, l1, 90, 980), INK, stroke=(1, 1, 1), sw=16); stamp(c, l2, W / 2, 285, 150, RED, 1.0, -0.04 * side)
+    c.save(); c.translate(W / 2, 1190); c.rotate(0.025 * side); c.scale(0.74, 0.74); c.translate(-W / 2, -H / 2 - 200)
+    rr_(c, 40, 190, W - 80, 1250, 46); c.set_source_rgba(0, 0, 0, 0.18); c.fill()
+    c.save(); rr_(c, 30, 170, W - 60, 1250, 46); c.clip(); c.set_source_surface(shot, 0, 0); c.paint(); c.restore()
+    rr_(c, 30, 170, W - 60, 1250, 46); c.set_source_rgba(*INK); c.set_line_width(14); c.stroke(); c.restore()
+    owl(c, 0.3, W / 2 + side * 330, 1690, 0.62, 'think', 'think', (-side * 0.6, -0.5))
+    pill(c, f"IQ TEST #{ep['n']}", W / 2 - side * 230, 1780, 46, SKY)
+    surf.write_to_png(out)
+
+def cover_trio(show, out, side):
+    """all three games as small cards, one under the other: '3 tests, can you get all 3?'"""
+    ep = show.ep; surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); c = cairo.Context(surf)
+    background(c, 0.5, show.pal[-1], rays=True)
+    stamp(c, 'CAN YOU GET 3/3?', W / 2, 150, 110, RED, 1.0, -0.03 * side)
+    for i in range(min(3, len(show.TL))):
+        shot = _game_shot(show, i); y = 300 + i * 470; x = 60 if side > 0 else 300
+        c.save(); rr_(c, x, y, 720, 420, 34); c.clip(); c.translate(x, y); c.scale(720 / 960, 720 / 960); c.translate(-60, -400)
+        c.set_source_surface(shot, 0, 0); c.paint(); c.restore()
+        rr_(c, x, y, 720, 420, 34); c.set_source_rgba(*INK); c.set_line_width(10); c.stroke()
+        pill(c, f'TEST {i + 1}', x + 120, y + 10, 40, [GREEN, BLUE, RED][i])
+    owl(c, 0.3, W / 2 + side * 380, 1640, 0.62, 'happy', 'point', (-side, -0.3))
+    pill(c, f"IQ TEST #{ep['n']}", W / 2, 1810, 46, SKY)
+    surf.write_to_png(out)
+
+COVERS = {'hook': cover_hook, 'peek': cover_peek, 'trio': cover_trio}
+def thumbnail(ep_path, vo_dir, out, recent=()):
+    """the Short's cover: one of three looks, never one of the last two covers' looks; the side flips by episode -> the look"""
+    show = Show(json.load(open(ep_path)), vo_dir); n = show.ep.get('n', 0)
+    free = [k for k in COVERS if k not in [r for r in recent if r][-2:]] or list(COVERS)
+    look = free[(n * 7 + show.ep.get('seed', 0)) % len(free)]; side = 1 if n % 2 else -1
+    COVERS[look](show, out, side); return look
 
 def stills(ep_path, vo_dir, times, prefix):
     show = Show(json.load(open(ep_path)), vo_dir)

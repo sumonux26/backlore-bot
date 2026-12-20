@@ -189,7 +189,8 @@ def make_script(st, iid, notes=None):
 def make_iq_long(st, iid):
     import iqlong
     it = st['items'][iid]; d = os.path.join(WORK, iid)
-    log('long IQ test', it['n']); ep = iqlong.make(d, it['n'], it['seed'])
+    covers = [v.get('thumb_look') for _, v in sorted(st['items'].items()) if v.get('long') and v.get('thumb_look') and v is not it][-2:]
+    log('long IQ test', it['n']); ep = iqlong.make(d, it['n'], it['seed'], covers); it['thumb_look'] = ep.get('thumb_look')
     out = os.path.join(d, 'video.mp4')
     it.update(script={'title': ep['title'], 'description': ep['description'], 'tags': ep['tags'], 'sources': [], 'lines': ep['lines']},
               stage='approved' if DRAFT else 'preview', video=out, thumb=os.path.join(d, 'thumb.jpg'), duration=round(ep['seconds'], 1),
@@ -204,7 +205,8 @@ def make_iq(st, iid):
     if st['items'][iid].get('long'): return make_iq_long(st, iid)
     it = st['items'][iid]; d = os.path.join(WORK, iid)
     recent = {tuple(m) for m in st.get('iq_recent', [])[-8:]}
-    log('IQ test', it['n']); ep = iqshow.make(d, it['n'], it['seed'], recent)
+    covers = [v.get('thumb_look') for _, v in sorted(st['items'].items()) if v.get('iq') and not v.get('long') and v.get('thumb_look') and v is not it][-2:]
+    log('IQ test', it['n']); ep = iqshow.make(d, it['n'], it['seed'], recent, covers); it['thumb_look'] = ep.get('thumb_look')
     st['iq_recent'] = (st.get('iq_recent', []) + [ep['mix']])[-12:]
     out = os.path.join(d, 'video.mp4')
     it.update(script={'title': ep['title'], 'description': ep['description'], 'tags': ep['tags'], 'sources': [], 'lines': ep['lines']},

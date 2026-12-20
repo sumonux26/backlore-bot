@@ -252,7 +252,7 @@ class Long:
         sf.write(path, (out / max(1.0, np.max(np.abs(out)) / 0.95)).astype(np.float32), SR, subtype='PCM_16')
 
 # ------------------------------------------------------------------ thumbnail (1280x720)
-def thumbnail(ep, path):
+def cover_classic(ep, vo, side):
     surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, LW, LH); c = cairo.Context(surf)
     lbg(c, 3.0, ('#FFF1C9', '#FFB27A'), rays=True, rx=500, ry=560)
     owl(c, 0.3, 470, 600, 1.35, 'shock', 'shock', (0, 0.3), talk=0.6)
@@ -262,8 +262,56 @@ def thumbnail(ep, path):
     for q, (name, col, _) in enumerate(LEVELS): chip(c, name, 1000 + q * 225, 720, 46, col)
     c.save(); c.translate(1340, 900); c.rotate(-0.04)
     rr_(c, -360, -70, 720, 140, 40); fs(c, YEL, 10); txt(c, 'CAN YOU GET 15/15?', 0, 4, 64, INK); c.restore()
+    return surf
+
+def _panel(show, gi):
+    """the right-hand game panel of one test while its timer runs"""
+    tl = show.TL[gi]; surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, LW, LH); c = cairo.Context(surf)
+    c.save(); show.frame(c, int((tl['tm'][0] + 2.0) * FPS)); c.restore(); return surf
+
+def cover_grid(ep, vo, side):
+    """four real tests from the episode (easy to genius) in a 2x2 grid, the owl and IQ TEST beside them"""
+    show = Long(ep, vo); surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, LW, LH); c = cairo.Context(surf)
+    lbg(c, 3.0, ('#FFF1C9', '#FFB27A'), rays=True, rx=LW / 2, ry=LH / 2)
+    gx = 820 if side > 0 else 60; picks = [0, 5, 10, len(show.TL) - 1]
+    for q, gi in enumerate(picks):
+        x = gx + (q % 2) * 520; y = 40 + (q // 2) * 520; sh = _panel(show, gi)
+        c.save(); rr_(c, x, y, 500, 500, 30); c.clip(); c.translate(x, y); c.scale(500 / 930, 500 / 930); c.translate(-PX + 0, -10)
+        c.set_source_surface(sh, 0, 0); c.paint(); c.restore()
+        rr_(c, x, y, 500, 500, 30); c.set_source_rgba(*INK); c.set_line_width(9); c.stroke()
+        chip(c, LEVELS[min(3, q)][0], x + 250, y + 470, 34, LEVELS[min(3, q)][1])
+    lx = 400 if side > 0 else LW - 400
+    c.save(); c.translate(lx, 190); c.rotate(-0.05 * side); txt(c, 'IQ TEST', 0, 0, 190, RED, stroke=(1, 1, 1), sw=28); c.restore()
+    txt(c, '15 BRAIN TESTS', lx, 350, 76, INK, stroke=(1, 1, 1), sw=18)
+    owl(c, 0.3, lx, 720, 1.0, 'think', 'think', (side * 0.8, -0.3))
+    return surf
+
+def cover_number(ep, vo, side):
+    """one huge 15, the four level chips and the owl: the 'how far can you get?' cover"""
+    show = Long(ep, vo); surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, LW, LH); c = cairo.Context(surf)
+    nx = 640 if side > 0 else LW - 640; ox = LW - 330 if side > 0 else 330
+    lbg(c, 3.0, ('#FFF1C9', '#FFB27A'), rays=True, rx=nx, ry=480)
+    txt(c, '15', nx, 470, 560, RED, stroke=(1, 1, 1), sw=46)
+    txt(c, 'BRAIN TESTS', nx, 800, 110, INK, stroke=(1, 1, 1), sw=22)
+    for q, (name, col, _) in enumerate(LEVELS):
+        chip(c, name, nx - 330 + q * 220, 940, 44, col)
+    sh = _panel(show, len(show.TL) - 1)
+    c.save(); c.translate(ox, 330); c.rotate(0.06 * side); rr_(c, -230, -230, 460, 460, 28); c.clip(); c.scale(460 / 930, 460 / 930); c.translate(-PX - 465, -475)
+    c.set_source_surface(sh, 0, 0); c.paint(); c.restore()
+    c.save(); c.translate(ox, 330); c.rotate(0.06 * side); rr_(c, -230, -230, 460, 460, 28); c.set_source_rgba(*INK); c.set_line_width(9); c.stroke()
+    chip(c, 'GENIUS', 0, 215, 40, RED); c.restore()
+    owl(c, 0.3, ox, 830, 0.75, 'shock', 'shock', (-side * 0.5, -0.3))
+    return surf
+
+COVERS = {'classic': cover_classic, 'grid': cover_grid, 'number': cover_number}
+def thumbnail(ep, path, vo=None, recent=()):
+    """the long video's 1280x720 cover: one of three looks, never one of the last two -> the look"""
+    free = [k for k in COVERS if k not in [r for r in recent if r][-2:]] or list(COVERS)
+    if vo is None: free = ['classic']
+    look = free[ep.get('n', 0) % len(free)]; side = 1 if ep.get('n', 0) % 2 else -1
+    surf = COVERS[look](ep, vo, side)
     out = cairo.ImageSurface(cairo.FORMAT_ARGB32, 1280, 720); o = cairo.Context(out); o.scale(1280 / LW, 720 / LH); o.set_source_surface(surf); o.paint()
-    out.write_to_png(path)
+    out.write_to_png(path); return look
 
 # ------------------------------------------------------------------ render
 def _part(ep_path, vo_dir, f0, f1, out):
@@ -301,13 +349,13 @@ def render(ep_path, vo_dir, out, parts=None):
         except OSError: pass
     return show.TOTAL
 
-def make(work_dir, n, seed):
+def make(work_dir, n, seed, recent_covers=()):
     """one finished long episode in work_dir: ep.json, vo/, video.mp4, thumb.png -> the episode data"""
     os.makedirs(work_dir, exist_ok=True); ep_path = os.path.join(work_dir, 'ep.json')
     if os.path.exists(ep_path): ep = json.load(open(ep_path))
     else: ep = new_long(n, seed); json.dump(ep, open(ep_path, 'w'), indent=1, ensure_ascii=False)
     vo = os.path.join(work_dir, 'vo'); synth(ep, vo)
-    png = os.path.join(work_dir, 'thumb.png'); thumbnail(ep, png)
+    png = os.path.join(work_dir, 'thumb.png'); ep['thumb_look'] = thumbnail(ep, png, vo, recent_covers)
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', png, '-q:v', '2', os.path.join(work_dir, 'thumb.jpg')], check=True)   # YouTube wants a JPEG under 2 MB
     ep['seconds'] = render(ep_path, vo, os.path.join(work_dir, 'video.mp4'))
     return ep
