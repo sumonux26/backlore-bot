@@ -1923,6 +1923,53 @@
     "youtube": "O3JY9XVLLqE",
     "facebook": "1646386743417834"
    }
+  },
+  "20261220180114": {
+   "stage": "approved",
+   "iq": true,
+   "n": 3,
+   "seed": 63398488,
+   "topic": "IQ Test #3",
+   "kind": "iq",
+   "fmt": "short",
+   "created": "2026-12-20T18:01:14.600569+00:00",
+   "voice": "am_michael",
+   "script": {
+    "title": "Your Eyes Will Lie on #2 🦉 IQ Test #3",
+    "description": "Professor Owl's IQ Test #3: 3 famous brain tests in under a minute - a memory test, the Ebbinghaus illusion, a famous trick question.\nHow many did you get? Comment your score! New test every day.\n\n#iqtest #braintest #puzzle #brainteaser #shorts",
+    "tags": [
+     "iq test",
+     "brain test",
+     "puzzle",
+     "brain teaser",
+     "riddles",
+     "optical illusion",
+     "quiz",
+     "professor owl",
+     "test your brain"
+    ],
+    "sources": [],
+    "lines": [
+     "Stop! Your eyes will lie to you on number 2. Let's test your brain!",
+     "Remember these numbers!",
+     "What was the fourth number?",
+     "7! Most people can hold only about seven numbers at once.",
+     "Which orange circle is bigger? The left one, or the right one?",
+     "Same size! Your brain compares each circle with its neighbours. This is the Ebbinghaus illusion.",
+     "A bat and a ball cost one dollar 20. The bat costs one dollar more than the ball. How much is the ball?",
+     "Not 20 cents! It's ten cents. Then the bat is one dollar 10.",
+     "How many did you get? Comment your score!"
+    ]
+   },
+   "video": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261220180114/video.mp4",
+   "thumb": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261220180114/thumb.png",
+   "duration": 51.1,
+   "games": [
+    "memory",
+    "circles",
+    "crt"
+   ],
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261220180114.mp4"
   }
  },
  "used_topics": [
@@ -2052,7 +2099,7 @@
  "last_post_at": "2026-12-20T16:21:02.445713+00:00",
  "last_long_at": "2026-12-20T16:21:02.445728+00:00",
  "fb_resched_done": true,
- "iq_n": 2,
+ "iq_n": 3,
  "iq_recent": [
   [
    "crt",
@@ -2063,6 +2110,11 @@
    "matrix",
    "rotation",
    "squares"
+  ],
+  [
+   "circles",
+   "crt",
+   "memory"
   ]
  ],
  "iq_long_n": 1,
