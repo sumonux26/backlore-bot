@@ -1716,7 +1716,7 @@
    "script_model": "gemini-3.8-flash +wikipedia"
   },
   "20261220123433": {
-   "stage": "approved",
+   "stage": "done",
    "iq": true,
    "n": 1,
    "seed": 334280910,
@@ -1759,7 +1759,56 @@
     "crt",
     "scales"
    ],
-   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261220123433.mp4"
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261220123433.mp4",
+   "posted": {
+    "youtube": "fpjwZIUZygw",
+    "facebook": "1229123856347923"
+   }
+  },
+  "20261220124110": {
+   "stage": "approved",
+   "iq": true,
+   "n": 2,
+   "seed": 296096357,
+   "topic": "IQ Test #2",
+   "kind": "iq",
+   "fmt": "short",
+   "created": "2026-12-20T12:41:10.437976+00:00",
+   "voice": "am_michael",
+   "script": {
+    "title": "Most People Fail #2 🦉 IQ Test #2",
+    "description": "Professor Owl's IQ Test #2: 3 famous brain tests in under a minute - a pattern matrix, counting squares, mental rotation.\nHow many did you get? Comment your score! New test every day.\n\n#iqtest #braintest #puzzle #brainteaser #shorts",
+    "tags": [
+     "iq test",
+     "brain test",
+     "puzzle",
+     "brain teaser",
+     "riddles",
+     "optical illusion",
+     "quiz",
+     "professor owl",
+     "test your brain"
+    ],
+    "sources": [],
+    "lines": [
+     "Stop! Your brain will fail number 2. Let's test it!",
+     "Which shape fits the empty box?",
+     "D! Every row has all three shapes, and the dots go one, two, three.",
+     "How many squares can you find in this grid?",
+     "30! Not just the small ones. Count every size: 16, 9, 4, 1. Together that's 30.",
+     "Which one is the same shape, just turned?",
+     "D! The other three are flipped, like in a mirror. No turning can make a mirror image.",
+     "How many did you get? Comment your score!"
+    ]
+   },
+   "video": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261220124110/video.mp4",
+   "duration": 41.3,
+   "games": [
+    "matrix",
+    "squares",
+    "rotation"
+   ],
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261220124110.mp4"
   }
  },
  "used_topics": [
@@ -1847,6 +1896,15 @@
    "at": "2026-12-19T17:21:15.087231+00:00",
    "youtube": "My8x3ADmUzQ",
    "facebook": "1720088689648221"
+  },
+  {
+   "id": "20261220123433",
+   "topic": "IQ Test #1",
+   "kind": "iq",
+   "title": "Most People Fail #2 🦉 IQ Test #1",
+   "at": "2026-12-20T12:41:09.724839+00:00",
+   "youtube": "fpjwZIUZygw",
+   "facebook": "1229123856347923"
   }
  ],
  "paused": false,
@@ -1859,15 +1917,20 @@
   "2026-12-18T13",
   "2026-12-18T17"
  ],
- "last_post_at": "2026-12-19T17:21:15.087214+00:00",
+ "last_post_at": "2026-12-20T12:41:09.724824+00:00",
  "last_long_at": "2026-12-19T17:13:20.680446+00:00",
  "fb_resched_done": true,
- "iq_n": 1,
+ "iq_n": 2,
  "iq_recent": [
   [
    "crt",
    "memory",
    "scales"
+  ],
+  [
+   "matrix",
+   "rotation",
+   "squares"
   ]
  ]
 }
