@@ -1815,7 +1815,7 @@
    }
   },
   "20261220161052L": {
-   "stage": "approved",
+   "stage": "done",
    "iq": true,
    "long": true,
    "n": 1,
@@ -1918,7 +1918,11 @@
     "squares",
     "rotation"
    ],
-   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261220161052L.mp4"
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261220161052L.mp4",
+   "posted": {
+    "youtube": "O3JY9XVLLqE",
+    "facebook": "1646386743417834"
+   }
   }
  },
  "used_topics": [
@@ -2024,6 +2028,15 @@
    "at": "2026-12-20T12:51:46.935731+00:00",
    "youtube": "9WgNukm52wk",
    "facebook": "3361994507318660"
+  },
+  {
+   "id": "20261220161052L",
+   "topic": "Big IQ Test #1",
+   "kind": "iq",
+   "title": "The Big IQ Test: 15 Famous Brain Tests, Easy to Genius 🦉 #1",
+   "at": "2026-12-20T16:21:02.445732+00:00",
+   "youtube": "O3JY9XVLLqE",
+   "facebook": "1646386743417834"
   }
  ],
  "paused": false,
@@ -2036,8 +2049,8 @@
   "2026-12-18T13",
   "2026-12-18T17"
  ],
- "last_post_at": "2026-12-20T12:51:46.935714+00:00",
- "last_long_at": "2026-12-19T17:13:20.680446+00:00",
+ "last_post_at": "2026-12-20T16:21:02.445713+00:00",
+ "last_long_at": "2026-12-20T16:21:02.445728+00:00",
  "fb_resched_done": true,
  "iq_n": 2,
  "iq_recent": [
