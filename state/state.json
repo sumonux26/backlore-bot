@@ -1925,7 +1925,7 @@
    }
   },
   "20261220180114": {
-   "stage": "approved",
+   "stage": "done",
    "iq": true,
    "n": 3,
    "seed": 63398488,
@@ -1969,7 +1969,57 @@
     "circles",
     "crt"
    ],
-   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261220180114.mp4"
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261220180114.mp4",
+   "posted": {
+    "youtube": "SI3SnN41DMI",
+    "facebook": "1858669118729650"
+   }
+  },
+  "20261220181203": {
+   "stage": "approved",
+   "iq": true,
+   "n": 4,
+   "seed": 171404932,
+   "topic": "IQ Test #4",
+   "kind": "iq",
+   "fmt": "short",
+   "created": "2026-12-20T18:12:03.608053+00:00",
+   "voice": "am_michael",
+   "script": {
+    "title": "Only Geniuses Get All 3 🦉 IQ Test #4",
+    "description": "Professor Owl's IQ Test #4: 3 famous brain tests in under a minute - the Stroop test, a pattern matrix, mental rotation.\nHow many did you get? Comment your score! New test every day.\n\n#iqtest #braintest #puzzle #brainteaser #shorts",
+    "tags": [
+     "iq test",
+     "brain test",
+     "puzzle",
+     "brain teaser",
+     "riddles",
+     "optical illusion",
+     "quiz",
+     "professor owl",
+     "test your brain"
+    ],
+    "sources": [],
+    "lines": [
+     "Stop! Only geniuses get all three. Let's test your brain!",
+     "Say the color, not the word. Go!",
+     "Tricky! Your brain reads words faster than it sees colors. This is the Stroop test.",
+     "Which shape fits the empty box?",
+     "C! Every row has all three shapes, and the dots go one, two, three.",
+     "Which one is the same shape, just turned?",
+     "C! The other three are flipped, like in a mirror. No turning can make a mirror image.",
+     "How many did you get? Comment your score!"
+    ]
+   },
+   "video": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261220181203/video.mp4",
+   "thumb": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261220181203/thumb.png",
+   "duration": 40.2,
+   "games": [
+    "stroop",
+    "matrix",
+    "rotation"
+   ],
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261220181203.mp4"
   }
  },
  "used_topics": [
@@ -2084,6 +2134,15 @@
    "at": "2026-12-20T16:21:02.445732+00:00",
    "youtube": "O3JY9XVLLqE",
    "facebook": "1646386743417834"
+  },
+  {
+   "id": "20261220180114",
+   "topic": "IQ Test #3",
+   "kind": "iq",
+   "title": "Your Eyes Will Lie on #2 🦉 IQ Test #3",
+   "at": "2026-12-20T18:11:55.066846+00:00",
+   "youtube": "SI3SnN41DMI",
+   "facebook": "1858669118729650"
   }
  ],
  "paused": false,
@@ -2096,10 +2155,10 @@
   "2026-12-18T13",
   "2026-12-18T17"
  ],
- "last_post_at": "2026-12-20T16:21:02.445713+00:00",
+ "last_post_at": "2026-12-20T18:11:55.066829+00:00",
  "last_long_at": "2026-12-20T16:21:02.445728+00:00",
  "fb_resched_done": true,
- "iq_n": 3,
+ "iq_n": 4,
  "iq_recent": [
   [
    "crt",
@@ -2115,8 +2174,22 @@
    "circles",
    "crt",
    "memory"
+  ],
+  [
+   "matrix",
+   "rotation",
+   "stroop"
   ]
  ],
  "iq_long_n": 1,
- "last_long_day": "2026-12-20"
+ "last_long_day": "2026-12-20",
+ "thumb_todo": [
+  {
+   "vid": "SI3SnN41DMI",
+   "url": "https://github.com/sumonux26/backlore-bot/releases/download/media/th_20261220180114.jpg",
+   "at": "2026-12-20T18:11:43.126450+00:00",
+   "tries": 0,
+   "title": "Your Eyes Will Lie on #2 🦉 IQ Test #3"
+  }
+ ]
 }
