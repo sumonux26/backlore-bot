@@ -95,6 +95,36 @@ def pick_topic(st, user_topic=None):
                         'created': now().isoformat(), 'voice': iqshow.VOICE}
     log('new IQ test', n); return iid
 
+UPL = upload
+# ------------------------------------------------------------------ YouTube thumbnails: set a while after upload (a Short takes it only once YouTube has processed it)
+def queue_thumb(st, iid, vid, thumb, title=''):
+    if not (vid and thumb and os.path.exists(thumb)): return
+    jpg = os.path.splitext(thumb)[0] + '_yt.jpg'
+    try:
+        __import__('subprocess').run(['ffmpeg', '-v', 'error', '-y', '-i', thumb, '-q:v', '2', jpg], check=True)
+        url = UPL.public_url(jpg, f'th_{iid}.jpg')
+    except Exception as e: log('thumbnail store failed:', str(e)[:200]); return
+    st.setdefault('thumb_todo', []).append({'vid': vid, 'url': url, 'at': now().isoformat(), 'tries': 0, 'title': title[:60]})
+
+def do_thumbs(st):
+    if not st.get('thumb_todo') or not UPL.yt_enabled(): return
+    left = []
+    for t in st['thumb_todo']:
+        if (now() - dt.datetime.fromisoformat(t['at'])).total_seconds() < 15 * 60: left.append(t); continue
+        err = ''
+        try:
+            r = UPL.requests.get(t['url'], timeout=60)
+            if r.status_code != 200: err = f'thumbnail file {r.status_code}'
+            else:
+                os.makedirs(WORK, exist_ok=True); p = os.path.join(WORK, f"th_{t['vid']}.jpg"); open(p, 'wb').write(r.content)
+                err = UPL.yt_set_thumb(t['vid'], p)
+        except Exception as e: err = str(e)[:300]
+        if not err: log('thumbnail set', t['vid']); continue
+        t['tries'] += 1; t['err'] = err; t['at'] = now().isoformat(); log('thumbnail failed', t['vid'], err)
+        if t['tries'] >= 5: say(st, f"⚠️ YouTube thumbnail not set: {t.get('title', '')}\n{err[:300]}"); continue
+        left.append(t)
+    st['thumb_todo'] = left
+
 def want_long_iq(st):
     """the weekly long IQ test: one on the configured Bangladesh weekday (6 = Sunday)"""
     wd = CFG.get('long_weekday')
@@ -178,7 +208,7 @@ def make_iq(st, iid):
     st['iq_recent'] = (st.get('iq_recent', []) + [ep['mix']])[-12:]
     out = os.path.join(d, 'video.mp4')
     it.update(script={'title': ep['title'], 'description': ep['description'], 'tags': ep['tags'], 'sources': [], 'lines': ep['lines']},
-              stage='approved' if DRAFT else 'preview', video=out, duration=round(ep['seconds'], 1), games=[g['type'] for g in ep['games']])
+              stage='approved' if DRAFT else 'preview', video=out, thumb=os.path.join(d, 'thumb.png'), duration=round(ep['seconds'], 1), games=[g['type'] for g in ep['games']])
     try: it['video_url'] = upload.public_url(out, f'bl_{iid}.mp4')
     except Exception as e: log('could not store video:', str(e)[:200])
     if not DRAFT:
@@ -223,7 +253,7 @@ def publish(st, iid):
     title = sc['title'] if it['fmt'] == 'long' or '#shorts' in sc['title'].lower() else (sc['title'][:88] + ' #shorts')
     desc = sc['description'] + ('\n\nSources:\n' + '\n'.join(sc['sources'][:5]) if sc.get('sources') else '')
     if upload.yt_enabled() and 'youtube' not in res:
-        try: res['youtube'] = upload.yt_upload(path, title, desc, sc['tags'], thumb=it.get('thumb'), privacy='private' if DRAFT else 'public'); log('youtube', res['youtube'])
+        try: res['youtube'] = upload.yt_upload(path, title, desc, sc['tags'], privacy='private' if DRAFT else 'public'); log('youtube', res['youtube']); queue_thumb(st, iid, res['youtube'], it.get('thumb'), sc['title'])
         except Exception as e: log('youtube failed:', str(e)[:300])
     if not url:
         try: url = upload.public_url(path, f'bl_{iid}.mp4')
@@ -330,6 +360,7 @@ def main():
             if v['stage'] == 'publish': v['stage'] = 'approved'
             if v['stage'] in ('choose', 'script'): v['stage'] = 'dropped' if v['stage'] == 'choose' else 'make'
         st.pop('current', None)
+        if not st['paused']: do_thumbs(st); save(st)
         if not st['paused'] and DRAFT:
             fb_resched_drafts(st); save(st)
             for iid in open_items(st, ('preview', 'approved'))[:1]: publish(st, iid); save(st)

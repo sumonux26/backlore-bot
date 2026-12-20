@@ -159,3 +159,11 @@ def ig_reel(path, caption, url=None):
     p = requests.post(f'{GRAPH}/{uid}/media_publish', data={'access_token': tok, 'creation_id': cid}, timeout=120)
     if p.status_code != 200: raise RuntimeError(f'IG publish {p.status_code}: ' + p.text[:300])
     return p.json()['id']
+
+def yt_set_thumb(video_id, path):
+    """'' when YouTube took the picture, else the reason (a channel needs a verified phone number for custom thumbnails)"""
+    tok = yt_token()
+    with open(path, 'rb') as f:
+        r = requests.post(f'https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={video_id}',
+                          headers={'Authorization': f'Bearer {tok}', 'Content-Type': 'image/jpeg'}, data=f, timeout=120)
+    return '' if r.status_code == 200 else f'{r.status_code}: ' + r.text[:300]

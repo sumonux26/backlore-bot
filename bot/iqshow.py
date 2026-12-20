@@ -230,7 +230,15 @@ def make(work_dir, n, seed, recent=()):
     else: ep = new_episode(n, seed, recent); json.dump(ep, open(ep_path, 'w'), indent=1, ensure_ascii=False)
     vo = os.path.join(work_dir, 'vo'); synth(ep, vo)
     ep['seconds'] = render(ep_path, vo, os.path.join(work_dir, 'video.mp4'))
+    try: thumbnail(ep_path, vo, os.path.join(work_dir, 'thumb.png'))
+    except Exception as e: print('thumbnail failed:', str(e)[:200], flush=True)
     return ep
+
+def thumbnail(ep_path, vo_dir, out):
+    """the Short's cover: the hook screen (STOP! + the hook line + the shocked owl), without captions"""
+    show = Show(json.load(open(ep_path)), vo_dir); tt = 2.7
+    surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); c = cairo.Context(surf)
+    background(c, tt, show.pal[0], rays=True); show.hook(c, tt); surf.write_to_png(out)
 
 def stills(ep_path, vo_dir, times, prefix):
     show = Show(json.load(open(ep_path)), vo_dir)

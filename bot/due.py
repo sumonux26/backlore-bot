@@ -37,6 +37,7 @@ if not st.get('paused') and st.get('tg_chat'):
         if slot and slot not in st.get('slots_done', []) and any(s in ('approved', 'publish') for s in stages): work, why = True, 'post time'
         if sum(s in ('need_script', 'make', 'script', 'choose', 'preview', 'approved', 'publish') for s in stages) < cfg.get('queue', 2):
             work, why = True, 'queue needs a new video'
+if not st.get('paused') and any((now - dt.datetime.fromisoformat(t['at'])).total_seconds() > 15 * 60 for t in st.get('thumb_todo', [])): work, why = True, 'youtube thumbnail'
 if os.environ.get('FORCE') == 'true': work, why = True, 'forced'
 print('reason:', why or 'nothing to do')
 with open(os.environ.get('GITHUB_OUTPUT', '/dev/null'), 'a') as f: f.write(f"work={'yes' if work else 'no'}\n")
