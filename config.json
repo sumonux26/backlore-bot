@@ -1,1 +1,1 @@
-{"slots_utc": [13, 17], "slot_hours": 4, "queue": 2, "tech_share": 0.22, "long_every_days": 0, "long_after_shorts": 4, "voices": ["am_michael"], "per_day": 2}
+{"slots_utc": [13, 17], "slot_hours": 4, "queue": 2, "tech_share": 0.22, "long_every_days": 0, "long_after_shorts": 4, "voices": ["am_michael"], "per_day": 2, "long_weekday": 6}
