@@ -2026,7 +2026,7 @@
    }
   },
   "20261221180113": {
-   "stage": "approved",
+   "stage": "done",
    "iq": true,
    "n": 5,
    "seed": 395193777,
@@ -2070,7 +2070,59 @@
     "circles",
     "matrix"
    ],
-   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261221180113.mp4"
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261221180113.mp4",
+   "posted": {
+    "youtube": "UNwwCtLIjDQ",
+    "facebook": "2281875982358432"
+   }
+  },
+  "20261221181124": {
+   "stage": "approved",
+   "iq": true,
+   "n": 6,
+   "seed": 788170828,
+   "topic": "IQ Test #6",
+   "kind": "iq",
+   "fmt": "short",
+   "created": "2026-12-21T18:11:24.005549+00:00",
+   "voice": "am_michael",
+   "thumb_look": "hook",
+   "script": {
+    "title": "Most People Fail #2 🦉 IQ Test #6",
+    "description": "Professor Owl's IQ Test #6: 3 famous brain tests in under a minute - a memory test, counting squares, balance scales.\nHow many did you get? Comment your score! New test every day.\n\n#iqtest #braintest #puzzle #brainteaser #shorts",
+    "tags": [
+     "iq test",
+     "brain test",
+     "puzzle",
+     "brain teaser",
+     "riddles",
+     "optical illusion",
+     "quiz",
+     "professor owl",
+     "test your brain"
+    ],
+    "sources": [],
+    "lines": [
+     "Stop! Your brain will fail number 2. Let's test it!",
+     "Remember these numbers!",
+     "What was the third number?",
+     "7! Most people can hold only about seven numbers at once.",
+     "How many squares can you find in this grid?",
+     "30! Not just the small ones. Count every size: 16, 9, 4, 1. Together that's 30.",
+     "Look at the two scales. How many circles balance one triangle?",
+     "3! One square is 2 circles. Add 1 more, and you get 3.",
+     "How many did you get? Comment your score!"
+    ]
+   },
+   "video": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261221181124/video.mp4",
+   "thumb": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261221181124/thumb.png",
+   "duration": 45.0,
+   "games": [
+    "memory",
+    "squares",
+    "scales"
+   ],
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261221181124.mp4"
   }
  },
  "used_topics": [
@@ -2203,6 +2255,15 @@
    "at": "2026-12-20T18:21:49.608504+00:00",
    "youtube": "svckcGimp3s",
    "facebook": "1477303654580052"
+  },
+  {
+   "id": "20261221180113",
+   "topic": "IQ Test #5",
+   "kind": "iq",
+   "title": "Your Eyes Will Lie on #2 🦉 IQ Test #5",
+   "at": "2026-12-21T18:11:23.219081+00:00",
+   "youtube": "UNwwCtLIjDQ",
+   "facebook": "2281875982358432"
   }
  ],
  "paused": false,
@@ -2215,10 +2276,10 @@
   "2026-12-18T13",
   "2026-12-18T17"
  ],
- "last_post_at": "2026-12-20T18:21:49.608488+00:00",
+ "last_post_at": "2026-12-21T18:11:23.219058+00:00",
  "last_long_at": "2026-12-20T16:21:02.445728+00:00",
  "fb_resched_done": true,
- "iq_n": 5,
+ "iq_n": 6,
  "iq_recent": [
   [
    "crt",
@@ -2244,9 +2305,22 @@
    "circles",
    "clock",
    "matrix"
+  ],
+  [
+   "memory",
+   "scales",
+   "squares"
   ]
  ],
  "iq_long_n": 1,
  "last_long_day": "2026-12-20",
- "thumb_todo": []
+ "thumb_todo": [
+  {
+   "vid": "UNwwCtLIjDQ",
+   "url": "https://github.com/sumonux26/backlore-bot/releases/download/media/th_20261221180113.jpg",
+   "at": "2026-12-21T18:11:11.736403+00:00",
+   "tries": 0,
+   "title": "Your Eyes Will Lie on #2 🦉 IQ Test #5"
+  }
+ ]
 }
