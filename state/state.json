@@ -2128,8 +2128,8 @@
     "facebook": "1380389567432786"
    }
   },
-  "20261222182432": {
-   "stage": "approved",
+  "20261222181104": {
+   "stage": "done",
    "iq": true,
    "n": 7,
    "seed": 777716775,
@@ -2173,7 +2173,58 @@
     "crt",
     "rotation"
    ],
-   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261222182432.mp4"
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261222181104.mp4",
+   "posted": {
+    "youtube": "N91Fx55IvUQ",
+    "facebook": "1611304637573434"
+   }
+  },
+  "20261222182616": {
+   "stage": "approved",
+   "iq": true,
+   "n": 8,
+   "seed": 292027059,
+   "topic": "IQ Test #8",
+   "kind": "iq",
+   "fmt": "short",
+   "created": "2026-12-22T18:26:16.220871+00:00",
+   "voice": "am_michael",
+   "thumb_look": "trio",
+   "script": {
+    "title": "Most People Fail #2 🦉 IQ Test #8",
+    "description": "Professor Owl's IQ Test #8: 3 famous brain tests in under a minute - a clock puzzle, a famous trick question, a pattern matrix.\nHow many did you get? Comment your score! New test every day.\n\n#iqtest #braintest #puzzle #brainteaser #shorts",
+    "tags": [
+     "iq test",
+     "brain test",
+     "puzzle",
+     "brain teaser",
+     "riddles",
+     "optical illusion",
+     "quiz",
+     "professor owl",
+     "test your brain"
+    ],
+    "sources": [],
+    "lines": [
+     "Stop! Your brain will fail number 2. Let's test it!",
+     "It is three 30 now. What time will it be in 2 hours and 45 minutes?",
+     "six 15! Add the hours first, then the minutes.",
+     "Lily pads on a lake double every day. On day 40 they cover the whole lake. On which day did they cover half of it?",
+     "Not day 20! It's day 39. They double every day, so one day before the lake is full, it's half full.",
+     "Which shape fits the empty box?",
+     "D! Every row has all three shapes, and the dots go one, two, three.",
+     "How many did you get? Comment your score!"
+    ]
+   },
+   "video": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261222182616/video.mp4",
+   "thumb": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261222182616/thumb.png",
+   "duration": 47.7,
+   "games": [
+    "clock",
+    "crt",
+    "matrix"
+   ],
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261222182616.mp4"
   }
  },
  "used_topics": [
@@ -2324,6 +2375,15 @@
    "at": "2026-12-21T18:22:05.519161+00:00",
    "youtube": "xptDP-uthkA",
    "facebook": "1380389567432786"
+  },
+  {
+   "id": "20261222181104",
+   "topic": "IQ Test #7",
+   "kind": "iq",
+   "title": "Most People Fail #2 🦉 IQ Test #7",
+   "at": "2026-12-22T18:26:15.553653+00:00",
+   "youtube": "N91Fx55IvUQ",
+   "facebook": "1611304637573434"
   }
  ],
  "paused": false,
@@ -2336,10 +2396,10 @@
   "2026-12-18T13",
   "2026-12-18T17"
  ],
- "last_post_at": "2026-12-21T18:22:05.519144+00:00",
+ "last_post_at": "2026-12-22T18:26:15.553639+00:00",
  "last_long_at": "2026-12-20T16:21:02.445728+00:00",
  "fb_resched_done": true,
- "iq_n": 7,
+ "iq_n": 8,
  "iq_recent": [
   [
    "crt",
@@ -2375,9 +2435,22 @@
    "crt",
    "rotation",
    "scales"
+  ],
+  [
+   "clock",
+   "crt",
+   "matrix"
   ]
  ],
  "iq_long_n": 1,
  "last_long_day": "2026-12-20",
- "thumb_todo": []
+ "thumb_todo": [
+  {
+   "vid": "N91Fx55IvUQ",
+   "url": "https://github.com/sumonux26/backlore-bot/releases/download/media/th_20261222181104.jpg",
+   "at": "2026-12-22T18:26:03.099035+00:00",
+   "tries": 0,
+   "title": "Most People Fail #2 🦉 IQ Test #7"
+  }
+ ]
 }
