@@ -2457,20 +2457,5 @@
  ],
  "iq_long_n": 1,
  "last_long_day": "2026-12-20",
- "thumb_todo": [
-  {
-   "vid": "N91Fx55IvUQ",
-   "url": "https://github.com/sumonux26/backlore-bot/releases/download/media/th_20261222181104.jpg",
-   "at": "2026-12-22T18:26:03.099035+00:00",
-   "tries": 0,
-   "title": "Most People Fail #2 🦉 IQ Test #7"
-  },
-  {
-   "vid": "wvGxlWNob84",
-   "url": "https://github.com/sumonux26/backlore-bot/releases/download/media/th_20261222182616.jpg",
-   "at": "2026-12-22T18:31:04.998229+00:00",
-   "tries": 0,
-   "title": "Most People Fail #2 🦉 IQ Test #8"
-  }
- ]
+ "thumb_todo": []
 }
