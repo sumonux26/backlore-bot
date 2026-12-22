@@ -2127,6 +2127,53 @@
     "youtube": "xptDP-uthkA",
     "facebook": "1380389567432786"
    }
+  },
+  "20261222181104": {
+   "stage": "approved",
+   "iq": true,
+   "n": 7,
+   "seed": 740861127,
+   "topic": "IQ Test #7",
+   "kind": "iq",
+   "fmt": "short",
+   "created": "2026-12-22T18:11:04.392672+00:00",
+   "voice": "am_michael",
+   "thumb_look": "peek",
+   "script": {
+    "title": "Most People Fail #2 🦉 IQ Test #7",
+    "description": "Professor Owl's IQ Test #7: 3 famous brain tests in under a minute - balance scales, a famous trick question, a pattern matrix.\nHow many did you get? Comment your score! New test every day.\n\n#iqtest #braintest #puzzle #brainteaser #shorts",
+    "tags": [
+     "iq test",
+     "brain test",
+     "puzzle",
+     "brain teaser",
+     "riddles",
+     "optical illusion",
+     "quiz",
+     "professor owl",
+     "test your brain"
+    ],
+    "sources": [],
+    "lines": [
+     "Stop! Your brain will fail number 2. Let's test it!",
+     "Look at the two scales. How many circles balance one triangle?",
+     "5! One square is 3 circles. Add 2 more, and you get 5.",
+     "A bat and a ball cost one dollar 30. The bat costs one dollar more than the ball. How much is the ball?",
+     "Not 30 cents! It's 15 cents. Then the bat is one dollar 15.",
+     "Which shape fits the empty box?",
+     "A! Every row has all three shapes, and the dots go one, two, three.",
+     "How many did you get? Comment your score!"
+    ]
+   },
+   "video": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261222181104/video.mp4",
+   "thumb": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261222181104/thumb.png",
+   "duration": 44.5,
+   "games": [
+    "scales",
+    "crt",
+    "matrix"
+   ],
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261222181104.mp4"
   }
  },
  "used_topics": [
@@ -2292,7 +2339,7 @@
  "last_post_at": "2026-12-21T18:22:05.519144+00:00",
  "last_long_at": "2026-12-20T16:21:02.445728+00:00",
  "fb_resched_done": true,
- "iq_n": 6,
+ "iq_n": 7,
  "iq_recent": [
   [
    "crt",
@@ -2323,6 +2370,11 @@
    "memory",
    "scales",
    "squares"
+  ],
+  [
+   "crt",
+   "matrix",
+   "scales"
   ]
  ],
  "iq_long_n": 1,
