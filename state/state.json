@@ -2229,6 +2229,53 @@
     "youtube": "wvGxlWNob84",
     "facebook": "29895285616774064"
    }
+  },
+  "20261223180125": {
+   "stage": "approved",
+   "iq": true,
+   "n": 9,
+   "seed": 656357667,
+   "topic": "IQ Test #9",
+   "kind": "iq",
+   "fmt": "short",
+   "created": "2026-12-23T18:01:25.447895+00:00",
+   "voice": "am_michael",
+   "thumb_look": "hook",
+   "script": {
+    "title": "Your Eyes Will Lie on #2 🦉 IQ Test #9",
+    "description": "Professor Owl's IQ Test #9: 3 famous brain tests in under a minute - a pattern matrix, the Muller-Lyer illusion, a famous trick question.\nHow many did you get? Comment your score! New test every day.\n\n#iqtest #braintest #puzzle #brainteaser #shorts",
+    "tags": [
+     "iq test",
+     "brain test",
+     "puzzle",
+     "brain teaser",
+     "riddles",
+     "optical illusion",
+     "quiz",
+     "professor owl",
+     "test your brain"
+    ],
+    "sources": [],
+    "lines": [
+     "Stop! Your eyes will lie to you on number 2. Let's test your brain!",
+     "Which shape fits the empty box?",
+     "D! Every row has all three shapes, and the dots go one, two, three.",
+     "Which line is longer? The top one, or the bottom one?",
+     "They are the same length! The arrow ends trick your brain. This is the Muller-Lyer illusion, from eighteen eighty nine.",
+     "A bat and a ball cost one dollar 10. The bat costs one dollar more than the ball. How much is the ball?",
+     "Not ten cents! It's five cents. Then the bat is one dollar oh five.",
+     "How many did you get? Comment your score!"
+    ]
+   },
+   "video": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261223180125/video.mp4",
+   "thumb": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261223180125/thumb.png",
+   "duration": 48.4,
+   "games": [
+    "matrix",
+    "lines",
+    "crt"
+   ],
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261223180125.mp4"
   }
  },
  "used_topics": [
@@ -2412,7 +2459,7 @@
  "last_post_at": "2026-12-22T18:31:15.787991+00:00",
  "last_long_at": "2026-12-20T16:21:02.445728+00:00",
  "fb_resched_done": true,
- "iq_n": 8,
+ "iq_n": 9,
  "iq_recent": [
   [
    "crt",
@@ -2452,6 +2499,11 @@
   [
    "clock",
    "crt",
+   "matrix"
+  ],
+  [
+   "crt",
+   "lines",
    "matrix"
   ]
  ],
