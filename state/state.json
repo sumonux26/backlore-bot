@@ -2385,7 +2385,7 @@
    }
   },
   "20261224182125": {
-   "stage": "approved",
+   "stage": "done",
    "iq": true,
    "n": 12,
    "seed": 758715781,
@@ -2430,7 +2430,11 @@
     "memory",
     "matrix"
    ],
-   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261224182125.mp4"
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261224182125.mp4",
+   "posted": {
+    "youtube": "WvjVzhDVfno",
+    "facebook": "1713050153943192"
+   }
   }
  },
  "used_topics": [
@@ -2626,6 +2630,15 @@
    "at": "2026-12-24T18:21:24.234771+00:00",
    "youtube": "urjRO0-kews",
    "facebook": "1517219127035503"
+  },
+  {
+   "id": "20261224182125",
+   "topic": "IQ Test #12",
+   "kind": "iq",
+   "title": "Only Geniuses Get All 3 🦉 IQ Test #12",
+   "at": "2026-12-24T18:31:30.313467+00:00",
+   "youtube": "WvjVzhDVfno",
+   "facebook": "1713050153943192"
   }
  ],
  "paused": false,
@@ -2638,7 +2651,7 @@
   "2026-12-18T13",
   "2026-12-18T17"
  ],
- "last_post_at": "2026-12-24T18:21:24.234755+00:00",
+ "last_post_at": "2026-12-24T18:31:30.313449+00:00",
  "last_long_at": "2026-12-20T16:21:02.445728+00:00",
  "fb_resched_done": true,
  "iq_n": 12,
@@ -2713,6 +2726,13 @@
    "at": "2026-12-24T18:21:14.184425+00:00",
    "tries": 0,
    "title": "Most People Fail #2 🦉 IQ Test #11"
+  },
+  {
+   "vid": "WvjVzhDVfno",
+   "url": "https://github.com/sumonux26/backlore-bot/releases/download/media/th_20261224182125.jpg",
+   "at": "2026-12-24T18:31:18.899196+00:00",
+   "tries": 0,
+   "title": "Only Geniuses Get All 3 🦉 IQ Test #12"
   }
  ]
 }
