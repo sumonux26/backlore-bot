@@ -2334,7 +2334,7 @@
    }
   },
   "20261224180107": {
-   "stage": "approved",
+   "stage": "done",
    "iq": true,
    "n": 11,
    "seed": 636112372,
@@ -2378,7 +2378,59 @@
     "crt",
     "scales"
    ],
-   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261224180107.mp4"
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261224180107.mp4",
+   "posted": {
+    "youtube": "urjRO0-kews",
+    "facebook": "1517219127035503"
+   }
+  },
+  "20261224182125": {
+   "stage": "approved",
+   "iq": true,
+   "n": 12,
+   "seed": 758715781,
+   "topic": "IQ Test #12",
+   "kind": "iq",
+   "fmt": "short",
+   "created": "2026-12-24T18:21:25.073486+00:00",
+   "voice": "am_michael",
+   "thumb_look": "hook",
+   "script": {
+    "title": "Only Geniuses Get All 3 🦉 IQ Test #12",
+    "description": "Professor Owl's IQ Test #12: 3 famous brain tests in under a minute - a clock puzzle, a memory test, a pattern matrix.\nHow many did you get? Comment your score! New test every day.\n\n#iqtest #braintest #puzzle #brainteaser #shorts",
+    "tags": [
+     "iq test",
+     "brain test",
+     "puzzle",
+     "brain teaser",
+     "riddles",
+     "optical illusion",
+     "quiz",
+     "professor owl",
+     "test your brain"
+    ],
+    "sources": [],
+    "lines": [
+     "Stop! Only geniuses get all three. Let's test your brain!",
+     "It is one 45 now. What time will it be in 2 hours and 15 minutes?",
+     "four o'clock! Add the hours first, then the minutes.",
+     "Remember these numbers!",
+     "What was the fifth number?",
+     "5! Most people can hold only about seven numbers at once.",
+     "Which shape fits the empty box?",
+     "C! Every row has all three shapes, and the dots go one, two, three.",
+     "How many did you get? Comment your score!"
+    ]
+   },
+   "video": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261224182125/video.mp4",
+   "thumb": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261224182125/thumb.png",
+   "duration": 43.2,
+   "games": [
+    "clock",
+    "memory",
+    "matrix"
+   ],
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261224182125.mp4"
   }
  },
  "used_topics": [
@@ -2565,6 +2617,15 @@
    "at": "2026-12-23T18:21:32.214808+00:00",
    "youtube": "ZU_c7CUWxLU",
    "facebook": "1205389042008110"
+  },
+  {
+   "id": "20261224180107",
+   "topic": "IQ Test #11",
+   "kind": "iq",
+   "title": "Most People Fail #2 🦉 IQ Test #11",
+   "at": "2026-12-24T18:21:24.234771+00:00",
+   "youtube": "urjRO0-kews",
+   "facebook": "1517219127035503"
   }
  ],
  "paused": false,
@@ -2577,10 +2638,10 @@
   "2026-12-18T13",
   "2026-12-18T17"
  ],
- "last_post_at": "2026-12-23T18:21:32.214794+00:00",
+ "last_post_at": "2026-12-24T18:21:24.234755+00:00",
  "last_long_at": "2026-12-20T16:21:02.445728+00:00",
  "fb_resched_done": true,
- "iq_n": 11,
+ "iq_n": 12,
  "iq_recent": [
   [
    "crt",
@@ -2636,9 +2697,22 @@
    "crt",
    "scales",
    "sequence"
+  ],
+  [
+   "clock",
+   "matrix",
+   "memory"
   ]
  ],
  "iq_long_n": 1,
  "last_long_day": "2026-12-20",
- "thumb_todo": []
+ "thumb_todo": [
+  {
+   "vid": "urjRO0-kews",
+   "url": "https://github.com/sumonux26/backlore-bot/releases/download/media/th_20261224180107.jpg",
+   "at": "2026-12-24T18:21:14.184425+00:00",
+   "tries": 0,
+   "title": "Most People Fail #2 🦉 IQ Test #11"
+  }
+ ]
 }
