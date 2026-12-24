@@ -2332,6 +2332,53 @@
     "youtube": "ZU_c7CUWxLU",
     "facebook": "1205389042008110"
    }
+  },
+  "20261224180107": {
+   "stage": "approved",
+   "iq": true,
+   "n": 11,
+   "seed": 636112372,
+   "topic": "IQ Test #11",
+   "kind": "iq",
+   "fmt": "short",
+   "created": "2026-12-24T18:01:07.745792+00:00",
+   "voice": "am_michael",
+   "thumb_look": "trio",
+   "script": {
+    "title": "Most People Fail #2 🦉 IQ Test #11",
+    "description": "Professor Owl's IQ Test #11: 3 famous brain tests in under a minute - a number sequence, a famous trick question, balance scales.\nHow many did you get? Comment your score! New test every day.\n\n#iqtest #braintest #puzzle #brainteaser #shorts",
+    "tags": [
+     "iq test",
+     "brain test",
+     "puzzle",
+     "brain teaser",
+     "riddles",
+     "optical illusion",
+     "quiz",
+     "professor owl",
+     "test your brain"
+    ],
+    "sources": [],
+    "lines": [
+     "Stop! Your brain will fail number 2. Let's test it!",
+     "What comes next in this sequence?",
+     "64! Each number doubles.",
+     "Lily pads on a lake double every day. On day 48 they cover the whole lake. On which day did they cover half of it?",
+     "Not day 24! It's day 47. They double every day, so one day before the lake is full, it's half full.",
+     "Look at the two scales. How many circles balance one triangle?",
+     "4! One square is 3 circles. Add 1 more, and you get 4.",
+     "How many did you get? Comment your score!"
+    ]
+   },
+   "video": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261224180107/video.mp4",
+   "thumb": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261224180107/thumb.png",
+   "duration": 45.2,
+   "games": [
+    "sequence",
+    "crt",
+    "scales"
+   ],
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261224180107.mp4"
   }
  },
  "used_topics": [
@@ -2533,7 +2580,7 @@
  "last_post_at": "2026-12-23T18:21:32.214794+00:00",
  "last_long_at": "2026-12-20T16:21:02.445728+00:00",
  "fb_resched_done": true,
- "iq_n": 10,
+ "iq_n": 11,
  "iq_recent": [
   [
    "crt",
@@ -2584,6 +2631,11 @@
    "memory",
    "sequence",
    "squares"
+  ],
+  [
+   "crt",
+   "scales",
+   "sequence"
   ]
  ],
  "iq_long_n": 1,
