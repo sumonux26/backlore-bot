@@ -2435,6 +2435,53 @@
     "youtube": "WvjVzhDVfno",
     "facebook": "1713050153943192"
    }
+  },
+  "20261225180057": {
+   "stage": "approved",
+   "iq": true,
+   "n": 13,
+   "seed": 205008964,
+   "topic": "IQ Test #13",
+   "kind": "iq",
+   "fmt": "short",
+   "created": "2026-12-25T18:00:57.234197+00:00",
+   "voice": "am_michael",
+   "thumb_look": "peek",
+   "script": {
+    "title": "Most People Fail #2 🦉 IQ Test #13",
+    "description": "Professor Owl's IQ Test #13: 3 famous brain tests in under a minute - balance scales, counting squares, mental rotation.\nHow many did you get? Comment your score! New test every day.\n\n#iqtest #braintest #puzzle #brainteaser #shorts",
+    "tags": [
+     "iq test",
+     "brain test",
+     "puzzle",
+     "brain teaser",
+     "riddles",
+     "optical illusion",
+     "quiz",
+     "professor owl",
+     "test your brain"
+    ],
+    "sources": [],
+    "lines": [
+     "Stop! Your brain will fail number 2. Let's test it!",
+     "Look at the two scales. How many circles balance one triangle?",
+     "3! One square is 2 circles. Add 1 more, and you get 3.",
+     "How many squares can you find in this grid?",
+     "14! Not just the small ones. Count every size: 9, 4, 1. Together that's 14.",
+     "Which one is the same shape, just turned?",
+     "C! The other three are flipped, like in a mirror. No turning can make a mirror image.",
+     "How many did you get? Comment your score!"
+    ]
+   },
+   "video": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261225180057/video.mp4",
+   "thumb": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261225180057/thumb.png",
+   "duration": 42.7,
+   "games": [
+    "scales",
+    "squares",
+    "rotation"
+   ],
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261225180057.mp4"
   }
  },
  "used_topics": [
@@ -2654,13 +2701,8 @@
  "last_post_at": "2026-12-24T18:31:30.313449+00:00",
  "last_long_at": "2026-12-20T16:21:02.445728+00:00",
  "fb_resched_done": true,
- "iq_n": 12,
+ "iq_n": 13,
  "iq_recent": [
-  [
-   "crt",
-   "memory",
-   "scales"
-  ],
   [
    "matrix",
    "rotation",
@@ -2715,6 +2757,11 @@
    "clock",
    "matrix",
    "memory"
+  ],
+  [
+   "rotation",
+   "scales",
+   "squares"
   ]
  ],
  "iq_long_n": 1,
