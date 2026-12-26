@@ -2591,7 +2591,7 @@
    }
   },
   "20261226180834L": {
-   "stage": "approved",
+   "stage": "done",
    "iq": true,
    "long": true,
    "n": 2,
@@ -2695,7 +2695,11 @@
     "squares",
     "crt"
    ],
-   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261226180114L.mp4"
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261226180114L.mp4",
+   "posted": {
+    "youtube": "5AuAzRkYlrg",
+    "facebook": "1704304474682536"
+   }
   },
   "20261226181823": {
    "stage": "approved",
@@ -2974,6 +2978,15 @@
    "at": "2026-12-26T18:18:23.264315+00:00",
    "youtube": "OGJ47_I8NvA",
    "facebook": "1817516029331620"
+  },
+  {
+   "id": "20261226180834L",
+   "topic": "Big IQ Test #2",
+   "kind": "iq",
+   "title": "The Big IQ Test: 15 Famous Brain Tests, Easy to Genius 🦉 #2",
+   "at": "2026-12-26T18:24:26.027623+00:00",
+   "youtube": "5AuAzRkYlrg",
+   "facebook": "1704304474682536"
   }
  ],
  "paused": false,
@@ -2986,8 +2999,8 @@
   "2026-12-18T13",
   "2026-12-18T17"
  ],
- "last_post_at": "2026-12-26T18:18:23.264295+00:00",
- "last_long_at": "2026-12-20T16:21:02.445728+00:00",
+ "last_post_at": "2026-12-26T18:24:26.027603+00:00",
+ "last_long_at": "2026-12-26T18:24:26.027618+00:00",
  "fb_resched_done": true,
  "iq_n": 16,
  "iq_recent": [
@@ -3061,6 +3074,13 @@
    "at": "2026-12-26T18:18:10.885714+00:00",
    "tries": 0,
    "title": "Most People Fail #2 🦉 IQ Test #15"
+  },
+  {
+   "vid": "5AuAzRkYlrg",
+   "url": "https://github.com/sumonux26/backlore-bot/releases/download/media/th_20261226180834L.jpg",
+   "at": "2026-12-26T18:24:17.232006+00:00",
+   "tries": 0,
+   "title": "The Big IQ Test: 15 Famous Brain Tests, Easy to Genius 🦉 #2"
   }
  ]
 }
