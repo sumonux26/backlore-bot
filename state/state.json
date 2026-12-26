@@ -2538,8 +2538,8 @@
     "facebook": "3295362363998139"
    }
   },
-  "20261226180834": {
-   "stage": "approved",
+  "20261226180114": {
+   "stage": "done",
    "iq": true,
    "n": 15,
    "seed": 215120,
@@ -2584,7 +2584,11 @@
     "squares",
     "matrix"
    ],
-   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261226180834.mp4"
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261226180114.mp4",
+   "posted": {
+    "youtube": "OGJ47_I8NvA",
+    "facebook": "1817516029331620"
+   }
   },
   "20261226180834L": {
    "stage": "approved",
@@ -2691,7 +2695,54 @@
     "squares",
     "crt"
    ],
-   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261226180834L.mp4"
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261226180114L.mp4"
+  },
+  "20261226181823": {
+   "stage": "approved",
+   "iq": true,
+   "n": 16,
+   "seed": 230618109,
+   "topic": "IQ Test #16",
+   "kind": "iq",
+   "fmt": "short",
+   "created": "2026-12-26T18:18:23.825654+00:00",
+   "voice": "am_michael",
+   "thumb_look": "peek",
+   "script": {
+    "title": "Most People Fail #2 🦉 IQ Test #16",
+    "description": "Professor Owl's IQ Test #16: 3 famous brain tests in under a minute - counting squares, a famous trick question, a pattern matrix.\nHow many did you get? Comment your score! New test every day.\n\n#iqtest #braintest #puzzle #brainteaser #shorts",
+    "tags": [
+     "iq test",
+     "brain test",
+     "puzzle",
+     "brain teaser",
+     "riddles",
+     "optical illusion",
+     "quiz",
+     "professor owl",
+     "test your brain"
+    ],
+    "sources": [],
+    "lines": [
+     "Stop! Your brain will fail number 2. Let's test it!",
+     "How many squares can you find in this grid?",
+     "14! Not just the small ones. Count every size: 9, 4, 1. Together that's 14.",
+     "Lily pads on a lake double every day. On day 48 they cover the whole lake. On which day did they cover half of it?",
+     "Not day 24! It's day 47. They double every day, so one day before the lake is full, it's half full.",
+     "Which shape fits the empty box?",
+     "C! Every row has all three shapes, and the dots go one, two, three.",
+     "How many did you get? Comment your score!"
+    ]
+   },
+   "video": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261226181823/video.mp4",
+   "thumb": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261226181823/thumb.png",
+   "duration": 48.4,
+   "games": [
+    "squares",
+    "crt",
+    "matrix"
+   ],
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261226181823.mp4"
   }
  },
  "used_topics": [
@@ -2914,6 +2965,15 @@
    "at": "2026-12-25T18:21:27.307374+00:00",
    "youtube": "x1JFDactZTU",
    "facebook": "3295362363998139"
+  },
+  {
+   "id": "20261226180114",
+   "topic": "IQ Test #15",
+   "kind": "iq",
+   "title": "Most People Fail #2 🦉 IQ Test #15",
+   "at": "2026-12-26T18:18:23.264315+00:00",
+   "youtube": "OGJ47_I8NvA",
+   "facebook": "1817516029331620"
   }
  ],
  "paused": false,
@@ -2926,16 +2986,11 @@
   "2026-12-18T13",
   "2026-12-18T17"
  ],
- "last_post_at": "2026-12-25T18:21:27.307360+00:00",
+ "last_post_at": "2026-12-26T18:18:23.264295+00:00",
  "last_long_at": "2026-12-20T16:21:02.445728+00:00",
  "fb_resched_done": true,
- "iq_n": 15,
+ "iq_n": 16,
  "iq_recent": [
-  [
-   "matrix",
-   "rotation",
-   "stroop"
-  ],
   [
    "circles",
    "clock",
@@ -2990,9 +3045,22 @@
    "matrix",
    "memory",
    "squares"
+  ],
+  [
+   "crt",
+   "matrix",
+   "squares"
   ]
  ],
  "iq_long_n": 2,
  "last_long_day": "2026-12-27",
- "thumb_todo": []
+ "thumb_todo": [
+  {
+   "vid": "OGJ47_I8NvA",
+   "url": "https://github.com/sumonux26/backlore-bot/releases/download/media/th_20261226180114.jpg",
+   "at": "2026-12-26T18:18:10.885714+00:00",
+   "tries": 0,
+   "title": "Most People Fail #2 🦉 IQ Test #15"
+  }
+ ]
 }
