@@ -2702,7 +2702,7 @@
    }
   },
   "20261226181823": {
-   "stage": "approved",
+   "stage": "done",
    "iq": true,
    "n": 16,
    "seed": 230618109,
@@ -2746,7 +2746,11 @@
     "crt",
     "matrix"
    ],
-   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261226181823.mp4"
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261226181823.mp4",
+   "posted": {
+    "youtube": "853Wuri3ZGU",
+    "facebook": "1162704733032793"
+   }
   }
  },
  "used_topics": [
@@ -2987,6 +2991,15 @@
    "at": "2026-12-26T18:24:26.027623+00:00",
    "youtube": "5AuAzRkYlrg",
    "facebook": "1704304474682536"
+  },
+  {
+   "id": "20261226181823",
+   "topic": "IQ Test #16",
+   "kind": "iq",
+   "title": "Most People Fail #2 🦉 IQ Test #16",
+   "at": "2026-12-26T18:31:21.068039+00:00",
+   "youtube": "853Wuri3ZGU",
+   "facebook": "1162704733032793"
   }
  ],
  "paused": false,
@@ -2999,7 +3012,7 @@
   "2026-12-18T13",
   "2026-12-18T17"
  ],
- "last_post_at": "2026-12-26T18:24:26.027603+00:00",
+ "last_post_at": "2026-12-26T18:31:21.068024+00:00",
  "last_long_at": "2026-12-26T18:24:26.027618+00:00",
  "fb_resched_done": true,
  "iq_n": 16,
@@ -3081,6 +3094,13 @@
    "at": "2026-12-26T18:24:17.232006+00:00",
    "tries": 0,
    "title": "The Big IQ Test: 15 Famous Brain Tests, Easy to Genius 🦉 #2"
+  },
+  {
+   "vid": "853Wuri3ZGU",
+   "url": "https://github.com/sumonux26/backlore-bot/releases/download/media/th_20261226181823.jpg",
+   "at": "2026-12-26T18:31:09.795590+00:00",
+   "tries": 0,
+   "title": "Most People Fail #2 🦉 IQ Test #16"
   }
  ]
 }
