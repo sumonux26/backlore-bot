@@ -2751,6 +2751,54 @@
     "youtube": "853Wuri3ZGU",
     "facebook": "1162704733032793"
    }
+  },
+  "20261227180113": {
+   "stage": "approved",
+   "iq": true,
+   "n": 17,
+   "seed": 535261125,
+   "topic": "IQ Test #17",
+   "kind": "iq",
+   "fmt": "short",
+   "created": "2026-12-27T18:01:13.454131+00:00",
+   "voice": "am_michael",
+   "thumb_look": "trio",
+   "script": {
+    "title": "Most People Fail #2 🦉 IQ Test #17",
+    "description": "Professor Owl's IQ Test #17: 3 famous brain tests in under a minute - balance scales, a famous trick question, a memory test.\nHow many did you get? Comment your score! New test every day.\n\n#iqtest #braintest #puzzle #brainteaser #shorts",
+    "tags": [
+     "iq test",
+     "brain test",
+     "puzzle",
+     "brain teaser",
+     "riddles",
+     "optical illusion",
+     "quiz",
+     "professor owl",
+     "test your brain"
+    ],
+    "sources": [],
+    "lines": [
+     "Stop! Your brain will fail number 2. Let's test it!",
+     "Look at the two scales. How many circles balance one triangle?",
+     "3! One square is 2 circles. Add 1 more, and you get 3.",
+     "5 machines take 5 minutes to make 5 toys. How long do 100 machines take to make 100 toys?",
+     "Not 100! It's 5 minutes. Each machine makes one toy in 5 minutes, so 100 machines make 100 toys in the same time.",
+     "Remember these numbers!",
+     "What was the fifth number?",
+     "3! Most people can hold only about seven numbers at once.",
+     "How many did you get? Comment your score!"
+    ]
+   },
+   "video": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261227180113/video.mp4",
+   "thumb": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261227180113/thumb.png",
+   "duration": 53.8,
+   "games": [
+    "scales",
+    "crt",
+    "memory"
+   ],
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261227180113.mp4"
   }
  },
  "used_topics": [
@@ -3015,13 +3063,8 @@
  "last_post_at": "2026-12-26T18:31:21.068024+00:00",
  "last_long_at": "2026-12-26T18:24:26.027618+00:00",
  "fb_resched_done": true,
- "iq_n": 16,
+ "iq_n": 17,
  "iq_recent": [
-  [
-   "circles",
-   "clock",
-   "matrix"
-  ],
   [
    "memory",
    "scales",
@@ -3076,6 +3119,11 @@
    "crt",
    "matrix",
    "squares"
+  ],
+  [
+   "crt",
+   "memory",
+   "scales"
   ]
  ],
  "iq_long_n": 2,
