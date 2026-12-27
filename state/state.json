@@ -2753,7 +2753,7 @@
    }
   },
   "20261227180113": {
-   "stage": "approved",
+   "stage": "done",
    "iq": true,
    "n": 17,
    "seed": 535261125,
@@ -2798,7 +2798,59 @@
     "crt",
     "memory"
    ],
-   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261227180113.mp4"
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261227180113.mp4",
+   "posted": {
+    "youtube": "j-3_Cw53YGs",
+    "facebook": "1187746546944612"
+   }
+  },
+  "20261227181116": {
+   "stage": "approved",
+   "iq": true,
+   "n": 18,
+   "seed": 67357394,
+   "topic": "IQ Test #18",
+   "kind": "iq",
+   "fmt": "short",
+   "created": "2026-12-27T18:11:16.072364+00:00",
+   "voice": "am_michael",
+   "thumb_look": "hook",
+   "script": {
+    "title": "Only Geniuses Get All 3 🦉 IQ Test #18",
+    "description": "Professor Owl's IQ Test #18: 3 famous brain tests in under a minute - balance scales, a memory test, mental rotation.\nHow many did you get? Comment your score! New test every day.\n\n#iqtest #braintest #puzzle #brainteaser #shorts",
+    "tags": [
+     "iq test",
+     "brain test",
+     "puzzle",
+     "brain teaser",
+     "riddles",
+     "optical illusion",
+     "quiz",
+     "professor owl",
+     "test your brain"
+    ],
+    "sources": [],
+    "lines": [
+     "Stop! Only geniuses get all three. Let's test your brain!",
+     "Look at the two scales. How many circles balance one triangle?",
+     "4! One square is 2 circles. Add 2 more, and you get 4.",
+     "Remember these numbers!",
+     "What was the third number?",
+     "3! Most people can hold only about seven numbers at once.",
+     "Which one is the same shape, just turned?",
+     "A! The other three are flipped, like in a mirror. No turning can make a mirror image.",
+     "How many did you get? Comment your score!"
+    ]
+   },
+   "video": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261227181116/video.mp4",
+   "thumb": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261227181116/thumb.png",
+   "duration": 44.0,
+   "games": [
+    "scales",
+    "memory",
+    "rotation"
+   ],
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261227181116.mp4"
   }
  },
  "used_topics": [
@@ -3048,6 +3100,15 @@
    "at": "2026-12-26T18:31:21.068039+00:00",
    "youtube": "853Wuri3ZGU",
    "facebook": "1162704733032793"
+  },
+  {
+   "id": "20261227180113",
+   "topic": "IQ Test #17",
+   "kind": "iq",
+   "title": "Most People Fail #2 🦉 IQ Test #17",
+   "at": "2026-12-27T18:11:15.313534+00:00",
+   "youtube": "j-3_Cw53YGs",
+   "facebook": "1187746546944612"
   }
  ],
  "paused": false,
@@ -3060,16 +3121,11 @@
   "2026-12-18T13",
   "2026-12-18T17"
  ],
- "last_post_at": "2026-12-26T18:31:21.068024+00:00",
+ "last_post_at": "2026-12-27T18:11:15.313511+00:00",
  "last_long_at": "2026-12-26T18:24:26.027618+00:00",
  "fb_resched_done": true,
- "iq_n": 17,
+ "iq_n": 18,
  "iq_recent": [
-  [
-   "memory",
-   "scales",
-   "squares"
-  ],
   [
    "crt",
    "rotation",
@@ -3124,9 +3180,22 @@
    "crt",
    "memory",
    "scales"
+  ],
+  [
+   "memory",
+   "rotation",
+   "scales"
   ]
  ],
  "iq_long_n": 2,
  "last_long_day": "2026-12-27",
- "thumb_todo": []
+ "thumb_todo": [
+  {
+   "vid": "j-3_Cw53YGs",
+   "url": "https://github.com/sumonux26/backlore-bot/releases/download/media/th_20261227180113.jpg",
+   "at": "2026-12-27T18:11:06.170699+00:00",
+   "tries": 0,
+   "title": "Most People Fail #2 🦉 IQ Test #17"
+  }
+ ]
 }
