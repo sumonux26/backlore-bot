@@ -2805,7 +2805,7 @@
    }
   },
   "20261227181116": {
-   "stage": "approved",
+   "stage": "done",
    "iq": true,
    "n": 18,
    "seed": 67357394,
@@ -2850,7 +2850,11 @@
     "memory",
     "rotation"
    ],
-   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261227181116.mp4"
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261227181116.mp4",
+   "posted": {
+    "youtube": "PP12_BlldCU",
+    "facebook": "1672395107110158"
+   }
   }
  },
  "used_topics": [
@@ -3109,6 +3113,15 @@
    "at": "2026-12-27T18:11:15.313534+00:00",
    "youtube": "j-3_Cw53YGs",
    "facebook": "1187746546944612"
+  },
+  {
+   "id": "20261227181116",
+   "topic": "IQ Test #18",
+   "kind": "iq",
+   "title": "Only Geniuses Get All 3 🦉 IQ Test #18",
+   "at": "2026-12-27T18:21:30.489346+00:00",
+   "youtube": "PP12_BlldCU",
+   "facebook": "1672395107110158"
   }
  ],
  "paused": false,
@@ -3121,7 +3134,7 @@
   "2026-12-18T13",
   "2026-12-18T17"
  ],
- "last_post_at": "2026-12-27T18:11:15.313511+00:00",
+ "last_post_at": "2026-12-27T18:21:30.489330+00:00",
  "last_long_at": "2026-12-26T18:24:26.027618+00:00",
  "fb_resched_done": true,
  "iq_n": 18,
@@ -3196,6 +3209,13 @@
    "at": "2026-12-27T18:11:06.170699+00:00",
    "tries": 0,
    "title": "Most People Fail #2 🦉 IQ Test #17"
+  },
+  {
+   "vid": "PP12_BlldCU",
+   "url": "https://github.com/sumonux26/backlore-bot/releases/download/media/th_20261227181116.jpg",
+   "at": "2026-12-27T18:21:11.473501+00:00",
+   "tries": 0,
+   "title": "Only Geniuses Get All 3 🦉 IQ Test #18"
   }
  ]
 }
