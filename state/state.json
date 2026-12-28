@@ -2855,6 +2855,53 @@
     "youtube": "PP12_BlldCU",
     "facebook": "1672395107110158"
    }
+  },
+  "20261228180100": {
+   "stage": "approved",
+   "iq": true,
+   "n": 19,
+   "seed": 84322620,
+   "topic": "IQ Test #19",
+   "kind": "iq",
+   "fmt": "short",
+   "created": "2026-12-28T18:01:00.422460+00:00",
+   "voice": "am_michael",
+   "thumb_look": "peek",
+   "script": {
+    "title": "Most People Fail #2 🦉 IQ Test #19",
+    "description": "Professor Owl's IQ Test #19: 3 famous brain tests in under a minute - balance scales, counting squares, a number sequence.\nHow many did you get? Comment your score! New test every day.\n\n#iqtest #braintest #puzzle #brainteaser #shorts",
+    "tags": [
+     "iq test",
+     "brain test",
+     "puzzle",
+     "brain teaser",
+     "riddles",
+     "optical illusion",
+     "quiz",
+     "professor owl",
+     "test your brain"
+    ],
+    "sources": [],
+    "lines": [
+     "Stop! Your brain will fail number 2. Let's test it!",
+     "Look at the two scales. How many circles balance one triangle?",
+     "4! One square is 2 circles. Add 2 more, and you get 4.",
+     "How many squares can you find in this grid?",
+     "30! Not just the small ones. Count every size: 16, 9, 4, 1. Together that's 30.",
+     "What comes next in this sequence?",
+     "13! Each number is the sum of the two before it.",
+     "How many did you get? Comment your score!"
+    ]
+   },
+   "video": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261228180100/video.mp4",
+   "thumb": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261228180100/thumb.png",
+   "duration": 40.0,
+   "games": [
+    "scales",
+    "squares",
+    "sequence"
+   ],
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261228180100.mp4"
   }
  },
  "used_topics": [
@@ -3137,13 +3184,8 @@
  "last_post_at": "2026-12-27T18:21:30.489330+00:00",
  "last_long_at": "2026-12-26T18:24:26.027618+00:00",
  "fb_resched_done": true,
- "iq_n": 18,
+ "iq_n": 19,
  "iq_recent": [
-  [
-   "crt",
-   "rotation",
-   "scales"
-  ],
   [
    "clock",
    "crt",
@@ -3198,6 +3240,11 @@
    "memory",
    "rotation",
    "scales"
+  ],
+  [
+   "scales",
+   "sequence",
+   "squares"
   ]
  ],
  "iq_long_n": 2,
