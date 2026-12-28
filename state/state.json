@@ -2857,7 +2857,7 @@
    }
   },
   "20261228180100": {
-   "stage": "approved",
+   "stage": "done",
    "iq": true,
    "n": 19,
    "seed": 84322620,
@@ -2901,7 +2901,58 @@
     "squares",
     "sequence"
    ],
-   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261228180100.mp4"
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261228180100.mp4",
+   "posted": {
+    "youtube": "4pvhW-62zF0",
+    "facebook": "1161852316631833"
+   }
+  },
+  "20261228181106": {
+   "stage": "approved",
+   "iq": true,
+   "n": 20,
+   "seed": 22471304,
+   "topic": "IQ Test #20",
+   "kind": "iq",
+   "fmt": "short",
+   "created": "2026-12-28T18:11:06.383354+00:00",
+   "voice": "am_michael",
+   "thumb_look": "trio",
+   "script": {
+    "title": "Most People Fail #2 🦉 IQ Test #20",
+    "description": "Professor Owl's IQ Test #20: 3 famous brain tests in under a minute - the Stroop test, counting squares, mental rotation.\nHow many did you get? Comment your score! New test every day.\n\n#iqtest #braintest #puzzle #brainteaser #shorts",
+    "tags": [
+     "iq test",
+     "brain test",
+     "puzzle",
+     "brain teaser",
+     "riddles",
+     "optical illusion",
+     "quiz",
+     "professor owl",
+     "test your brain"
+    ],
+    "sources": [],
+    "lines": [
+     "Stop! Your brain will fail number 2. Let's test it!",
+     "Say the color, not the word. Go!",
+     "Tricky! Your brain reads words faster than it sees colors. This is the Stroop test.",
+     "How many squares can you find in this grid?",
+     "14! Not just the small ones. Count every size: 9, 4, 1. Together that's 14.",
+     "Which one is the same shape, just turned?",
+     "B! The other three are flipped, like in a mirror. No turning can make a mirror image.",
+     "How many did you get? Comment your score!"
+    ]
+   },
+   "video": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261228181106/video.mp4",
+   "thumb": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261228181106/thumb.png",
+   "duration": 42.1,
+   "games": [
+    "stroop",
+    "squares",
+    "rotation"
+   ],
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261228181106.mp4"
   }
  },
  "used_topics": [
@@ -3169,6 +3220,15 @@
    "at": "2026-12-27T18:21:30.489346+00:00",
    "youtube": "PP12_BlldCU",
    "facebook": "1672395107110158"
+  },
+  {
+   "id": "20261228180100",
+   "topic": "IQ Test #19",
+   "kind": "iq",
+   "title": "Most People Fail #2 🦉 IQ Test #19",
+   "at": "2026-12-28T18:11:05.841520+00:00",
+   "youtube": "4pvhW-62zF0",
+   "facebook": "1161852316631833"
   }
  ],
  "paused": false,
@@ -3181,16 +3241,11 @@
   "2026-12-18T13",
   "2026-12-18T17"
  ],
- "last_post_at": "2026-12-27T18:21:30.489330+00:00",
+ "last_post_at": "2026-12-28T18:11:05.841501+00:00",
  "last_long_at": "2026-12-26T18:24:26.027618+00:00",
  "fb_resched_done": true,
- "iq_n": 19,
+ "iq_n": 20,
  "iq_recent": [
-  [
-   "clock",
-   "crt",
-   "matrix"
-  ],
   [
    "crt",
    "lines",
@@ -3245,9 +3300,22 @@
    "scales",
    "sequence",
    "squares"
+  ],
+  [
+   "rotation",
+   "squares",
+   "stroop"
   ]
  ],
  "iq_long_n": 2,
  "last_long_day": "2026-12-27",
- "thumb_todo": []
+ "thumb_todo": [
+  {
+   "vid": "4pvhW-62zF0",
+   "url": "https://github.com/sumonux26/backlore-bot/releases/download/media/th_20261228180100.jpg",
+   "at": "2026-12-28T18:10:53.820719+00:00",
+   "tries": 0,
+   "title": "Most People Fail #2 🦉 IQ Test #19"
+  }
+ ]
 }
