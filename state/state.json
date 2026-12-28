@@ -2908,7 +2908,7 @@
    }
   },
   "20261228181106": {
-   "stage": "approved",
+   "stage": "done",
    "iq": true,
    "n": 20,
    "seed": 22471304,
@@ -2952,7 +2952,11 @@
     "squares",
     "rotation"
    ],
-   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261228181106.mp4"
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261228181106.mp4",
+   "posted": {
+    "youtube": "iicIl7drDnk",
+    "facebook": "1188225907361640"
+   }
   }
  },
  "used_topics": [
@@ -3229,6 +3233,15 @@
    "at": "2026-12-28T18:11:05.841520+00:00",
    "youtube": "4pvhW-62zF0",
    "facebook": "1161852316631833"
+  },
+  {
+   "id": "20261228181106",
+   "topic": "IQ Test #20",
+   "kind": "iq",
+   "title": "Most People Fail #2 🦉 IQ Test #20",
+   "at": "2026-12-28T18:21:22.194460+00:00",
+   "youtube": "iicIl7drDnk",
+   "facebook": "1188225907361640"
   }
  ],
  "paused": false,
@@ -3241,7 +3254,7 @@
   "2026-12-18T13",
   "2026-12-18T17"
  ],
- "last_post_at": "2026-12-28T18:11:05.841501+00:00",
+ "last_post_at": "2026-12-28T18:21:22.194439+00:00",
  "last_long_at": "2026-12-26T18:24:26.027618+00:00",
  "fb_resched_done": true,
  "iq_n": 20,
@@ -3316,6 +3329,13 @@
    "at": "2026-12-28T18:10:53.820719+00:00",
    "tries": 0,
    "title": "Most People Fail #2 🦉 IQ Test #19"
+  },
+  {
+   "vid": "iicIl7drDnk",
+   "url": "https://github.com/sumonux26/backlore-bot/releases/download/media/th_20261228181106.jpg",
+   "at": "2026-12-28T18:21:11.750040+00:00",
+   "tries": 0,
+   "title": "Most People Fail #2 🦉 IQ Test #20"
   }
  ]
 }
