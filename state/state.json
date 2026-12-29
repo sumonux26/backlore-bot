@@ -2957,6 +2957,53 @@
     "youtube": "iicIl7drDnk",
     "facebook": "1188225907361640"
    }
+  },
+  "20261229180110": {
+   "stage": "approved",
+   "iq": true,
+   "n": 21,
+   "seed": 342092775,
+   "topic": "IQ Test #21",
+   "kind": "iq",
+   "fmt": "short",
+   "created": "2026-12-29T18:01:10.921408+00:00",
+   "voice": "am_michael",
+   "thumb_look": "hook",
+   "script": {
+    "title": "Most People Fail #2 🦉 IQ Test #21",
+    "description": "Professor Owl's IQ Test #21: 3 famous brain tests in under a minute - the Ebbinghaus illusion, counting squares, balance scales.\nHow many did you get? Comment your score! New test every day.\n\n#iqtest #braintest #puzzle #brainteaser #shorts",
+    "tags": [
+     "iq test",
+     "brain test",
+     "puzzle",
+     "brain teaser",
+     "riddles",
+     "optical illusion",
+     "quiz",
+     "professor owl",
+     "test your brain"
+    ],
+    "sources": [],
+    "lines": [
+     "Stop! Your brain will fail number 2. Let's test it!",
+     "Which orange circle is bigger? The left one, or the right one?",
+     "Same size! Your brain compares each circle with its neighbours. This is the Ebbinghaus illusion.",
+     "How many squares can you find in this grid?",
+     "30! Not just the small ones. Count every size: 16, 9, 4, 1. Together that's 30.",
+     "Look at the two scales. How many circles balance one triangle?",
+     "5! One square is 3 circles. Add 2 more, and you get 5.",
+     "How many did you get? Comment your score!"
+    ]
+   },
+   "video": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261229180110/video.mp4",
+   "thumb": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261229180110/thumb.png",
+   "duration": 45.6,
+   "games": [
+    "circles",
+    "squares",
+    "scales"
+   ],
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261229180110.mp4"
   }
  },
  "used_topics": [
@@ -3257,13 +3304,8 @@
  "last_post_at": "2026-12-28T18:21:22.194439+00:00",
  "last_long_at": "2026-12-26T18:24:26.027618+00:00",
  "fb_resched_done": true,
- "iq_n": 20,
+ "iq_n": 21,
  "iq_recent": [
-  [
-   "crt",
-   "lines",
-   "matrix"
-  ],
   [
    "memory",
    "sequence",
@@ -3318,6 +3360,11 @@
    "rotation",
    "squares",
    "stroop"
+  ],
+  [
+   "circles",
+   "scales",
+   "squares"
   ]
  ],
  "iq_long_n": 2,
