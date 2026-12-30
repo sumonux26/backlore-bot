@@ -3113,7 +3113,7 @@
    }
   },
   "20261230181125": {
-   "stage": "approved",
+   "stage": "done",
    "iq": true,
    "n": 24,
    "seed": 870643367,
@@ -3158,7 +3158,11 @@
     "clock",
     "rotation"
    ],
-   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261230181125.mp4"
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261230181125.mp4",
+   "posted": {
+    "youtube": "pKaUBufdVug",
+    "facebook": "1713646783534947"
+   }
   }
  },
  "used_topics": [
@@ -3471,6 +3475,15 @@
    "at": "2026-12-30T18:11:24.433134+00:00",
    "youtube": "aQ0WBq1VM18",
    "facebook": "1837125500736409"
+  },
+  {
+   "id": "20261230181125",
+   "topic": "IQ Test #24",
+   "kind": "iq",
+   "title": "Only Geniuses Get All 3 🦉 IQ Test #24",
+   "at": "2026-12-30T18:21:51.893729+00:00",
+   "youtube": "pKaUBufdVug",
+   "facebook": "1713646783534947"
   }
  ],
  "paused": false,
@@ -3483,7 +3496,7 @@
   "2026-12-18T13",
   "2026-12-18T17"
  ],
- "last_post_at": "2026-12-30T18:11:24.433115+00:00",
+ "last_post_at": "2026-12-30T18:21:51.893710+00:00",
  "last_long_at": "2026-12-26T18:24:26.027618+00:00",
  "fb_resched_done": true,
  "iq_n": 24,
@@ -3558,6 +3571,13 @@
    "at": "2026-12-30T18:11:11.847001+00:00",
    "tries": 0,
    "title": "Your Eyes Will Lie on #2 🦉 IQ Test #23"
+  },
+  {
+   "vid": "pKaUBufdVug",
+   "url": "https://github.com/sumonux26/backlore-bot/releases/download/media/th_20261230181125.jpg",
+   "at": "2026-12-30T18:21:41.803619+00:00",
+   "tries": 0,
+   "title": "Only Geniuses Get All 3 🦉 IQ Test #24"
   }
  ]
 }
