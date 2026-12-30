@@ -3062,7 +3062,7 @@
    }
   },
   "20261230180150": {
-   "stage": "approved",
+   "stage": "done",
    "iq": true,
    "n": 23,
    "seed": 385361844,
@@ -3106,7 +3106,59 @@
     "circles",
     "matrix"
    ],
-   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261230180150.mp4"
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261230180150.mp4",
+   "posted": {
+    "youtube": "aQ0WBq1VM18",
+    "facebook": "1837125500736409"
+   }
+  },
+  "20261230181125": {
+   "stage": "approved",
+   "iq": true,
+   "n": 24,
+   "seed": 870643367,
+   "topic": "IQ Test #24",
+   "kind": "iq",
+   "fmt": "short",
+   "created": "2026-12-30T18:11:25.140183+00:00",
+   "voice": "am_michael",
+   "thumb_look": "hook",
+   "script": {
+    "title": "Only Geniuses Get All 3 🦉 IQ Test #24",
+    "description": "Professor Owl's IQ Test #24: 3 famous brain tests in under a minute - a memory test, a clock puzzle, mental rotation.\nHow many did you get? Comment your score! New test every day.\n\n#iqtest #braintest #puzzle #brainteaser #shorts",
+    "tags": [
+     "iq test",
+     "brain test",
+     "puzzle",
+     "brain teaser",
+     "riddles",
+     "optical illusion",
+     "quiz",
+     "professor owl",
+     "test your brain"
+    ],
+    "sources": [],
+    "lines": [
+     "Stop! Only geniuses get all three. Let's test your brain!",
+     "Remember these numbers!",
+     "What was the fourth number?",
+     "9! Most people can hold only about seven numbers at once.",
+     "It is three 10 now. What time will it be in 3 hours and 20 minutes?",
+     "six 30! Add the hours first, then the minutes.",
+     "Which one is the same shape, just turned?",
+     "C! The other three are flipped, like in a mirror. No turning can make a mirror image.",
+     "How many did you get? Comment your score!"
+    ]
+   },
+   "video": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261230181125/video.mp4",
+   "thumb": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261230181125/thumb.png",
+   "duration": 44.2,
+   "games": [
+    "memory",
+    "clock",
+    "rotation"
+   ],
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261230181125.mp4"
   }
  },
  "used_topics": [
@@ -3410,6 +3462,15 @@
    "at": "2026-12-29T18:21:34.486820+00:00",
    "youtube": "r7m1vOe5tFE",
    "facebook": "1648019496645948"
+  },
+  {
+   "id": "20261230180150",
+   "topic": "IQ Test #23",
+   "kind": "iq",
+   "title": "Your Eyes Will Lie on #2 🦉 IQ Test #23",
+   "at": "2026-12-30T18:11:24.433134+00:00",
+   "youtube": "aQ0WBq1VM18",
+   "facebook": "1837125500736409"
   }
  ],
  "paused": false,
@@ -3422,16 +3483,11 @@
   "2026-12-18T13",
   "2026-12-18T17"
  ],
- "last_post_at": "2026-12-29T18:21:34.486797+00:00",
+ "last_post_at": "2026-12-30T18:11:24.433115+00:00",
  "last_long_at": "2026-12-26T18:24:26.027618+00:00",
  "fb_resched_done": true,
- "iq_n": 23,
+ "iq_n": 24,
  "iq_recent": [
-  [
-   "clock",
-   "matrix",
-   "memory"
-  ],
   [
    "rotation",
    "scales",
@@ -3486,9 +3542,22 @@
    "circles",
    "matrix",
    "scales"
+  ],
+  [
+   "clock",
+   "memory",
+   "rotation"
   ]
  ],
  "iq_long_n": 2,
  "last_long_day": "2026-12-27",
- "thumb_todo": []
+ "thumb_todo": [
+  {
+   "vid": "aQ0WBq1VM18",
+   "url": "https://github.com/sumonux26/backlore-bot/releases/download/media/th_20261230180150.jpg",
+   "at": "2026-12-30T18:11:11.847001+00:00",
+   "tries": 0,
+   "title": "Your Eyes Will Lie on #2 🦉 IQ Test #23"
+  }
+ ]
 }
