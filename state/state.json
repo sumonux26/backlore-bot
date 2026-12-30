@@ -3060,6 +3060,53 @@
     "youtube": "r7m1vOe5tFE",
     "facebook": "1648019496645948"
    }
+  },
+  "20261230180150": {
+   "stage": "approved",
+   "iq": true,
+   "n": 23,
+   "seed": 385361844,
+   "topic": "IQ Test #23",
+   "kind": "iq",
+   "fmt": "short",
+   "created": "2026-12-30T18:01:50.450857+00:00",
+   "voice": "am_michael",
+   "thumb_look": "trio",
+   "script": {
+    "title": "Your Eyes Will Lie on #2 🦉 IQ Test #23",
+    "description": "Professor Owl's IQ Test #23: 3 famous brain tests in under a minute - balance scales, the Ebbinghaus illusion, a pattern matrix.\nHow many did you get? Comment your score! New test every day.\n\n#iqtest #braintest #puzzle #brainteaser #shorts",
+    "tags": [
+     "iq test",
+     "brain test",
+     "puzzle",
+     "brain teaser",
+     "riddles",
+     "optical illusion",
+     "quiz",
+     "professor owl",
+     "test your brain"
+    ],
+    "sources": [],
+    "lines": [
+     "Stop! Your eyes will lie to you on number 2. Let's test your brain!",
+     "Look at the two scales. How many circles balance one triangle?",
+     "4! One square is 3 circles. Add 1 more, and you get 4.",
+     "Which orange circle is bigger? The left one, or the right one?",
+     "Same size! Your brain compares each circle with its neighbours. This is the Ebbinghaus illusion.",
+     "Which shape fits the empty box?",
+     "B! Every row has all three shapes, and the dots go one, two, three.",
+     "How many did you get? Comment your score!"
+    ]
+   },
+   "video": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261230180150/video.mp4",
+   "thumb": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261230180150/thumb.png",
+   "duration": 43.9,
+   "games": [
+    "scales",
+    "circles",
+    "matrix"
+   ],
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261230180150.mp4"
   }
  },
  "used_topics": [
@@ -3378,13 +3425,8 @@
  "last_post_at": "2026-12-29T18:21:34.486797+00:00",
  "last_long_at": "2026-12-26T18:24:26.027618+00:00",
  "fb_resched_done": true,
- "iq_n": 22,
+ "iq_n": 23,
  "iq_recent": [
-  [
-   "crt",
-   "scales",
-   "sequence"
-  ],
   [
    "clock",
    "matrix",
@@ -3439,6 +3481,11 @@
    "lines",
    "memory",
    "sequence"
+  ],
+  [
+   "circles",
+   "matrix",
+   "scales"
   ]
  ],
  "iq_long_n": 2,
