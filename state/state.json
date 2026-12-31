@@ -3163,6 +3163,53 @@
     "youtube": "pKaUBufdVug",
     "facebook": "1713646783534947"
    }
+  },
+  "20261231180055": {
+   "stage": "approved",
+   "iq": true,
+   "n": 25,
+   "seed": 630305545,
+   "topic": "IQ Test #25",
+   "kind": "iq",
+   "fmt": "short",
+   "created": "2026-12-31T18:00:55.779181+00:00",
+   "voice": "am_michael",
+   "thumb_look": "peek",
+   "script": {
+    "title": "Most People Fail #2 🦉 IQ Test #25",
+    "description": "Professor Owl's IQ Test #25: 3 famous brain tests in under a minute - a number sequence, counting squares, a pattern matrix.\nHow many did you get? Comment your score! New test every day.\n\n#iqtest #braintest #puzzle #brainteaser #shorts",
+    "tags": [
+     "iq test",
+     "brain test",
+     "puzzle",
+     "brain teaser",
+     "riddles",
+     "optical illusion",
+     "quiz",
+     "professor owl",
+     "test your brain"
+    ],
+    "sources": [],
+    "lines": [
+     "Stop! Your brain will fail number 2. Let's test it!",
+     "What comes next in this sequence?",
+     "37! The gaps grow by two each time.",
+     "How many squares can you find in this grid?",
+     "14! Not just the small ones. Count every size: 9, 4, 1. Together that's 14.",
+     "Which shape fits the empty box?",
+     "C! Every row has all three shapes, and the dots go one, two, three.",
+     "How many did you get? Comment your score!"
+    ]
+   },
+   "video": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261231180055/video.mp4",
+   "thumb": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261231180055/thumb.png",
+   "duration": 37.9,
+   "games": [
+    "sequence",
+    "squares",
+    "matrix"
+   ],
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261231180055.mp4"
   }
  },
  "used_topics": [
@@ -3499,13 +3546,8 @@
  "last_post_at": "2026-12-30T18:21:51.893710+00:00",
  "last_long_at": "2026-12-26T18:24:26.027618+00:00",
  "fb_resched_done": true,
- "iq_n": 24,
+ "iq_n": 25,
  "iq_recent": [
-  [
-   "rotation",
-   "scales",
-   "squares"
-  ],
   [
    "circles",
    "scales",
@@ -3560,6 +3602,11 @@
    "clock",
    "memory",
    "rotation"
+  ],
+  [
+   "matrix",
+   "sequence",
+   "squares"
   ]
  ],
  "iq_long_n": 2,
