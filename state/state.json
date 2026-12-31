@@ -3165,7 +3165,7 @@
    }
   },
   "20261231180055": {
-   "stage": "approved",
+   "stage": "done",
    "iq": true,
    "n": 25,
    "seed": 630305545,
@@ -3209,7 +3209,59 @@
     "squares",
     "matrix"
    ],
-   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261231180055.mp4"
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261231180055.mp4",
+   "posted": {
+    "youtube": "lw6DjpsHUIQ",
+    "facebook": "1658517358911282"
+   }
+  },
+  "20261231181125": {
+   "stage": "approved",
+   "iq": true,
+   "n": 26,
+   "seed": 892654948,
+   "topic": "IQ Test #26",
+   "kind": "iq",
+   "fmt": "short",
+   "created": "2026-12-31T18:11:25.143864+00:00",
+   "voice": "am_michael",
+   "thumb_look": "trio",
+   "script": {
+    "title": "Your Eyes Will Lie on #2 🦉 IQ Test #26",
+    "description": "Professor Owl's IQ Test #26: 3 famous brain tests in under a minute - a memory test, the Ebbinghaus illusion, mental rotation.\nHow many did you get? Comment your score! New test every day.\n\n#iqtest #braintest #puzzle #brainteaser #shorts",
+    "tags": [
+     "iq test",
+     "brain test",
+     "puzzle",
+     "brain teaser",
+     "riddles",
+     "optical illusion",
+     "quiz",
+     "professor owl",
+     "test your brain"
+    ],
+    "sources": [],
+    "lines": [
+     "Stop! Your eyes will lie to you on number 2. Let's test your brain!",
+     "Remember these numbers!",
+     "What was the fifth number?",
+     "8! Most people can hold only about seven numbers at once.",
+     "Which orange circle is bigger? The left one, or the right one?",
+     "Same size! Your brain compares each circle with its neighbours. This is the Ebbinghaus illusion.",
+     "Which one is the same shape, just turned?",
+     "D! The other three are flipped, like in a mirror. No turning can make a mirror image.",
+     "How many did you get? Comment your score!"
+    ]
+   },
+   "video": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261231181125/video.mp4",
+   "thumb": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20261231181125/thumb.png",
+   "duration": 46.9,
+   "games": [
+    "memory",
+    "circles",
+    "rotation"
+   ],
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20261231181125.mp4"
   }
  },
  "used_topics": [
@@ -3531,6 +3583,15 @@
    "at": "2026-12-30T18:21:51.893729+00:00",
    "youtube": "pKaUBufdVug",
    "facebook": "1713646783534947"
+  },
+  {
+   "id": "20261231180055",
+   "topic": "IQ Test #25",
+   "kind": "iq",
+   "title": "Most People Fail #2 🦉 IQ Test #25",
+   "at": "2026-12-31T18:11:24.508262+00:00",
+   "youtube": "lw6DjpsHUIQ",
+   "facebook": "1658517358911282"
   }
  ],
  "paused": false,
@@ -3543,16 +3604,11 @@
   "2026-12-18T13",
   "2026-12-18T17"
  ],
- "last_post_at": "2026-12-30T18:21:51.893710+00:00",
+ "last_post_at": "2026-12-31T18:11:24.508249+00:00",
  "last_long_at": "2026-12-26T18:24:26.027618+00:00",
  "fb_resched_done": true,
- "iq_n": 25,
+ "iq_n": 26,
  "iq_recent": [
-  [
-   "circles",
-   "scales",
-   "sequence"
-  ],
   [
    "matrix",
    "memory",
@@ -3607,9 +3663,22 @@
    "matrix",
    "sequence",
    "squares"
+  ],
+  [
+   "circles",
+   "memory",
+   "rotation"
   ]
  ],
  "iq_long_n": 2,
  "last_long_day": "2026-12-27",
- "thumb_todo": []
+ "thumb_todo": [
+  {
+   "vid": "lw6DjpsHUIQ",
+   "url": "https://github.com/sumonux26/backlore-bot/releases/download/media/th_20261231180055.jpg",
+   "at": "2026-12-31T18:11:02.689647+00:00",
+   "tries": 0,
+   "title": "Most People Fail #2 🦉 IQ Test #25"
+  }
+ ]
 }
