@@ -3320,7 +3320,7 @@
    }
   },
   "20270101181159": {
-   "stage": "approved",
+   "stage": "done",
    "iq": true,
    "n": 28,
    "seed": 945440179,
@@ -3364,7 +3364,11 @@
     "lines",
     "sequence"
    ],
-   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20270101181159.mp4"
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20270101181159.mp4",
+   "posted": {
+    "youtube": "EiDyN_TFjw8",
+    "facebook": "3280849535639292"
+   }
   }
  },
  "used_topics": [
@@ -3713,6 +3717,15 @@
    "at": "2027-01-01T18:11:59.091709+00:00",
    "youtube": "Eb25KTxgAkI",
    "facebook": "1892454255122937"
+  },
+  {
+   "id": "20270101181159",
+   "topic": "IQ Test #28",
+   "kind": "iq",
+   "title": "Your Eyes Will Lie on #2 🦉 IQ Test #28",
+   "at": "2027-01-01T18:21:12.975393+00:00",
+   "youtube": "EiDyN_TFjw8",
+   "facebook": "3280849535639292"
   }
  ],
  "paused": false,
@@ -3725,7 +3738,7 @@
   "2026-12-18T13",
   "2026-12-18T17"
  ],
- "last_post_at": "2027-01-01T18:11:59.091688+00:00",
+ "last_post_at": "2027-01-01T18:21:12.975374+00:00",
  "last_long_at": "2026-12-26T18:24:26.027618+00:00",
  "fb_resched_done": true,
  "iq_n": 28,
@@ -3800,6 +3813,13 @@
    "at": "2027-01-01T18:11:45.672761+00:00",
    "tries": 0,
    "title": "Most People Fail #2 🦉 IQ Test #27"
+  },
+  {
+   "vid": "EiDyN_TFjw8",
+   "url": "https://github.com/sumonux26/backlore-bot/releases/download/media/th_20270101181159.jpg",
+   "at": "2027-01-01T18:21:03.345083+00:00",
+   "tries": 0,
+   "title": "Your Eyes Will Lie on #2 🦉 IQ Test #28"
   }
  ]
 }
