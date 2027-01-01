@@ -3268,7 +3268,7 @@
    }
   },
   "20270101180057": {
-   "stage": "approved",
+   "stage": "done",
    "iq": true,
    "n": 27,
    "seed": 336057406,
@@ -3313,7 +3313,58 @@
     "crt",
     "rotation"
    ],
-   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20270101180057.mp4"
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20270101180057.mp4",
+   "posted": {
+    "youtube": "Eb25KTxgAkI",
+    "facebook": "1892454255122937"
+   }
+  },
+  "20270101181159": {
+   "stage": "approved",
+   "iq": true,
+   "n": 28,
+   "seed": 945440179,
+   "topic": "IQ Test #28",
+   "kind": "iq",
+   "fmt": "short",
+   "created": "2027-01-01T18:11:59.968714+00:00",
+   "voice": "am_michael",
+   "thumb_look": "peek",
+   "script": {
+    "title": "Your Eyes Will Lie on #2 🦉 IQ Test #28",
+    "description": "Professor Owl's IQ Test #28: 3 famous brain tests in under a minute - a clock puzzle, the Muller-Lyer illusion, a number sequence.\nHow many did you get? Comment your score! New test every day.\n\n#iqtest #braintest #puzzle #brainteaser #shorts",
+    "tags": [
+     "iq test",
+     "brain test",
+     "puzzle",
+     "brain teaser",
+     "riddles",
+     "optical illusion",
+     "quiz",
+     "professor owl",
+     "test your brain"
+    ],
+    "sources": [],
+    "lines": [
+     "Stop! Your eyes will lie to you on number 2. Let's test your brain!",
+     "It is four 30 now. What time will it be in 2 hours and 15 minutes?",
+     "six 45! Add the hours first, then the minutes.",
+     "Which line is longer? The top one, or the bottom one?",
+     "They are the same length! The arrow ends trick your brain. This is the Muller-Lyer illusion, from eighteen eighty nine.",
+     "What comes next in this sequence?",
+     "32! The gaps grow by two each time.",
+     "How many did you get? Comment your score!"
+    ]
+   },
+   "video": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20270101181159/video.mp4",
+   "thumb": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20270101181159/thumb.png",
+   "duration": 42.9,
+   "games": [
+    "clock",
+    "lines",
+    "sequence"
+   ],
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20270101181159.mp4"
   }
  },
  "used_topics": [
@@ -3653,6 +3704,15 @@
    "at": "2026-12-31T18:21:17.370574+00:00",
    "youtube": "IQ9PCalFljI",
    "facebook": "1052019043957751"
+  },
+  {
+   "id": "20270101180057",
+   "topic": "IQ Test #27",
+   "kind": "iq",
+   "title": "Most People Fail #2 🦉 IQ Test #27",
+   "at": "2027-01-01T18:11:59.091709+00:00",
+   "youtube": "Eb25KTxgAkI",
+   "facebook": "1892454255122937"
   }
  ],
  "paused": false,
@@ -3665,16 +3725,11 @@
   "2026-12-18T13",
   "2026-12-18T17"
  ],
- "last_post_at": "2026-12-31T18:21:17.370554+00:00",
+ "last_post_at": "2027-01-01T18:11:59.091688+00:00",
  "last_long_at": "2026-12-26T18:24:26.027618+00:00",
  "fb_resched_done": true,
- "iq_n": 27,
+ "iq_n": 28,
  "iq_recent": [
-  [
-   "crt",
-   "matrix",
-   "squares"
-  ],
   [
    "crt",
    "memory",
@@ -3729,9 +3784,22 @@
    "crt",
    "memory",
    "rotation"
+  ],
+  [
+   "clock",
+   "lines",
+   "sequence"
   ]
  ],
  "iq_long_n": 2,
  "last_long_day": "2026-12-27",
- "thumb_todo": []
+ "thumb_todo": [
+  {
+   "vid": "Eb25KTxgAkI",
+   "url": "https://github.com/sumonux26/backlore-bot/releases/download/media/th_20270101180057.jpg",
+   "at": "2027-01-01T18:11:45.672761+00:00",
+   "tries": 0,
+   "title": "Most People Fail #2 🦉 IQ Test #27"
+  }
+ ]
 }
