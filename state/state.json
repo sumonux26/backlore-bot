@@ -3266,6 +3266,54 @@
     "youtube": "IQ9PCalFljI",
     "facebook": "1052019043957751"
    }
+  },
+  "20270101180057": {
+   "stage": "approved",
+   "iq": true,
+   "n": 27,
+   "seed": 336057406,
+   "topic": "IQ Test #27",
+   "kind": "iq",
+   "fmt": "short",
+   "created": "2027-01-01T18:00:57.169911+00:00",
+   "voice": "am_michael",
+   "thumb_look": "hook",
+   "script": {
+    "title": "Most People Fail #2 🦉 IQ Test #27",
+    "description": "Professor Owl's IQ Test #27: 3 famous brain tests in under a minute - a memory test, a famous trick question, mental rotation.\nHow many did you get? Comment your score! New test every day.\n\n#iqtest #braintest #puzzle #brainteaser #shorts",
+    "tags": [
+     "iq test",
+     "brain test",
+     "puzzle",
+     "brain teaser",
+     "riddles",
+     "optical illusion",
+     "quiz",
+     "professor owl",
+     "test your brain"
+    ],
+    "sources": [],
+    "lines": [
+     "Stop! Your brain will fail number 2. Let's test it!",
+     "Remember these numbers!",
+     "What was the fifth number?",
+     "3! Most people can hold only about seven numbers at once.",
+     "6 machines take 6 minutes to make 6 toys. How long do 100 machines take to make 100 toys?",
+     "Not 100! It's 6 minutes. Each machine makes one toy in 6 minutes, so 100 machines make 100 toys in the same time.",
+     "Which one is the same shape, just turned?",
+     "B! The other three are flipped, like in a mirror. No turning can make a mirror image.",
+     "How many did you get? Comment your score!"
+    ]
+   },
+   "video": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20270101180057/video.mp4",
+   "thumb": "/home/runner/work/backlore-bot/backlore-bot/bot/../work/20270101180057/thumb.png",
+   "duration": 53.2,
+   "games": [
+    "memory",
+    "crt",
+    "rotation"
+   ],
+   "video_url": "https://github.com/sumonux26/backlore-bot/releases/download/media/bl_20270101180057.mp4"
   }
  },
  "used_topics": [
@@ -3620,13 +3668,8 @@
  "last_post_at": "2026-12-31T18:21:17.370554+00:00",
  "last_long_at": "2026-12-26T18:24:26.027618+00:00",
  "fb_resched_done": true,
- "iq_n": 26,
+ "iq_n": 27,
  "iq_recent": [
-  [
-   "matrix",
-   "memory",
-   "squares"
-  ],
   [
    "crt",
    "matrix",
@@ -3679,6 +3722,11 @@
   ],
   [
    "circles",
+   "memory",
+   "rotation"
+  ],
+  [
+   "crt",
    "memory",
    "rotation"
   ]
